@@ -1,0 +1,151 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.motion.gesture
+// jclass TouchMotionGestureFactory extends Object
+// jfield TouchMotionGestureFactory LEFT RIGHT UP DOWN PRESSED RELEASED DIAGONAL_DOWN_RIGHT DIAGONAL_DOWN_LEFT DIAGONAL_UP_RIGHT DIAGONAL_UP_LEFT SCROLL_UP SCROLL_DOWN NO_MOTION LAST_MOTION
+static TouchMotionGestureFactory__sinit: i64 = 0;
+static TouchMotionGestureFactory__sv_instance: i64 = 0;
+fun TouchMotionGestureFactory__sget_instance() -> i64 {
+    TouchMotionGestureFactory__clinit();
+    return TouchMotionGestureFactory__sv_instance;
+    return 0;
+}
+fun TouchMotionGestureFactory__sset_instance(v: i64) -> i64 {
+    TouchMotionGestureFactory__clinit();
+    TouchMotionGestureFactory__sv_instance = v;
+    return v;
+    return 0;
+}
+fun TouchMotionGestureFactory__clinit() -> i64 {
+    if ((TouchMotionGestureFactory__sinit != 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__sinit = 1;
+    Object__clinit();
+    TouchMotionGestureFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+    return 0;
+}
+fun TouchMotionGestureFactory__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun TouchMotionGestureFactory__s_getInstance_0() -> i64 {
+    TouchMotionGestureFactory__clinit();
+    if (jt(jb((TouchMotionGestureFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
+        TouchMotionGestureFactory__sset_instance(TouchMotionGestureFactory__new_0());
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    return TouchMotionGestureFactory__sget_instance();
+    return 0;
+    return 0;
+}
+fun TouchMotionGestureFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__initFields(this);
+    var l_MAX: i64 = jgetf_MAX(InputFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_LEFT(this, MotionGestureInput__new_2(ji((l_MAX - 3)), jr_literal(&jls_b57edc12759c, ("Left Touch" as ptr<u8>), 10)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_RIGHT(this, MotionGestureInput__new_2(ji((l_MAX - 4)), jr_literal(&jls_0c40d30c3eee, ("Right Touch" as ptr<u8>), 11)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_UP(this, MotionGestureInput__new_2(ji((l_MAX - 5)), jr_literal(&jls_6832c92cddd5, ("Up Touch" as ptr<u8>), 8)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_DOWN(this, MotionGestureInput__new_2(ji((l_MAX - 6)), jr_literal(&jls_3c59bd82ee01, ("Down Touch" as ptr<u8>), 10)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_PRESSED(this, MotionGestureInput__new_2(ji((l_MAX - 7)), jr_literal(&jls_15025e2e63cd, ("Screen Press" as ptr<u8>), 12)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_RELEASED(this, MotionGestureInput__new_2(ji((l_MAX - 8)), jr_literal(&jls_6e4096a444d6, ("Released" as ptr<u8>), 8)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_DIAGONAL_DOWN_RIGHT(this, MotionGestureInput__new_2(ji((l_MAX - 9)), jr_literal(&jls_6c10bf2ca356, ("Diagonal Dn R" as ptr<u8>), 13)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_DIAGONAL_DOWN_LEFT(this, MotionGestureInput__new_2(ji((l_MAX - 10)), jr_literal(&jls_3a03411e95e5, ("Diagonal Dn L" as ptr<u8>), 13)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_DIAGONAL_UP_RIGHT(this, MotionGestureInput__new_2(ji((l_MAX - 11)), jr_literal(&jls_ab2514b9b89e, ("Diagonal Up R" as ptr<u8>), 13)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_DIAGONAL_UP_LEFT(this, MotionGestureInput__new_2(ji((l_MAX - 12)), jr_literal(&jls_aac8784c6cef, ("Diagonal Up L" as ptr<u8>), 13)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_SCROLL_UP(this, MotionGestureInput__new_2(ji((l_MAX - 13)), jr_literal(&jls_5d0b24d375da, ("Scroll Up" as ptr<u8>), 9)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_SCROLL_DOWN(this, MotionGestureInput__new_2(ji((l_MAX - 14)), jr_literal(&jls_2ef779a46bc5, ("Scroll Down" as ptr<u8>), 11)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_NO_MOTION(this, MotionGestureInput__new_2(ji((l_MAX - 2)), jr_literal(&jls_927db05d86eb, ("No Motion" as ptr<u8>), 9)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_LAST_MOTION(this, MotionGestureInput__new_2(ji((l_MAX - 19)), jr_literal(&jls_53c4f9c3a6aa, ("Last Motion" as ptr<u8>), 11)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun TouchMotionGestureFactory__new_0() -> i64 {
+    TouchMotionGestureFactory__clinit();
+    var this: i64 = jnew(jcid_TouchMotionGestureFactory, jsize_TouchMotionGestureFactory);
+    TouchMotionGestureFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_b57edc12759c: i64 = 0;
+static jls_0c40d30c3eee: i64 = 0;
+static jls_6832c92cddd5: i64 = 0;
+static jls_3c59bd82ee01: i64 = 0;
+static jls_15025e2e63cd: i64 = 0;
+static jls_6e4096a444d6: i64 = 0;
+static jls_6c10bf2ca356: i64 = 0;
+static jls_3a03411e95e5: i64 = 0;
+static jls_ab2514b9b89e: i64 = 0;
+static jls_aac8784c6cef: i64 = 0;
+static jls_5d0b24d375da: i64 = 0;
+static jls_2ef779a46bc5: i64 = 0;
+static jls_927db05d86eb: i64 = 0;
+static jls_53c4f9c3a6aa: i64 = 0;
+

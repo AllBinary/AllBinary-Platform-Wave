@@ -1,0 +1,81 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.log
+// jclass LogData extends Object
+// jfield LogData MAX extension backupFileExt ALLBINARY NAME DESCRIPTION
+static LogData__sinit: i64 = 0;
+fun LogData__clinit() -> i64 {
+    if ((LogData__sinit != 0)) {
+        return 0;
+    }
+    LogData__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+fun LogData__initFields(this: i64) -> i64 {
+    LogData__uset_MAX(this, 5000000);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogData__uset_extension(this, jr_literal(&jls_3ec4f7e632d1, ("log" as ptr<u8>), 3));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogData__uset_backupFileExt(this, jr_concat(jr_concat(jr_concat(jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()), jr_literal(&jls_2dfb4b84c1e1, ("bak" as ptr<u8>), 3)), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jr_literal(&jls_372ee9ccac38, ("txt" as ptr<u8>), 3)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogData__uset_ALLBINARY(this, jr_literal(&jls_d04f3b025635, ("allbinary" as ptr<u8>), 9));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogData__uset_NAME(this, jr_literal(&jls_8e06a8fe11f1, ("LOG_NAME" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogData__uset_DESCRIPTION(this, jr_literal(&jls_abf0bdede359, ("LOG_DESCRIPTION" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun LogData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return LogData__initFields(this);
+    return 0;
+}
+fun LogData__new_0() -> i64 {
+    LogData__clinit();
+    var this: i64 = jnew(jcid_LogData, jsize_LogData);
+    LogData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_3ec4f7e632d1: i64 = 0;
+static jls_2dfb4b84c1e1: i64 = 0;
+static jls_372ee9ccac38: i64 = 0;
+static jls_d04f3b025635: i64 = 0;
+static jls_8e06a8fe11f1: i64 = 0;
+static jls_abf0bdede359: i64 = 0;
+

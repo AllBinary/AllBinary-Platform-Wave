@@ -1,0 +1,65 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage admin.tags
+// jclass AbTagData extends Object
+static AbTagData__sinit: i64 = 0;
+static AbTagData__sv_PARENT: i64 = 0;
+fun AbTagData__sget_PARENT() -> i64 {
+    AbTagData__clinit();
+    return AbTagData__sv_PARENT;
+    return 0;
+}
+fun AbTagData__sset_PARENT(v: i64) -> i64 {
+    AbTagData__clinit();
+    AbTagData__sv_PARENT = v;
+    return v;
+    return 0;
+}
+fun AbTagData__clinit() -> i64 {
+    if ((AbTagData__sinit != 0)) {
+        return 0;
+    }
+    AbTagData__sinit = 1;
+    Object__clinit();
+    AbTagData__sv_PARENT = jr_literal(&jls_37e986de6367, ("TAG_PARENT" as ptr<u8>), 10);
+    return 0;
+    return 0;
+}
+fun AbTagData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun AbTagData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AbTagData__initFields(this);
+    return 0;
+    return 0;
+}
+fun AbTagData__new_0() -> i64 {
+    AbTagData__clinit();
+    var this: i64 = jnew(jcid_AbTagData, jsize_AbTagData);
+    AbTagData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_37e986de6367: i64 = 0;
+

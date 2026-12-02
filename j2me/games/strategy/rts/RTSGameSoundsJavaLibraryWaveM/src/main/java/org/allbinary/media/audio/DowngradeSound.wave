@@ -1,0 +1,70 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2002 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.audio
+// jclass DowngradeSound extends CompositeSound
+static DowngradeSound__sinit: i64 = 0;
+static DowngradeSound__sv_soundInterface: i64 = 0;
+fun DowngradeSound__sget_soundInterface() -> i64 {
+    DowngradeSound__clinit();
+    return DowngradeSound__sv_soundInterface;
+    return 0;
+}
+fun DowngradeSound__sset_soundInterface(v: i64) -> i64 {
+    DowngradeSound__clinit();
+    DowngradeSound__sv_soundInterface = v;
+    return v;
+    return 0;
+}
+fun DowngradeSound__clinit() -> i64 {
+    if ((DowngradeSound__sinit != 0)) {
+        return 0;
+    }
+    DowngradeSound__sinit = 1;
+    CompositeSound__clinit();
+    DowngradeSound__sv_soundInterface = DowngradeSound__new_0();
+    return 0;
+    return 0;
+}
+fun DowngradeSound__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun DowngradeSound__init_0(this: i64) -> i64 {
+    CompositeSound__init_1(this, jr_literal(&jls_478db133be2f, ("resource:/wav/downgrade.wav" as ptr<u8>), 27));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    DowngradeSound__initFields(this);
+    return 0;
+    return 0;
+}
+fun DowngradeSound__new_0() -> i64 {
+    DowngradeSound__clinit();
+    var this: i64 = jnew(jcid_DowngradeSound, jsize_DowngradeSound);
+    DowngradeSound__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun DowngradeSound__s_getInstance_0() -> i64 {
+    DowngradeSound__clinit();
+    return DowngradeSound__sget_soundInterface();
+    return 0;
+    return 0;
+}
+static jls_478db133be2f: i64 = 0;
+

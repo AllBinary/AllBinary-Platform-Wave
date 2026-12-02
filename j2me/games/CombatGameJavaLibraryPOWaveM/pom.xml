@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMWave</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMWave</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryWaveM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryWaveM</module>
+
+        <module>../../../physics/MovementJavaLibraryWaveM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryWaveM</module>
+        <module>../../games/PickupGameJavaLibraryWaveM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryWaveM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryWaveM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryWaveM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryWaveM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryWaveM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryWaveM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryWaveM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryWaveM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryWaveM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryWaveM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryWaveM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryWaveM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryWaveM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryWaveM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryWaveM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryWaveM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryWaveM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryWaveM</module>
+        <module>../../games/CollisionLibraryWaveM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryWaveM</module>
+
+        <module>../../games/PickupLayerJavaLibraryWaveM</module>
+
+        <module>../../games/DamageGameJavaLibraryWaveM</module>
+        <module>../../games/DropJavaLibraryWaveM</module>
+        <module>../../games/WeaponLayerJavaLibraryWaveM</module>
+
+        <module>../../games/CombatGameJavaLibraryWaveM</module>
+        <module>../../games/LifeJavaLibraryWaveM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryWaveM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryWaveM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryWaveM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryWaveM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryWaveM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryWaveM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryWaveM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryWaveM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackWaveP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workwave/j2me/games/strategy/rts/RTSGameJavaLibraryWaveP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryWaveP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryWaveM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryWaveM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryWaveM</module>
+
+        <module>../../input/TrackingEventJavaLibraryWaveM</module>
+        <module>../../../game/behavior/BehaviorLibraryWaveP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryWaveP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryWaveM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryWaveM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryWaveM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryWaveM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

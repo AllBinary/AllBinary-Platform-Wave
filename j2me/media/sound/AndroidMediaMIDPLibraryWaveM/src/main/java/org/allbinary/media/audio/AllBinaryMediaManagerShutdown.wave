@@ -1,0 +1,79 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.audio
+// jclass AllBinaryMediaManagerShutdown extends Object
+static AllBinaryMediaManagerShutdown__sinit: i64 = 0;
+static AllBinaryMediaManagerShutdown__sv_instance: i64 = 0;
+fun AllBinaryMediaManagerShutdown__sget_instance() -> i64 {
+    AllBinaryMediaManagerShutdown__clinit();
+    return AllBinaryMediaManagerShutdown__sv_instance;
+    return 0;
+}
+fun AllBinaryMediaManagerShutdown__sset_instance(v: i64) -> i64 {
+    AllBinaryMediaManagerShutdown__clinit();
+    AllBinaryMediaManagerShutdown__sv_instance = v;
+    return v;
+    return 0;
+}
+fun AllBinaryMediaManagerShutdown__clinit() -> i64 {
+    if ((AllBinaryMediaManagerShutdown__sinit != 0)) {
+        return 0;
+    }
+    AllBinaryMediaManagerShutdown__sinit = 1;
+    Object__clinit();
+    AllBinaryMediaManagerShutdown__sv_instance = AllBinaryMediaManagerShutdown__new_0();
+    return 0;
+    return 0;
+}
+fun AllBinaryMediaManagerShutdown__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun AllBinaryMediaManagerShutdown__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return AllBinaryMediaManagerShutdown__initFields(this);
+    return 0;
+}
+fun AllBinaryMediaManagerShutdown__new_0() -> i64 {
+    AllBinaryMediaManagerShutdown__clinit();
+    var this: i64 = jnew(jcid_AllBinaryMediaManagerShutdown, jsize_AllBinaryMediaManagerShutdown);
+    AllBinaryMediaManagerShutdown__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun AllBinaryMediaManagerShutdown__s_shutdown_1__pO(p_soundsFactoryInterface: i64) -> i64 {
+    AllBinaryMediaManagerShutdown__clinit();
+    var l_soundsFactoryInterface: i64 = p_soundsFactoryInterface;
+    var l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(l_logUtil, jr_literal(&jls_ff399e242558, ("No Media Shutdown for Android Process" as ptr<u8>), 37), AllBinaryMediaManagerShutdown__sget_instance(), jr_literal(&jls_cd794c60d5c4, ("shutdown" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+static jls_ff399e242558: i64 = 0;
+static jls_cd794c60d5c4: i64 = 0;
+

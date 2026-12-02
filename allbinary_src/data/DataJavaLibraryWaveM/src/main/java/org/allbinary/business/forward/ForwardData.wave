@@ -1,0 +1,86 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.forward
+// jclass ForwardData extends Object
+// jfield ForwardData PAGE NAME VALUE
+static ForwardData__sinit: i64 = 0;
+static ForwardData__sv_instance: i64 = 0;
+fun ForwardData__sget_instance() -> i64 {
+    ForwardData__clinit();
+    return ForwardData__sv_instance;
+    return 0;
+}
+fun ForwardData__sset_instance(v: i64) -> i64 {
+    ForwardData__clinit();
+    ForwardData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun ForwardData__clinit() -> i64 {
+    if ((ForwardData__sinit != 0)) {
+        return 0;
+    }
+    ForwardData__sinit = 1;
+    Object__clinit();
+    ForwardData__sv_instance = ForwardData__new_0();
+    return 0;
+    return 0;
+}
+fun ForwardData__initFields(this: i64) -> i64 {
+    ForwardData__uset_PAGE(this, jr_literal(&jls_d9666e2ab477, ("FORWARD_PAGE" as ptr<u8>), 12));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ForwardData__uset_NAME(this, jr_literal(&jls_5ca7600b5fa7, ("FORWARD_NAME" as ptr<u8>), 12));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ForwardData__uset_VALUE(this, jr_literal(&jls_83c6f4d2c1a3, ("FORWARD_VALUE" as ptr<u8>), 13));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun ForwardData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ForwardData__initFields(this);
+    return 0;
+    return 0;
+}
+fun ForwardData__new_0() -> i64 {
+    ForwardData__clinit();
+    var this: i64 = jnew(jcid_ForwardData, jsize_ForwardData);
+    ForwardData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun ForwardData__s_getInstance_0() -> i64 {
+    ForwardData__clinit();
+    return ForwardData__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_d9666e2ab477: i64 = 0;
+static jls_5ca7600b5fa7: i64 = 0;
+static jls_83c6f4d2c1a3: i64 = 0;
+

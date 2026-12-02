@@ -1,0 +1,110 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.graphics.geography.map.topview
+// jclass BasicTopViewGeographicMapStrings extends Object
+// jfield BasicTopViewGeographicMapStrings DEFAULT OTHER WALL OFF_MAP FLOOR DOOR STAIRS_UP STAIRS_DOWN
+static BasicTopViewGeographicMapStrings__sinit: i64 = 0;
+static BasicTopViewGeographicMapStrings__sv_instance: i64 = 0;
+fun BasicTopViewGeographicMapStrings__sget_instance() -> i64 {
+    BasicTopViewGeographicMapStrings__clinit();
+    return BasicTopViewGeographicMapStrings__sv_instance;
+    return 0;
+}
+fun BasicTopViewGeographicMapStrings__sset_instance(v: i64) -> i64 {
+    BasicTopViewGeographicMapStrings__clinit();
+    BasicTopViewGeographicMapStrings__sv_instance = v;
+    return v;
+    return 0;
+}
+fun BasicTopViewGeographicMapStrings__clinit() -> i64 {
+    if ((BasicTopViewGeographicMapStrings__sinit != 0)) {
+        return 0;
+    }
+    BasicTopViewGeographicMapStrings__sinit = 1;
+    Object__clinit();
+    BasicTopViewGeographicMapStrings__sv_instance = BasicTopViewGeographicMapStrings__new_0();
+    return 0;
+    return 0;
+}
+fun BasicTopViewGeographicMapStrings__initFields(this: i64) -> i64 {
+    BasicTopViewGeographicMapStrings__uset_DEFAULT(this, jr_literal(&jls_177e6c1d9a4c, ("Default" as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicTopViewGeographicMapStrings__uset_OTHER(this, jr_literal(&jls_b7d14cf12c75, ("Other" as ptr<u8>), 5));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicTopViewGeographicMapStrings__uset_WALL(this, jr_literal(&jls_461355a07cf9, ("Wall" as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicTopViewGeographicMapStrings__uset_OFF_MAP(this, jr_literal(&jls_97af000a4554, ("OffMap" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicTopViewGeographicMapStrings__uset_FLOOR(this, jr_literal(&jls_8c9e90d7ea28, ("Floor" as ptr<u8>), 5));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicTopViewGeographicMapStrings__uset_DOOR(this, jr_literal(&jls_fba700adc024, ("Door" as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicTopViewGeographicMapStrings__uset_STAIRS_UP(this, jr_literal(&jls_21282efe526f, ("StairsUp" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicTopViewGeographicMapStrings__uset_STAIRS_DOWN(this, jr_literal(&jls_e38c3337d71a, ("StairsDown" as ptr<u8>), 10));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun BasicTopViewGeographicMapStrings__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return BasicTopViewGeographicMapStrings__initFields(this);
+    return 0;
+}
+fun BasicTopViewGeographicMapStrings__new_0() -> i64 {
+    BasicTopViewGeographicMapStrings__clinit();
+    var this: i64 = jnew(jcid_BasicTopViewGeographicMapStrings, jsize_BasicTopViewGeographicMapStrings);
+    BasicTopViewGeographicMapStrings__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun BasicTopViewGeographicMapStrings__s_getInstance_0() -> i64 {
+    BasicTopViewGeographicMapStrings__clinit();
+    return BasicTopViewGeographicMapStrings__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_177e6c1d9a4c: i64 = 0;
+static jls_b7d14cf12c75: i64 = 0;
+static jls_461355a07cf9: i64 = 0;
+static jls_97af000a4554: i64 = 0;
+static jls_8c9e90d7ea28: i64 = 0;
+static jls_fba700adc024: i64 = 0;
+static jls_21282efe526f: i64 = 0;
+static jls_e38c3337d71a: i64 = 0;
+

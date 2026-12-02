@@ -1,0 +1,143 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.dhtml.html.input
+// jclass HtmlInput extends HtmlTag
+// jfield HtmlInput END STARTINPUT ENDINPUT TYPE NAME before type name after
+static HtmlInput__sinit: i64 = 0;
+fun HtmlInput__clinit() -> i64 {
+    if ((HtmlInput__sinit != 0)) {
+        return 0;
+    }
+    HtmlInput__sinit = 1;
+    HtmlTag__clinit();
+    return 0;
+    return 0;
+}
+fun HtmlInput__initFields(this: i64) -> i64 {
+    HtmlInput__uset_END(this, jr_literal(&jls_d1ceac32928c, (">" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlInput__uset_STARTINPUT(this, jr_literal(&jls_b65157897658, ("<INPUT " as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlInput__uset_ENDINPUT(this, jr_literal(&jls_6359fbdf3b76, ("</INPUT>" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlInput__uset_TYPE(this, jr_literal(&jls_b1a3a1f79d66, ("TYPE=\"" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlInput__uset_NAME(this, jr_literal(&jls_28d814ee82b2, ("NAME=\"" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun HtmlInput__init_4(this: i64, p_before: i64, p_type: i64, p_name: i64, p_after: i64) -> i64 {
+    var l_before: i64 = p_before;
+    var l_type: i64 = p_type;
+    var l_name: i64 = p_name;
+    var l_after: i64 = p_after;
+    HtmlTag__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlInput__initFields(this);
+    HtmlInput__uset_before(this, l_before);
+    HtmlInput__uset_type(this, l_type);
+    HtmlInput__uset_name(this, l_name);
+    HtmlInput__uset_after(this, l_after);
+    return 0;
+    return 0;
+}
+fun HtmlInput__new_4(p_before: i64, p_type: i64, p_name: i64, p_after: i64) -> i64 {
+    HtmlInput__clinit();
+    var this: i64 = jnew(jcid_HtmlInput, jsize_HtmlInput);
+    HtmlInput__init_4(this, p_before, p_type, p_name, p_after);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun HtmlInput__m_toString_0(this: i64) -> i64 {
+    var l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_result: i64 = jgetf_EMPTY_STRING(l_stringUtil);
+    var l_attributeKeys: i64 = jm_toArray_0(jm_keySet_0(HtmlInput__uget_otherAttributes(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_attributeSize: i64 = jr_alen(l_attributeKeys);
+    l_result = HtmlInput__uget_before(this);
+    l_result = jr_concat(l_result, HtmlInput__uget_STARTINPUT(this));
+    l_result = jr_concat(l_result, HtmlInput__uget_TYPE(this));
+    l_result = jr_concat(l_result, HtmlInput__uget_type(this));
+    l_result = jr_concat(l_result, jr_literal(&jls_a63489c0eaae, ("\" " as ptr<u8>), 2));
+    l_result = jr_concat(l_result, HtmlInput__uget_NAME(this));
+    l_result = jr_concat(l_result, HtmlInput__uget_name(this));
+    l_result = jr_concat(l_result, jr_literal(&jls_a63489c0eaae, ("\" " as ptr<u8>), 2));
+    if (true) {
+        var l_i: i64 = 0;
+        var jfirst_N67178: bool = true;
+        while (true) {
+            if ((!jfirst_N67178)) {
+                l_i = ji((l_i + 1));
+            }
+            jfirst_N67178 = false;
+            if ((!jt(jb((l_i < l_attributeSize))))) {
+                break;
+            }
+            var l_key: i64 = jr_aget(l_attributeKeys, l_i);
+            if ((jexc != 0)) {
+                break;
+            }
+            var l_value: i64 = jm_get_1__hS(HtmlInput__uget_otherAttributes(this), l_key);
+            if ((jexc != 0)) {
+                break;
+            }
+            if (jt(jb((jt(jb((l_value != 0))) && jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0))))))) {
+                l_result = jr_concat(l_result, l_key);
+                l_result = jr_concat(l_result, jr_literal(&jls_6900e59c88ec, ("=\"" as ptr<u8>), 2));
+                l_result = jr_concat(l_result, l_value);
+                l_result = jr_concat(l_result, jr_literal(&jls_a63489c0eaae, ("\" " as ptr<u8>), 2));
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_result = jr_concat(l_result, HtmlInput__uget_END(this));
+    l_result = jr_concat(l_result, HtmlInput__uget_ENDINPUT(this));
+    l_result = jr_concat(l_result, HtmlInput__uget_after(this));
+    return l_result;
+    return 0;
+    return 0;
+}
+static jls_d1ceac32928c: i64 = 0;
+static jls_b65157897658: i64 = 0;
+static jls_6359fbdf3b76: i64 = 0;
+static jls_b1a3a1f79d66: i64 = 0;
+static jls_28d814ee82b2: i64 = 0;
+static jls_a63489c0eaae: i64 = 0;
+static jls_6900e59c88ec: i64 = 0;
+

@@ -1,0 +1,69 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.image.opengles
+// jclass ModifierOpenGLESImageProcessor extends OpenGLESImageProcessor
+static ModifierOpenGLESImageProcessor__sinit: i64 = 0;
+static ModifierOpenGLESImageProcessor__sv_instanceC: i64 = 0;
+fun ModifierOpenGLESImageProcessor__sget_instanceC() -> i64 {
+    ModifierOpenGLESImageProcessor__clinit();
+    return ModifierOpenGLESImageProcessor__sv_instanceC;
+    return 0;
+}
+fun ModifierOpenGLESImageProcessor__sset_instanceC(v: i64) -> i64 {
+    ModifierOpenGLESImageProcessor__clinit();
+    ModifierOpenGLESImageProcessor__sv_instanceC = v;
+    return v;
+    return 0;
+}
+fun ModifierOpenGLESImageProcessor__clinit() -> i64 {
+    if ((ModifierOpenGLESImageProcessor__sinit != 0)) {
+        return 0;
+    }
+    ModifierOpenGLESImageProcessor__sinit = 1;
+    OpenGLESImageProcessor__clinit();
+    ModifierOpenGLESImageProcessor__sv_instanceC = ModifierOpenGLESImageProcessor__new_0();
+    return 0;
+    return 0;
+}
+fun ModifierOpenGLESImageProcessor__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun ModifierOpenGLESImageProcessor__init_0(this: i64) -> i64 {
+    OpenGLESImageProcessor__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return ModifierOpenGLESImageProcessor__initFields(this);
+    return 0;
+}
+fun ModifierOpenGLESImageProcessor__new_0() -> i64 {
+    ModifierOpenGLESImageProcessor__clinit();
+    var this: i64 = jnew(jcid_ModifierOpenGLESImageProcessor, jsize_ModifierOpenGLESImageProcessor);
+    ModifierOpenGLESImageProcessor__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun ModifierOpenGLESImageProcessor__s_getInstance_0() -> i64 {
+    ModifierOpenGLESImageProcessor__clinit();
+    return ModifierOpenGLESImageProcessor__sget_instanceC();
+    return 0;
+    return 0;
+}
+

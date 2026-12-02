@@ -1,0 +1,205 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.inventory.basket
+// jclass BasketData extends Object
+static BasketData__sinit: i64 = 0;
+static BasketData__sv_BASKET: i64 = 0;
+fun BasketData__sget_BASKET() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_BASKET;
+    return 0;
+}
+fun BasketData__sset_BASKET(v: i64) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_BASKET = v;
+    return v;
+    return 0;
+}
+static BasketData__sv_NAME: i64 = 0;
+fun BasketData__sget_NAME() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_NAME;
+    return 0;
+}
+fun BasketData__sset_NAME(v: i64) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_NAME = v;
+    return v;
+    return 0;
+}
+static BasketData__sv_BASKETREVIEW: i64 = 0;
+fun BasketData__sget_BASKETREVIEW() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_BASKETREVIEW;
+    return 0;
+}
+fun BasketData__sset_BASKETREVIEW(v: i64) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_BASKETREVIEW = v;
+    return v;
+    return 0;
+}
+static BasketData__sv_TOTALWEIGHT: i64 = 0;
+fun BasketData__sget_TOTALWEIGHT() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_TOTALWEIGHT;
+    return 0;
+}
+fun BasketData__sset_TOTALWEIGHT(v: i64) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_TOTALWEIGHT = v;
+    return v;
+    return 0;
+}
+static BasketData__sv_ITEMTOTAL: i64 = 0;
+fun BasketData__sget_ITEMTOTAL() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_ITEMTOTAL;
+    return 0;
+}
+fun BasketData__sset_ITEMTOTAL(v: i64) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_ITEMTOTAL = v;
+    return v;
+    return 0;
+}
+static BasketData__sv_ITEMTOTALINBASKET: i64 = 0;
+fun BasketData__sget_ITEMTOTALINBASKET() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_ITEMTOTALINBASKET;
+    return 0;
+}
+fun BasketData__sset_ITEMTOTALINBASKET(v: i64) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_ITEMTOTALINBASKET = v;
+    return v;
+    return 0;
+}
+static BasketData__sv_SUBTOTAL: i64 = 0;
+fun BasketData__sget_SUBTOTAL() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_SUBTOTAL;
+    return 0;
+}
+fun BasketData__sset_SUBTOTAL(v: i64) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_SUBTOTAL = v;
+    return v;
+    return 0;
+}
+static BasketData__sv_ISEMPTY: i64 = 0;
+fun BasketData__sget_ISEMPTY() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_ISEMPTY;
+    return 0;
+}
+fun BasketData__sset_ISEMPTY(v: i64) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_ISEMPTY = v;
+    return v;
+    return 0;
+}
+static BasketData__sv_INSERT: i64 = 0;
+fun BasketData__sget_INSERT() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_INSERT;
+    return 0;
+}
+fun BasketData__sset_INSERT(v: i64) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_INSERT = v;
+    return v;
+    return 0;
+}
+static BasketData__sv_DELETE: i64 = 0;
+fun BasketData__sget_DELETE() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_DELETE;
+    return 0;
+}
+fun BasketData__sset_DELETE(v: i64) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_DELETE = v;
+    return v;
+    return 0;
+}
+static BasketData__sv_ADJUST: i64 = 0;
+fun BasketData__sget_ADJUST() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_ADJUST;
+    return 0;
+}
+fun BasketData__sset_ADJUST(v: i64) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_ADJUST = v;
+    return v;
+    return 0;
+}
+fun BasketData__clinit() -> i64 {
+    if ((BasketData__sinit != 0)) {
+        return 0;
+    }
+    BasketData__sinit = 1;
+    Object__clinit();
+    BasketData__sv_BASKET = jr_literal(&jls_a71a83a0de4d, ("BASKET" as ptr<u8>), 6);
+    BasketData__sv_NAME = jr_literal(&jls_27f2dc33a55a, ("NAME" as ptr<u8>), 4);
+    BasketData__sv_BASKETREVIEW = jr_literal(&jls_0046b24c5d97, ("BASKET_REVIEW" as ptr<u8>), 13);
+    BasketData__sv_TOTALWEIGHT = jr_literal(&jls_33927f933fbf, ("BASKET_TOTALWEIGTH" as ptr<u8>), 18);
+    BasketData__sv_ITEMTOTAL = jr_literal(&jls_0ef541e3f41e, ("BASKET_ITEMTOTAL" as ptr<u8>), 16);
+    BasketData__sv_ITEMTOTALINBASKET = jr_literal(&jls_829cd6aac20b, ("BASKET_ITEMTOTALINBASKET" as ptr<u8>), 24);
+    BasketData__sv_SUBTOTAL = jr_literal(&jls_0d94df85de1a, ("BASKET_SUBTOTAL" as ptr<u8>), 15);
+    BasketData__sv_ISEMPTY = jr_literal(&jls_37a9e3b1817e, ("BASKET_ISEMPTY" as ptr<u8>), 14);
+    BasketData__sv_INSERT = jr_literal(&jls_355e2d399985, ("BASKET_INSERT" as ptr<u8>), 13);
+    BasketData__sv_DELETE = jr_literal(&jls_7cbcefc3359b, ("BASKET_DELETE" as ptr<u8>), 13);
+    BasketData__sv_ADJUST = jr_literal(&jls_e1a2da54f227, ("BASKET_ADJUST" as ptr<u8>), 13);
+    return 0;
+    return 0;
+}
+fun BasketData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun BasketData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasketData__initFields(this);
+    return 0;
+    return 0;
+}
+fun BasketData__new_0() -> i64 {
+    BasketData__clinit();
+    var this: i64 = jnew(jcid_BasketData, jsize_BasketData);
+    BasketData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_a71a83a0de4d: i64 = 0;
+static jls_27f2dc33a55a: i64 = 0;
+static jls_0046b24c5d97: i64 = 0;
+static jls_33927f933fbf: i64 = 0;
+static jls_0ef541e3f41e: i64 = 0;
+static jls_829cd6aac20b: i64 = 0;
+static jls_0d94df85de1a: i64 = 0;
+static jls_37a9e3b1817e: i64 = 0;
+static jls_355e2d399985: i64 = 0;
+static jls_7cbcefc3359b: i64 = 0;
+static jls_e1a2da54f227: i64 = 0;
+

@@ -1,0 +1,101 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.context.modules.storefront.statistics.orders.history
+// jclass StoreFrontOrdersHistoryStatisticsData extends Object
+// jfield StoreFrontOrdersHistoryStatisticsData NAME NUMBEROFORDERS SUBTOTAL SHIPPINGCOST TAXES TOTAL
+static StoreFrontOrdersHistoryStatisticsData__sinit: i64 = 0;
+static StoreFrontOrdersHistoryStatisticsData__sv_instance: i64 = 0;
+fun StoreFrontOrdersHistoryStatisticsData__sget_instance() -> i64 {
+    StoreFrontOrdersHistoryStatisticsData__clinit();
+    return StoreFrontOrdersHistoryStatisticsData__sv_instance;
+    return 0;
+}
+fun StoreFrontOrdersHistoryStatisticsData__sset_instance(v: i64) -> i64 {
+    StoreFrontOrdersHistoryStatisticsData__clinit();
+    StoreFrontOrdersHistoryStatisticsData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun StoreFrontOrdersHistoryStatisticsData__clinit() -> i64 {
+    if ((StoreFrontOrdersHistoryStatisticsData__sinit != 0)) {
+        return 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__sinit = 1;
+    Object__clinit();
+    StoreFrontOrdersHistoryStatisticsData__sv_instance = StoreFrontOrdersHistoryStatisticsData__new_0();
+    return 0;
+    return 0;
+}
+fun StoreFrontOrdersHistoryStatisticsData__initFields(this: i64) -> i64 {
+    StoreFrontOrdersHistoryStatisticsData__uset_NAME(this, jr_literal(&jls_487452efb8b6, ("STOREFRONT_ORDERS_HISTORY_STATISTICS_NAME" as ptr<u8>), 41));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_NUMBEROFORDERS(this, jr_literal(&jls_e0a025b81f7d, ("STOREFRONT_ORDERS_HISTORY_STATISTICS_NUMBER_OF_ORDERS" as ptr<u8>), 53));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_SUBTOTAL(this, jr_literal(&jls_17d414ef7933, ("STOREFRONT_ORDERS_HISTORY_STATISTICS_SUBTOTAL" as ptr<u8>), 45));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_SHIPPINGCOST(this, jr_literal(&jls_5e38b226e8ac, ("STOREFRONT_ORDERS_HISTORY_STATISTICS_SHIPPINGCOST" as ptr<u8>), 49));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_TAXES(this, jr_literal(&jls_beab56304a9c, ("STOREFRONT_ORDERS_HISTORY_STATISTICS_TAXES" as ptr<u8>), 42));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_TOTAL(this, jr_literal(&jls_fde56fcabc9b, ("STOREFRONT_ORDERS_HISTORY_STATISTICS_TOTAL" as ptr<u8>), 42));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun StoreFrontOrdersHistoryStatisticsData__s_getInstance_0() -> i64 {
+    StoreFrontOrdersHistoryStatisticsData__clinit();
+    return StoreFrontOrdersHistoryStatisticsData__sget_instance();
+    return 0;
+    return 0;
+}
+fun StoreFrontOrdersHistoryStatisticsData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__initFields(this);
+    return 0;
+    return 0;
+}
+fun StoreFrontOrdersHistoryStatisticsData__new_0() -> i64 {
+    StoreFrontOrdersHistoryStatisticsData__clinit();
+    var this: i64 = jnew(jcid_StoreFrontOrdersHistoryStatisticsData, jsize_StoreFrontOrdersHistoryStatisticsData);
+    StoreFrontOrdersHistoryStatisticsData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_487452efb8b6: i64 = 0;
+static jls_e0a025b81f7d: i64 = 0;
+static jls_17d414ef7933: i64 = 0;
+static jls_5e38b226e8ac: i64 = 0;
+static jls_beab56304a9c: i64 = 0;
+static jls_fde56fcabc9b: i64 = 0;
+

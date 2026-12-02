@@ -1,0 +1,121 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.control.contraints.display.browser
+// jclass DisplayInBrowserContraintsData extends Object
+static DisplayInBrowserContraintsData__sinit: i64 = 0;
+static DisplayInBrowserContraintsData__sv_NAME: i64 = 0;
+fun DisplayInBrowserContraintsData__sget_NAME() -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    return DisplayInBrowserContraintsData__sv_NAME;
+    return 0;
+}
+fun DisplayInBrowserContraintsData__sset_NAME(v: i64) -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    DisplayInBrowserContraintsData__sv_NAME = v;
+    return v;
+    return 0;
+}
+static DisplayInBrowserContraintsData__sv_FRAMEABLE: i64 = 0;
+fun DisplayInBrowserContraintsData__sget_FRAMEABLE() -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    return DisplayInBrowserContraintsData__sv_FRAMEABLE;
+    return 0;
+}
+fun DisplayInBrowserContraintsData__sset_FRAMEABLE(v: i64) -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    DisplayInBrowserContraintsData__sv_FRAMEABLE = v;
+    return v;
+    return 0;
+}
+static DisplayInBrowserContraintsData__sv_MOUNTABLE: i64 = 0;
+fun DisplayInBrowserContraintsData__sget_MOUNTABLE() -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    return DisplayInBrowserContraintsData__sv_MOUNTABLE;
+    return 0;
+}
+fun DisplayInBrowserContraintsData__sset_MOUNTABLE(v: i64) -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    DisplayInBrowserContraintsData__sv_MOUNTABLE = v;
+    return v;
+    return 0;
+}
+static DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE: i64 = 0;
+fun DisplayInBrowserContraintsData__sget_QUICKFRAMEABLE() -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    return DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE;
+    return 0;
+}
+fun DisplayInBrowserContraintsData__sset_QUICKFRAMEABLE(v: i64) -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE = v;
+    return v;
+    return 0;
+}
+static DisplayInBrowserContraintsData__sv_MOUNTABLELINK: i64 = 0;
+fun DisplayInBrowserContraintsData__sget_MOUNTABLELINK() -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    return DisplayInBrowserContraintsData__sv_MOUNTABLELINK;
+    return 0;
+}
+fun DisplayInBrowserContraintsData__sset_MOUNTABLELINK(v: i64) -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    DisplayInBrowserContraintsData__sv_MOUNTABLELINK = v;
+    return v;
+    return 0;
+}
+fun DisplayInBrowserContraintsData__clinit() -> i64 {
+    if ((DisplayInBrowserContraintsData__sinit != 0)) {
+        return 0;
+    }
+    DisplayInBrowserContraintsData__sinit = 1;
+    Object__clinit();
+    DisplayInBrowserContraintsData__sv_NAME = jr_literal(&jls_f5782f32d3cb, ("DISPLAYBROWSERCONSTRAINTS_NAME" as ptr<u8>), 30);
+    DisplayInBrowserContraintsData__sv_FRAMEABLE = jr_literal(&jls_78ee3e6969d0, ("DISPLAYBROWSERCONSTRAINTS_FRAMEABLE" as ptr<u8>), 35);
+    DisplayInBrowserContraintsData__sv_MOUNTABLE = jr_literal(&jls_62d7aa10b09c, ("DISPLAYBROWSERCONSTRAINTS_MOUNTABLE" as ptr<u8>), 35);
+    DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE = jr_literal(&jls_0eb590c62e1d, ("DISPLAYBROWSERCONSTRAINTS_QUICKFRAMEABLE" as ptr<u8>), 40);
+    DisplayInBrowserContraintsData__sv_MOUNTABLELINK = jr_literal(&jls_ab3c525aca5e, ("DISPLAYBROWSERCONSTRAINTS_MOUNTABLELINK" as ptr<u8>), 39);
+    return 0;
+    return 0;
+}
+fun DisplayInBrowserContraintsData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun DisplayInBrowserContraintsData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    DisplayInBrowserContraintsData__initFields(this);
+    return 0;
+    return 0;
+}
+fun DisplayInBrowserContraintsData__new_0() -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    var this: i64 = jnew(jcid_DisplayInBrowserContraintsData, jsize_DisplayInBrowserContraintsData);
+    DisplayInBrowserContraintsData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_f5782f32d3cb: i64 = 0;
+static jls_78ee3e6969d0: i64 = 0;
+static jls_62d7aa10b09c: i64 = 0;
+static jls_0eb590c62e1d: i64 = 0;
+static jls_ab3c525aca5e: i64 = 0;
+

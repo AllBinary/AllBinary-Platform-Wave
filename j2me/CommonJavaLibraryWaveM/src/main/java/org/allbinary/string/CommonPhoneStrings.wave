@@ -1,0 +1,155 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.string
+// jclass CommonPhoneStrings extends Object
+// jfield CommonPhoneStrings UP DOWN LEFT RIGHT ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE POUND STAR FIRE
+static CommonPhoneStrings__sinit: i64 = 0;
+static CommonPhoneStrings__sv_instance: i64 = 0;
+fun CommonPhoneStrings__sget_instance() -> i64 {
+    CommonPhoneStrings__clinit();
+    return CommonPhoneStrings__sv_instance;
+    return 0;
+}
+fun CommonPhoneStrings__sset_instance(v: i64) -> i64 {
+    CommonPhoneStrings__clinit();
+    CommonPhoneStrings__sv_instance = v;
+    return v;
+    return 0;
+}
+fun CommonPhoneStrings__clinit() -> i64 {
+    if ((CommonPhoneStrings__sinit != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__sinit = 1;
+    Object__clinit();
+    CommonPhoneStrings__sv_instance = CommonPhoneStrings__new_0();
+    return 0;
+    return 0;
+}
+fun CommonPhoneStrings__initFields(this: i64) -> i64 {
+    CommonPhoneStrings__uset_UP(this, jr_literal(&jls_52409d53b735, ("UP" as ptr<u8>), 2));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__uset_DOWN(this, jr_literal(&jls_db0c1376b015, ("DOWN" as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__uset_LEFT(this, jr_literal(&jls_f98d149f443b, ("LEFT" as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__uset_RIGHT(this, jr_literal(&jls_38298b5e0d3e, ("RIGHT" as ptr<u8>), 5));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__uset_ZERO(this, jr_literal(&jls_0b2d23bec226, ("0" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__uset_ONE(this, jr_literal(&jls_e977d0990870, ("1" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__uset_TWO(this, jr_literal(&jls_241a22f22ed5, ("2" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__uset_THREE(this, jr_literal(&jls_87f315e57253, ("3" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__uset_FOUR(this, jr_literal(&jls_e3baf3a50554, ("4" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__uset_FIVE(this, jr_literal(&jls_52327c48d845, ("5" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__uset_SIX(this, jr_literal(&jls_361ed88a7e5c, ("6" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__uset_SEVEN(this, jr_literal(&jls_44d654bea256, ("7" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__uset_EIGHT(this, jr_literal(&jls_d5602902ca5f, ("8" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__uset_NINE(this, jr_literal(&jls_2edd63ba3f2a, ("9" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__uset_POUND(this, jr_literal(&jls_a25444ec5b28, ("#" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__uset_STAR(this, jr_literal(&jls_a474e0103bde, ("*" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonPhoneStrings__uset_FIRE(this, jr_literal(&jls_1c3e46f0a104, ("FIRE" as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun CommonPhoneStrings__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return CommonPhoneStrings__initFields(this);
+    return 0;
+}
+fun CommonPhoneStrings__new_0() -> i64 {
+    CommonPhoneStrings__clinit();
+    var this: i64 = jnew(jcid_CommonPhoneStrings, jsize_CommonPhoneStrings);
+    CommonPhoneStrings__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun CommonPhoneStrings__s_getInstance_0() -> i64 {
+    CommonPhoneStrings__clinit();
+    return CommonPhoneStrings__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_52409d53b735: i64 = 0;
+static jls_db0c1376b015: i64 = 0;
+static jls_f98d149f443b: i64 = 0;
+static jls_38298b5e0d3e: i64 = 0;
+static jls_0b2d23bec226: i64 = 0;
+static jls_e977d0990870: i64 = 0;
+static jls_241a22f22ed5: i64 = 0;
+static jls_87f315e57253: i64 = 0;
+static jls_e3baf3a50554: i64 = 0;
+static jls_52327c48d845: i64 = 0;
+static jls_361ed88a7e5c: i64 = 0;
+static jls_44d654bea256: i64 = 0;
+static jls_d5602902ca5f: i64 = 0;
+static jls_2edd63ba3f2a: i64 = 0;
+static jls_a25444ec5b28: i64 = 0;
+static jls_a474e0103bde: i64 = 0;
+static jls_1c3e46f0a104: i64 = 0;
+

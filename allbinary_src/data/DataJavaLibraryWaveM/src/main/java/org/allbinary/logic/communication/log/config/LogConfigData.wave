@@ -1,0 +1,86 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.log.config
+// jclass LogConfigData extends Object
+// jfield LogConfigData NAME DESCRIPTION FILE
+static LogConfigData__sinit: i64 = 0;
+static LogConfigData__sv_instance: i64 = 0;
+fun LogConfigData__sget_instance() -> i64 {
+    LogConfigData__clinit();
+    return LogConfigData__sv_instance;
+    return 0;
+}
+fun LogConfigData__sset_instance(v: i64) -> i64 {
+    LogConfigData__clinit();
+    LogConfigData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun LogConfigData__clinit() -> i64 {
+    if ((LogConfigData__sinit != 0)) {
+        return 0;
+    }
+    LogConfigData__sinit = 1;
+    Object__clinit();
+    LogConfigData__sv_instance = LogConfigData__new_0();
+    return 0;
+    return 0;
+}
+fun LogConfigData__initFields(this: i64) -> i64 {
+    LogConfigData__uset_NAME(this, jr_literal(&jls_c84dd6b2a00d, ("LOG_CONFIG_NAME" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigData__uset_DESCRIPTION(this, jr_literal(&jls_82e62dd5b31d, ("LOG_CONFIG_DESCRIPTION" as ptr<u8>), 22));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigData__uset_FILE(this, jr_literal(&jls_307851f0a5ed, ("LOG_CONFIG_FILE" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun LogConfigData__s_getInstance_0() -> i64 {
+    LogConfigData__clinit();
+    return LogConfigData__sget_instance();
+    return 0;
+    return 0;
+}
+fun LogConfigData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigData__initFields(this);
+    return 0;
+    return 0;
+}
+fun LogConfigData__new_0() -> i64 {
+    LogConfigData__clinit();
+    var this: i64 = jnew(jcid_LogConfigData, jsize_LogConfigData);
+    LogConfigData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_c84dd6b2a00d: i64 = 0;
+static jls_82e62dd5b31d: i64 = 0;
+static jls_307851f0a5ed: i64 = 0;
+

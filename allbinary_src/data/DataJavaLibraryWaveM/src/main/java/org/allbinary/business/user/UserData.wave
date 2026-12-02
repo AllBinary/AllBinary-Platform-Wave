@@ -1,0 +1,358 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user
+// jclass UserData extends Object
+static UserData__sinit: i64 = 0;
+static UserData__sv_MAXLEN: i64 = 0;
+fun UserData__sget_MAXLEN() -> i64 {
+    UserData__clinit();
+    return UserData__sv_MAXLEN;
+    return 0;
+}
+fun UserData__sset_MAXLEN(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_MAXLEN = v;
+    return v;
+    return 0;
+}
+static UserData__sv_NAME: i64 = 0;
+fun UserData__sget_NAME() -> i64 {
+    UserData__clinit();
+    return UserData__sv_NAME;
+    return 0;
+}
+fun UserData__sset_NAME(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_NAME = v;
+    return v;
+    return 0;
+}
+static UserData__sv_USERNAME: i64 = 0;
+fun UserData__sget_USERNAME() -> i64 {
+    UserData__clinit();
+    return UserData__sv_USERNAME;
+    return 0;
+}
+fun UserData__sset_USERNAME(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_USERNAME = v;
+    return v;
+    return 0;
+}
+static UserData__sv_PASSWORD: i64 = 0;
+fun UserData__sget_PASSWORD() -> i64 {
+    UserData__clinit();
+    return UserData__sv_PASSWORD;
+    return 0;
+}
+fun UserData__sset_PASSWORD(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_PASSWORD = v;
+    return v;
+    return 0;
+}
+static UserData__sv_PREFIXNAME: i64 = 0;
+fun UserData__sget_PREFIXNAME() -> i64 {
+    UserData__clinit();
+    return UserData__sv_PREFIXNAME;
+    return 0;
+}
+fun UserData__sset_PREFIXNAME(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_PREFIXNAME = v;
+    return v;
+    return 0;
+}
+static UserData__sv_FIRSTNAME: i64 = 0;
+fun UserData__sget_FIRSTNAME() -> i64 {
+    UserData__clinit();
+    return UserData__sv_FIRSTNAME;
+    return 0;
+}
+fun UserData__sset_FIRSTNAME(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_FIRSTNAME = v;
+    return v;
+    return 0;
+}
+static UserData__sv_LASTNAME: i64 = 0;
+fun UserData__sget_LASTNAME() -> i64 {
+    UserData__clinit();
+    return UserData__sv_LASTNAME;
+    return 0;
+}
+fun UserData__sset_LASTNAME(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_LASTNAME = v;
+    return v;
+    return 0;
+}
+static UserData__sv_MIDDLENAME: i64 = 0;
+fun UserData__sget_MIDDLENAME() -> i64 {
+    UserData__clinit();
+    return UserData__sv_MIDDLENAME;
+    return 0;
+}
+fun UserData__sset_MIDDLENAME(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_MIDDLENAME = v;
+    return v;
+    return 0;
+}
+static UserData__sv_SUFFIXNAME: i64 = 0;
+fun UserData__sget_SUFFIXNAME() -> i64 {
+    UserData__clinit();
+    return UserData__sv_SUFFIXNAME;
+    return 0;
+}
+fun UserData__sset_SUFFIXNAME(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_SUFFIXNAME = v;
+    return v;
+    return 0;
+}
+static UserData__sv_COMPANY: i64 = 0;
+fun UserData__sget_COMPANY() -> i64 {
+    UserData__clinit();
+    return UserData__sv_COMPANY;
+    return 0;
+}
+fun UserData__sset_COMPANY(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_COMPANY = v;
+    return v;
+    return 0;
+}
+static UserData__sv_POSITIONATCOMPANY: i64 = 0;
+fun UserData__sget_POSITIONATCOMPANY() -> i64 {
+    UserData__clinit();
+    return UserData__sv_POSITIONATCOMPANY;
+    return 0;
+}
+fun UserData__sset_POSITIONATCOMPANY(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_POSITIONATCOMPANY = v;
+    return v;
+    return 0;
+}
+static UserData__sv_MAINEMAIL: i64 = 0;
+fun UserData__sget_MAINEMAIL() -> i64 {
+    UserData__clinit();
+    return UserData__sv_MAINEMAIL;
+    return 0;
+}
+fun UserData__sset_MAINEMAIL(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_MAINEMAIL = v;
+    return v;
+    return 0;
+}
+static UserData__sv_SECONDARYEMAIL: i64 = 0;
+fun UserData__sget_SECONDARYEMAIL() -> i64 {
+    UserData__clinit();
+    return UserData__sv_SECONDARYEMAIL;
+    return 0;
+}
+fun UserData__sset_SECONDARYEMAIL(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_SECONDARYEMAIL = v;
+    return v;
+    return 0;
+}
+static UserData__sv_HOMEPHONE: i64 = 0;
+fun UserData__sget_HOMEPHONE() -> i64 {
+    UserData__clinit();
+    return UserData__sv_HOMEPHONE;
+    return 0;
+}
+fun UserData__sset_HOMEPHONE(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_HOMEPHONE = v;
+    return v;
+    return 0;
+}
+static UserData__sv_CELLPHONE: i64 = 0;
+fun UserData__sget_CELLPHONE() -> i64 {
+    UserData__clinit();
+    return UserData__sv_CELLPHONE;
+    return 0;
+}
+fun UserData__sset_CELLPHONE(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_CELLPHONE = v;
+    return v;
+    return 0;
+}
+static UserData__sv_WORKPHONE: i64 = 0;
+fun UserData__sget_WORKPHONE() -> i64 {
+    UserData__clinit();
+    return UserData__sv_WORKPHONE;
+    return 0;
+}
+fun UserData__sset_WORKPHONE(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_WORKPHONE = v;
+    return v;
+    return 0;
+}
+static UserData__sv_OTHERCONTACT: i64 = 0;
+fun UserData__sget_OTHERCONTACT() -> i64 {
+    UserData__clinit();
+    return UserData__sv_OTHERCONTACT;
+    return 0;
+}
+fun UserData__sset_OTHERCONTACT(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_OTHERCONTACT = v;
+    return v;
+    return 0;
+}
+static UserData__sv_ELECTRONICDEVICE: i64 = 0;
+fun UserData__sget_ELECTRONICDEVICE() -> i64 {
+    UserData__clinit();
+    return UserData__sv_ELECTRONICDEVICE;
+    return 0;
+}
+fun UserData__sset_ELECTRONICDEVICE(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_ELECTRONICDEVICE = v;
+    return v;
+    return 0;
+}
+static UserData__sv_FAX: i64 = 0;
+fun UserData__sget_FAX() -> i64 {
+    UserData__clinit();
+    return UserData__sv_FAX;
+    return 0;
+}
+fun UserData__sset_FAX(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_FAX = v;
+    return v;
+    return 0;
+}
+static UserData__sv_SECRET: i64 = 0;
+fun UserData__sget_SECRET() -> i64 {
+    UserData__clinit();
+    return UserData__sv_SECRET;
+    return 0;
+}
+fun UserData__sset_SECRET(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_SECRET = v;
+    return v;
+    return 0;
+}
+static UserData__sv_PERMISSIONS: i64 = 0;
+fun UserData__sget_PERMISSIONS() -> i64 {
+    UserData__clinit();
+    return UserData__sv_PERMISSIONS;
+    return 0;
+}
+fun UserData__sset_PERMISSIONS(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_PERMISSIONS = v;
+    return v;
+    return 0;
+}
+static UserData__sv_CONFIGURATION: i64 = 0;
+fun UserData__sget_CONFIGURATION() -> i64 {
+    UserData__clinit();
+    return UserData__sv_CONFIGURATION;
+    return 0;
+}
+fun UserData__sset_CONFIGURATION(v: i64) -> i64 {
+    UserData__clinit();
+    UserData__sv_CONFIGURATION = v;
+    return v;
+    return 0;
+}
+fun UserData__clinit() -> i64 {
+    if ((UserData__sinit != 0)) {
+        return 0;
+    }
+    UserData__sinit = 1;
+    Object__clinit();
+    UserData__sv_MAXLEN = 250;
+    UserData__sv_NAME = jr_literal(&jls_9d35bd3d4d25, ("USER_NAME" as ptr<u8>), 9);
+    UserData__sv_USERNAME = jr_literal(&jls_4d0f42f74451, ("CUSTOMER_USER_NAME" as ptr<u8>), 18);
+    UserData__sv_PASSWORD = jr_literal(&jls_09f9af420f69, ("CUSTOMER_PASSWORD" as ptr<u8>), 17);
+    UserData__sv_PREFIXNAME = jr_literal(&jls_57e791ecd4c0, ("CUSTOMER_PREFIX_NAME" as ptr<u8>), 20);
+    UserData__sv_FIRSTNAME = jr_literal(&jls_a395a8e5371b, ("CUSTOMER_FIRST_NAME" as ptr<u8>), 19);
+    UserData__sv_LASTNAME = jr_literal(&jls_e223115b46b9, ("CUSTOMER_LAST_NAME" as ptr<u8>), 18);
+    UserData__sv_MIDDLENAME = jr_literal(&jls_e96f836b7696, ("CUSTOMER_MIDDLE_NAME" as ptr<u8>), 20);
+    UserData__sv_SUFFIXNAME = jr_literal(&jls_a3fdaf66ce9c, ("CUSTOMER_SUFFIX_NAME" as ptr<u8>), 20);
+    UserData__sv_COMPANY = jr_literal(&jls_4c64d1c36b1f, ("CUSTOMER_COMPANY" as ptr<u8>), 16);
+    UserData__sv_POSITIONATCOMPANY = jr_literal(&jls_b0086b1eef47, ("CUSTOMER_POSITION_AT_COMPANY" as ptr<u8>), 28);
+    UserData__sv_MAINEMAIL = jr_literal(&jls_07f29e73792f, ("CUSTOMER_MAIN_EMAIL" as ptr<u8>), 19);
+    UserData__sv_SECONDARYEMAIL = jr_literal(&jls_9aab6c081a73, ("CUSTOMER_SECONDARY_EMAIL" as ptr<u8>), 24);
+    UserData__sv_HOMEPHONE = jr_literal(&jls_72a7f54d65e9, ("CUSTOMER_HOME_PHONE" as ptr<u8>), 19);
+    UserData__sv_CELLPHONE = jr_literal(&jls_9b42fc353e11, ("CUSTOMER_CELL_PHONE" as ptr<u8>), 19);
+    UserData__sv_WORKPHONE = jr_literal(&jls_5d2c5a0bc80c, ("CUSTOMER_WORK_PHONE" as ptr<u8>), 19);
+    UserData__sv_OTHERCONTACT = jr_literal(&jls_ac71eb5e9ca8, ("CUSTOMER_OTHER_CONTACT" as ptr<u8>), 22);
+    UserData__sv_ELECTRONICDEVICE = jr_literal(&jls_2a5dca674d15, ("CUSTOMER_ELECTRONIC_DEVICE" as ptr<u8>), 26);
+    UserData__sv_FAX = jr_literal(&jls_5e53608a3197, ("CUSTOMER_FAX" as ptr<u8>), 12);
+    UserData__sv_SECRET = jr_literal(&jls_ab16b5d1d211, ("CUSTOMER_SECRET" as ptr<u8>), 15);
+    UserData__sv_PERMISSIONS = jr_literal(&jls_0ff75edb25fb, ("CUSTOMER_PERMISSIONS" as ptr<u8>), 20);
+    UserData__sv_CONFIGURATION = jr_literal(&jls_dca9bcae6aee, ("CUSTOMER_CONFIGURATION" as ptr<u8>), 22);
+    return 0;
+    return 0;
+}
+fun UserData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun UserData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UserData__initFields(this);
+    return 0;
+    return 0;
+}
+fun UserData__new_0() -> i64 {
+    UserData__clinit();
+    var this: i64 = jnew(jcid_UserData, jsize_UserData);
+    UserData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_9d35bd3d4d25: i64 = 0;
+static jls_4d0f42f74451: i64 = 0;
+static jls_09f9af420f69: i64 = 0;
+static jls_57e791ecd4c0: i64 = 0;
+static jls_a395a8e5371b: i64 = 0;
+static jls_e223115b46b9: i64 = 0;
+static jls_e96f836b7696: i64 = 0;
+static jls_a3fdaf66ce9c: i64 = 0;
+static jls_4c64d1c36b1f: i64 = 0;
+static jls_b0086b1eef47: i64 = 0;
+static jls_07f29e73792f: i64 = 0;
+static jls_9aab6c081a73: i64 = 0;
+static jls_72a7f54d65e9: i64 = 0;
+static jls_9b42fc353e11: i64 = 0;
+static jls_5d2c5a0bc80c: i64 = 0;
+static jls_ac71eb5e9ca8: i64 = 0;
+static jls_2a5dca674d15: i64 = 0;
+static jls_5e53608a3197: i64 = 0;
+static jls_ab16b5d1d211: i64 = 0;
+static jls_0ff75edb25fb: i64 = 0;
+static jls_dca9bcae6aee: i64 = 0;
+

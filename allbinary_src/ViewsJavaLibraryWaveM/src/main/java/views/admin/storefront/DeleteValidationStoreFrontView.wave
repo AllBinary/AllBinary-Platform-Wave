@@ -1,0 +1,150 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage views.admin.storefront
+// jclass DeleteValidationStoreFrontView extends StoreFrontComponent implements ValidationComponentInterface
+// jfield DeleteValidationStoreFrontView logUtil
+static DeleteValidationStoreFrontView__sinit: i64 = 0;
+fun DeleteValidationStoreFrontView__clinit() -> i64 {
+    if ((DeleteValidationStoreFrontView__sinit != 0)) {
+        return 0;
+    }
+    DeleteValidationStoreFrontView__sinit = 1;
+    StoreFrontComponent__clinit();
+    return 0;
+    return 0;
+}
+fun DeleteValidationStoreFrontView__initFields(this: i64) -> i64 {
+    DeleteValidationStoreFrontView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun DeleteValidationStoreFrontView__init_1(this: i64, p_transformInfoInterface: i64) -> i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    StoreFrontComponent__init_1(this, l_transformInfoInterface);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    DeleteValidationStoreFrontView__initFields(this);
+    return 0;
+    return 0;
+}
+fun DeleteValidationStoreFrontView__new_1(p_transformInfoInterface: i64) -> i64 {
+    DeleteValidationStoreFrontView__clinit();
+    var this: i64 = jnew(jcid_DeleteValidationStoreFrontView, jsize_DeleteValidationStoreFrontView);
+    DeleteValidationStoreFrontView__init_1(this, p_transformInfoInterface);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun DeleteValidationStoreFrontView__m_isValid_0(this: i64) -> i64 {
+    while (true) {
+        var l_valid: i64 = 1;
+        if (jt(jb((jm_isNameValid_0(DeleteValidationStoreFrontView__uget_newStoreFrontInterface(this)) == 0)))) {
+            l_valid = 0;
+        }
+        if (jt(jb((StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(DeleteValidationStoreFrontView__uget_newStoreFrontInterface(this))) == 0)))) {
+            l_valid = 0;
+        }
+        DeleteValidationStoreFrontView__uset_newStoreFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(DeleteValidationStoreFrontView__uget_newStoreFrontInterface(this))));
+        if ((jexc != 0)) {
+            break;
+        }
+        return l_valid;
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(DeleteValidationStoreFrontView__uget_logUtil(this), jr_literal(&jls_7a4316397c2f, ("Failed to validate form" as ptr<u8>), 23), this, jgetf_IS_VALID(DeleteValidationStoreFrontView__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun DeleteValidationStoreFrontView__m_validationInfo_0(this: i64) -> i64 {
+    while (true) {
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            break;
+        }
+        if (jt(jb((jm_isNameValid_0(DeleteValidationStoreFrontView__uget_newStoreFrontInterface(this)) == 0)))) {
+            jm_append_1__hS(l_stringBuffer, jm_nameValidationInfo_0(DeleteValidationStoreFrontView__uget_newStoreFrontInterface(this)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(DeleteValidationStoreFrontView__uget_newStoreFrontInterface(this))) == 0)))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_strOf(DeleteValidationStoreFrontView__uget_newStoreFrontInterface(this)), jr_literal(&jls_b20618f4b42e, (" does not exist.<br>" as ptr<u8>), 20)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        return jr_literal(&jls_8a3c074cbac7, ("Unkown Error" as ptr<u8>), 12);
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(DeleteValidationStoreFrontView__uget_logUtil(this), jr_literal(&jls_fb2323b5b7fe, ("Failed to generate validation error info" as ptr<u8>), 40), this, jr_literal(&jls_24ba068a6e3b, ("validationInfo()" as ptr<u8>), 16), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+        return jr_literal(&jls_ac3d224b09d7, ("Error Validating Form" as ptr<u8>), 21);
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun DeleteValidationStoreFrontView__m_toValidationInfoDoc_0(this: i64) -> i64 {
+    return 0;
+    return 0;
+    return 0;
+}
+fun DeleteValidationStoreFrontView__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) -> i64 {
+    var l_document: i64 = p_document;
+    return 0;
+    return 0;
+    return 0;
+}
+fun DeleteValidationStoreFrontView__m_getTransformInfoInterface_0(this: i64) -> i64 {
+    return StoreFrontComponent__m_getTransformInfoInterface_0(this);
+    return 0;
+    return 0;
+}
+static jls_7a4316397c2f: i64 = 0;
+static jls_b20618f4b42e: i64 = 0;
+static jls_8a3c074cbac7: i64 = 0;
+static jls_fb2323b5b7fe: i64 = 0;
+static jls_24ba068a6e3b: i64 = 0;
+static jls_ac3d224b09d7: i64 = 0;
+

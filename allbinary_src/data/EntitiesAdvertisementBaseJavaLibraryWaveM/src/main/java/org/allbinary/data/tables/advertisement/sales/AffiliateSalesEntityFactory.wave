@@ -1,0 +1,97 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.data.tables.advertisement.sales
+// jclass AffiliateSalesEntityFactory extends Object
+static AffiliateSalesEntityFactory__sinit: i64 = 0;
+static AffiliateSalesEntityFactory__sv_CLASSNAME: i64 = 0;
+fun AffiliateSalesEntityFactory__sget_CLASSNAME() -> i64 {
+    AffiliateSalesEntityFactory__clinit();
+    return AffiliateSalesEntityFactory__sv_CLASSNAME;
+    return 0;
+}
+fun AffiliateSalesEntityFactory__sset_CLASSNAME(v: i64) -> i64 {
+    AffiliateSalesEntityFactory__clinit();
+    AffiliateSalesEntityFactory__sv_CLASSNAME = v;
+    return v;
+    return 0;
+}
+fun AffiliateSalesEntityFactory__clinit() -> i64 {
+    if ((AffiliateSalesEntityFactory__sinit != 0)) {
+        return 0;
+    }
+    AffiliateSalesEntityFactory__sinit = 1;
+    Object__clinit();
+    AffiliateSalesEntityFactory__sv_CLASSNAME = jr_literal(&jls_d9f878c563be, ("org.allbinary.data.tables.AffiliatesSalesEntity" as ptr<u8>), 47);
+    return 0;
+    return 0;
+}
+fun AffiliateSalesEntityFactory__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun AffiliateSalesEntityFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AffiliateSalesEntityFactory__initFields(this);
+    return 0;
+    return 0;
+}
+fun AffiliateSalesEntityFactory__new_0() -> i64 {
+    AffiliateSalesEntityFactory__clinit();
+    var this: i64 = jnew(jcid_AffiliateSalesEntityFactory, jsize_AffiliateSalesEntityFactory);
+    AffiliateSalesEntityFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun AffiliateSalesEntityFactory__s_getInstance_0() -> i64 {
+    AffiliateSalesEntityFactory__clinit();
+    var l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    while (true) {
+        return AffiliateSalesEntity__new_0();
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+            if ((jexc != 0)) {
+                return 0;
+            }
+            jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_literal(&jls_49e7d45a0417, ("AffiliateEntityFactory" as ptr<u8>), 22), jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+static jls_d9f878c563be: i64 = 0;
+static jls_49e7d45a0417: i64 = 0;
+

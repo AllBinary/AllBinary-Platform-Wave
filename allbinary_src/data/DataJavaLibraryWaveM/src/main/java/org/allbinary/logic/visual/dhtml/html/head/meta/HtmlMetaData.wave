@@ -1,0 +1,86 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.dhtml.html.head.meta
+// jclass HtmlMetaData extends Object
+// jfield HtmlMetaData NAME LABEL VALUE
+static HtmlMetaData__sinit: i64 = 0;
+static HtmlMetaData__sv_instance: i64 = 0;
+fun HtmlMetaData__sget_instance() -> i64 {
+    HtmlMetaData__clinit();
+    return HtmlMetaData__sv_instance;
+    return 0;
+}
+fun HtmlMetaData__sset_instance(v: i64) -> i64 {
+    HtmlMetaData__clinit();
+    HtmlMetaData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun HtmlMetaData__clinit() -> i64 {
+    if ((HtmlMetaData__sinit != 0)) {
+        return 0;
+    }
+    HtmlMetaData__sinit = 1;
+    Object__clinit();
+    HtmlMetaData__sv_instance = HtmlMetaData__new_0();
+    return 0;
+    return 0;
+}
+fun HtmlMetaData__initFields(this: i64) -> i64 {
+    HtmlMetaData__uset_NAME(this, jr_literal(&jls_1ff9e73081f1, ("HTMLMETA_NAME" as ptr<u8>), 13));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlMetaData__uset_LABEL(this, jr_literal(&jls_848eb9fb986d, ("HTMLMETA_LABEL" as ptr<u8>), 14));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlMetaData__uset_VALUE(this, jr_literal(&jls_578581508400, ("meta" as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun HtmlMetaData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlMetaData__initFields(this);
+    return 0;
+    return 0;
+}
+fun HtmlMetaData__new_0() -> i64 {
+    HtmlMetaData__clinit();
+    var this: i64 = jnew(jcid_HtmlMetaData, jsize_HtmlMetaData);
+    HtmlMetaData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun HtmlMetaData__s_getInstance_0() -> i64 {
+    HtmlMetaData__clinit();
+    return HtmlMetaData__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_1ff9e73081f1: i64 = 0;
+static jls_848eb9fb986d: i64 = 0;
+static jls_578581508400: i64 = 0;
+

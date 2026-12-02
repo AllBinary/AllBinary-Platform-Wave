@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMWave</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMWave</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryWaveM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryWaveM</module>
+        <!--
+        <module>../../../../working_thirdpartywave/security/BouncyCastleDESJavaLibraryWaveM</module>
+        <module>../../../../working_thirdpartywave/communication/XmlRpc/XmlRpcJavaLibraryWaveM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryWaveM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryWaveM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryWaveM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryWaveM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryWaveM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryWaveM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryWaveM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryWaveM</module>
+
+        <module>../../DebugJavaLibraryWaveM</module>             
+        <module>../../ResourceLibraryWaveM</module>
+        <module>../../ResourceJ2MEJavaLibraryWaveM</module>
+        <!--<module>../../AndroidResourceLibraryWaveM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryWaveM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryWaveM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryWaveM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryWaveM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryWaveM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryWaveM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryWaveM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryWaveM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryWaveM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryWaveM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryWaveM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryWaveM</module>
+
+        <module>../../games/GameInputLibraryWaveM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryWaveM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryWaveM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryWaveM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryWaveM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryWaveM</module>   
+        <module>../../games/GameConfigurationJavaLibraryWaveM</module>
+
+        <module>../../games/GameIntermissionLibraryWaveM</module>
+
+        <module>../../GroupLibraryWaveM</module>
+
+        <module>../../input/NoSensorJavaLibraryWaveM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryWaveM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryWaveM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryWaveM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryWaveM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryWaveM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryWaveM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryWaveM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryWaveM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryWaveM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryWaveM</module>
+        <module>../../input/MotionGestureJavaLibraryWaveM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryWaveM</module>
+
+        <module>../../games/GameInputPersistanceLibraryWaveM</module>
+        <module>../../games/GameInputNoPersistanceLibraryWaveM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryWaveM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryWaveM</module>
+        <module>../../input/NoGyroSensorJavaLibraryWaveM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryWaveM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryWaveM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryWaveM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryWaveM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryWaveM</module>
+        <module>../../media/sound/SoundJ2MELibraryWaveM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryWaveM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryWaveM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryWaveM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryWaveM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryWaveM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryWaveM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryWaveM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryWaveM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryWaveM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryWaveM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryWaveM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryWaveM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryWaveM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryWaveM</module>
+        <module>../../games/GameResourceJavaLibraryWaveM</module>
+        <module>../../games/GameSoundsJavaLibraryWaveM</module>
+
+        <module>../../input/TouchInputLibraryWaveP</module>
+
+        <module>../../media/MediaDataWaveM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryWaveM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryWaveM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryWaveM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryWaveM</module>
+
+        <module>../../FullScreenNoneJavaLibraryWaveM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryWaveM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryWaveM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryWaveM</module>
+
+        <module>../../lib/TrigJ2MELibraryWaveM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryWaveM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryWaveM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryWaveM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryWaveM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryWaveM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryWaveM</module>
+
+        <module>../GameNotificationJavaLibraryWaveM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryWaveM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryWaveM</module>
+        <module>../SWTJavaLibraryWaveM</module>
+        <module>../GameJ2MELibraryWaveM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOWaveM</module>
+        -->
+    
+    </modules>
+
+</project>
+

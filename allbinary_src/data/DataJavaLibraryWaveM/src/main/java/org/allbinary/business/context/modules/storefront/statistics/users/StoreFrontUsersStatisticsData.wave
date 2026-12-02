@@ -1,0 +1,81 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.context.modules.storefront.statistics.users
+// jclass StoreFrontUsersStatisticsData extends Object
+// jfield StoreFrontUsersStatisticsData NAME NUMBEROFUSERS
+static StoreFrontUsersStatisticsData__sinit: i64 = 0;
+static StoreFrontUsersStatisticsData__sv_instance: i64 = 0;
+fun StoreFrontUsersStatisticsData__sget_instance() -> i64 {
+    StoreFrontUsersStatisticsData__clinit();
+    return StoreFrontUsersStatisticsData__sv_instance;
+    return 0;
+}
+fun StoreFrontUsersStatisticsData__sset_instance(v: i64) -> i64 {
+    StoreFrontUsersStatisticsData__clinit();
+    StoreFrontUsersStatisticsData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun StoreFrontUsersStatisticsData__clinit() -> i64 {
+    if ((StoreFrontUsersStatisticsData__sinit != 0)) {
+        return 0;
+    }
+    StoreFrontUsersStatisticsData__sinit = 1;
+    Object__clinit();
+    StoreFrontUsersStatisticsData__sv_instance = StoreFrontUsersStatisticsData__new_0();
+    return 0;
+    return 0;
+}
+fun StoreFrontUsersStatisticsData__initFields(this: i64) -> i64 {
+    StoreFrontUsersStatisticsData__uset_NAME(this, jr_literal(&jls_8b4281029f76, ("STOREFRONT_USERS_STATISTICS_NAME" as ptr<u8>), 32));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    StoreFrontUsersStatisticsData__uset_NUMBEROFUSERS(this, jr_literal(&jls_2b7bcd28544d, ("STOREFRONT_USERS_STATISTICS_NUMBER_OF_USERS" as ptr<u8>), 43));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun StoreFrontUsersStatisticsData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    StoreFrontUsersStatisticsData__initFields(this);
+    return 0;
+    return 0;
+}
+fun StoreFrontUsersStatisticsData__new_0() -> i64 {
+    StoreFrontUsersStatisticsData__clinit();
+    var this: i64 = jnew(jcid_StoreFrontUsersStatisticsData, jsize_StoreFrontUsersStatisticsData);
+    StoreFrontUsersStatisticsData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun StoreFrontUsersStatisticsData__s_getInstance_0() -> i64 {
+    StoreFrontUsersStatisticsData__clinit();
+    return StoreFrontUsersStatisticsData__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_8b4281029f76: i64 = 0;
+static jls_2b7bcd28544d: i64 = 0;
+

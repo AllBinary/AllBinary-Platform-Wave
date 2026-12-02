@@ -1,0 +1,138 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.combat.damage
+// jclass DamageUtil extends Object
+// jfield DamageUtil logUtil COLLIDE
+static DamageUtil__sinit: i64 = 0;
+static DamageUtil__sv_instance: i64 = 0;
+fun DamageUtil__sget_instance() -> i64 {
+    DamageUtil__clinit();
+    return DamageUtil__sv_instance;
+    return 0;
+}
+fun DamageUtil__sset_instance(v: i64) -> i64 {
+    DamageUtil__clinit();
+    DamageUtil__sv_instance = v;
+    return v;
+    return 0;
+}
+fun DamageUtil__clinit() -> i64 {
+    if ((DamageUtil__sinit != 0)) {
+        return 0;
+    }
+    DamageUtil__sinit = 1;
+    Object__clinit();
+    DamageUtil__sv_instance = DamageUtil__new_0();
+    return 0;
+    return 0;
+}
+fun DamageUtil__initFields(this: i64) -> i64 {
+    DamageUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    DamageUtil__uset_COLLIDE(this, jr_literal(&jls_02d54101ff06, ("collide" as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun DamageUtil__s_getInstance_0() -> i64 {
+    DamageUtil__clinit();
+    return DamageUtil__sget_instance();
+    return 0;
+    return 0;
+}
+fun DamageUtil__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    DamageUtil__initFields(this);
+    return 0;
+    return 0;
+}
+fun DamageUtil__new_0() -> i64 {
+    DamageUtil__clinit();
+    var this: i64 = jnew(jcid_DamageUtil, jsize_DamageUtil);
+    DamageUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun DamageUtil__m_process_2__pOO(this: i64, p_damageableInterface: i64, p_damageableInterface2: i64) -> i64 {
+    var l_damageableInterface: i64 = p_damageableInterface;
+    var l_damageableInterface2: i64 = p_damageableInterface2;
+    jm_damage_2__hII(l_damageableInterface, jm_getDamage_1__hI(l_damageableInterface2, 0), 0);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun DamageUtil__m_debugDamage_2__pOO(this: i64, p_collidableInterfaceCompositeInterface1: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
+    var l_collidableInterfaceCompositeInterface1: i64 = p_collidableInterfaceCompositeInterface1;
+    var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
+    var l_collidableDestroyableDamageableLayer: i64 = l_collidableInterfaceCompositeInterface;
+    var l_damage: i64 = jm_getDamage_1__hI(l_collidableDestroyableDamageableLayer, 0);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if (jt(jb((l_damage > 20000)))) {
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_81a11d3929fd, ("Collision " as ptr<u8>), 10));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(l_collidableInterfaceCompositeInterface1));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_03ffa6edc4fd, (" with: " as ptr<u8>), 7));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(l_collidableInterfaceCompositeInterface));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_7fffaa8701ef, (" damage: " as ptr<u8>), 9));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, l_damage);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_putF_3__hSOS(DamageUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+}
+static jls_02d54101ff06: i64 = 0;
+static jls_81a11d3929fd: i64 = 0;
+static jls_03ffa6edc4fd: i64 = 0;
+static jls_7fffaa8701ef: i64 = 0;
+

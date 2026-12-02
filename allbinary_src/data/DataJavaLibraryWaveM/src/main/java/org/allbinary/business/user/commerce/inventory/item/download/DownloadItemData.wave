@@ -1,0 +1,316 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.inventory.item.download
+// jclass DownloadItemData extends Object
+static DownloadItemData__sinit: i64 = 0;
+static DownloadItemData__sv_NAME: i64 = 0;
+fun DownloadItemData__sget_NAME() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_NAME;
+    return 0;
+}
+fun DownloadItemData__sset_NAME(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_NAME = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_ID: i64 = 0;
+fun DownloadItemData__sget_ID() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_ID;
+    return 0;
+}
+fun DownloadItemData__sset_ID(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_ID = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_SYSTEM: i64 = 0;
+fun DownloadItemData__sget_SYSTEM() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_SYSTEM;
+    return 0;
+}
+fun DownloadItemData__sset_SYSTEM(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_SYSTEM = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_PLATFORM: i64 = 0;
+fun DownloadItemData__sget_PLATFORM() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_PLATFORM;
+    return 0;
+}
+fun DownloadItemData__sset_PLATFORM(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_PLATFORM = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_SPECIAL_NAME: i64 = 0;
+fun DownloadItemData__sget_SPECIAL_NAME() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_SPECIAL_NAME;
+    return 0;
+}
+fun DownloadItemData__sset_SPECIAL_NAME(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_SPECIAL_NAME = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_VERSION: i64 = 0;
+fun DownloadItemData__sget_VERSION() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VERSION;
+    return 0;
+}
+fun DownloadItemData__sset_VERSION(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VERSION = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_CHANGES: i64 = 0;
+fun DownloadItemData__sget_CHANGES() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_CHANGES;
+    return 0;
+}
+fun DownloadItemData__sset_CHANGES(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_CHANGES = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_LICENSE_FILE: i64 = 0;
+fun DownloadItemData__sget_LICENSE_FILE() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_LICENSE_FILE;
+    return 0;
+}
+fun DownloadItemData__sset_LICENSE_FILE(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_LICENSE_FILE = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_FILE: i64 = 0;
+fun DownloadItemData__sget_FILE() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_FILE;
+    return 0;
+}
+fun DownloadItemData__sset_FILE(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_FILE = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_EXTRA_FILES: i64 = 0;
+fun DownloadItemData__sget_EXTRA_FILES() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_EXTRA_FILES;
+    return 0;
+}
+fun DownloadItemData__sset_EXTRA_FILES(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_EXTRA_FILES = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_SIZE: i64 = 0;
+fun DownloadItemData__sget_SIZE() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_SIZE;
+    return 0;
+}
+fun DownloadItemData__sset_SIZE(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_SIZE = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_VALID_TIME: i64 = 0;
+fun DownloadItemData__sget_VALID_TIME() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME;
+    return 0;
+}
+fun DownloadItemData__sset_VALID_TIME(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_VALID_TIME_YEARS: i64 = 0;
+fun DownloadItemData__sget_VALID_TIME_YEARS() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_YEARS;
+    return 0;
+}
+fun DownloadItemData__sset_VALID_TIME_YEARS(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_YEARS = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_VALID_TIME_MONTHS: i64 = 0;
+fun DownloadItemData__sget_VALID_TIME_MONTHS() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_MONTHS;
+    return 0;
+}
+fun DownloadItemData__sset_VALID_TIME_MONTHS(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_MONTHS = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_VALID_TIME_DAYS: i64 = 0;
+fun DownloadItemData__sget_VALID_TIME_DAYS() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_DAYS;
+    return 0;
+}
+fun DownloadItemData__sset_VALID_TIME_DAYS(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_DAYS = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_VALID_TIME_HOURS: i64 = 0;
+fun DownloadItemData__sget_VALID_TIME_HOURS() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_HOURS;
+    return 0;
+}
+fun DownloadItemData__sset_VALID_TIME_HOURS(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_HOURS = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_VALID_TIME_MINUTES: i64 = 0;
+fun DownloadItemData__sget_VALID_TIME_MINUTES() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_MINUTES;
+    return 0;
+}
+fun DownloadItemData__sset_VALID_TIME_MINUTES(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_MINUTES = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_VALID_TIME_SECONDS: i64 = 0;
+fun DownloadItemData__sget_VALID_TIME_SECONDS() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_SECONDS;
+    return 0;
+}
+fun DownloadItemData__sset_VALID_TIME_SECONDS(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_SECONDS = v;
+    return v;
+    return 0;
+}
+static DownloadItemData__sv_RETRIES: i64 = 0;
+fun DownloadItemData__sget_RETRIES() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_RETRIES;
+    return 0;
+}
+fun DownloadItemData__sset_RETRIES(v: i64) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_RETRIES = v;
+    return v;
+    return 0;
+}
+fun DownloadItemData__clinit() -> i64 {
+    if ((DownloadItemData__sinit != 0)) {
+        return 0;
+    }
+    DownloadItemData__sinit = 1;
+    Object__clinit();
+    DownloadItemData__sv_NAME = jr_literal(&jls_c811f4e0b067, ("DOWNLOADITEM_NAME" as ptr<u8>), 17);
+    DownloadItemData__sv_ID = jr_literal(&jls_d1d205069b4e, ("DOWNLOADITEM_ID" as ptr<u8>), 15);
+    DownloadItemData__sv_SYSTEM = jr_literal(&jls_e649716d1e0a, ("DOWNLOADITEM_SYSTEM" as ptr<u8>), 19);
+    DownloadItemData__sv_PLATFORM = jr_literal(&jls_02d4b479f3e7, ("DOWNLOADITEM_PLATFORM" as ptr<u8>), 21);
+    DownloadItemData__sv_SPECIAL_NAME = jr_literal(&jls_47f1c4311083, ("DOWNLOADITEM_SPECIAL_NAME" as ptr<u8>), 25);
+    DownloadItemData__sv_VERSION = jr_literal(&jls_8b68515bc6c0, ("DOWNLOADITEM_VERSION" as ptr<u8>), 20);
+    DownloadItemData__sv_CHANGES = jr_literal(&jls_3d0dd2111df4, ("DOWNLOADITEM_CHANGES" as ptr<u8>), 20);
+    DownloadItemData__sv_LICENSE_FILE = jr_literal(&jls_48260ad667c8, ("DOWNLOADITEM_LICENSE_FILE" as ptr<u8>), 25);
+    DownloadItemData__sv_FILE = jr_literal(&jls_0e284a100908, ("DOWNLOADITEM_FILE" as ptr<u8>), 17);
+    DownloadItemData__sv_EXTRA_FILES = jr_literal(&jls_bcddc640a10d, ("DOWNLOADITEM_EXTRA_FILES" as ptr<u8>), 24);
+    DownloadItemData__sv_SIZE = jr_literal(&jls_ec200e69c150, ("DOWNLOADITEM_SIZE" as ptr<u8>), 17);
+    DownloadItemData__sv_VALID_TIME = jr_literal(&jls_d79035c9cfd1, ("DOWNLOADITEM_VALID_TIME" as ptr<u8>), 23);
+    DownloadItemData__sv_VALID_TIME_YEARS = jr_literal(&jls_bb85dd8cf180, ("DOWNLOADITEM_VALID_TIME_YEAR" as ptr<u8>), 28);
+    DownloadItemData__sv_VALID_TIME_MONTHS = jr_literal(&jls_1a725c14205a, ("DOWNLOADITEM_VALID_TIME_MONTH" as ptr<u8>), 29);
+    DownloadItemData__sv_VALID_TIME_DAYS = jr_literal(&jls_a1061cc20b63, ("DOWNLOADITEM_VALID_TIME_DAY" as ptr<u8>), 27);
+    DownloadItemData__sv_VALID_TIME_HOURS = jr_literal(&jls_74e158d0d92b, ("DOWNLOADITEM_VALID_TIME_HOUR" as ptr<u8>), 28);
+    DownloadItemData__sv_VALID_TIME_MINUTES = jr_literal(&jls_fe71ddfa2a29, ("DOWNLOADITEM_VALID_TIME_MINUTES" as ptr<u8>), 31);
+    DownloadItemData__sv_VALID_TIME_SECONDS = jr_literal(&jls_06314b382075, ("DOWNLOADITEM_VALID_TIME_SECONDS" as ptr<u8>), 31);
+    DownloadItemData__sv_RETRIES = jr_literal(&jls_2f424931d803, ("DOWNLOADITEM_RETRIES" as ptr<u8>), 20);
+    return 0;
+    return 0;
+}
+fun DownloadItemData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun DownloadItemData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return DownloadItemData__initFields(this);
+    return 0;
+}
+fun DownloadItemData__new_0() -> i64 {
+    DownloadItemData__clinit();
+    var this: i64 = jnew(jcid_DownloadItemData, jsize_DownloadItemData);
+    DownloadItemData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_c811f4e0b067: i64 = 0;
+static jls_d1d205069b4e: i64 = 0;
+static jls_e649716d1e0a: i64 = 0;
+static jls_02d4b479f3e7: i64 = 0;
+static jls_47f1c4311083: i64 = 0;
+static jls_8b68515bc6c0: i64 = 0;
+static jls_3d0dd2111df4: i64 = 0;
+static jls_48260ad667c8: i64 = 0;
+static jls_0e284a100908: i64 = 0;
+static jls_bcddc640a10d: i64 = 0;
+static jls_ec200e69c150: i64 = 0;
+static jls_d79035c9cfd1: i64 = 0;
+static jls_bb85dd8cf180: i64 = 0;
+static jls_1a725c14205a: i64 = 0;
+static jls_a1061cc20b63: i64 = 0;
+static jls_74e158d0d92b: i64 = 0;
+static jls_fe71ddfa2a29: i64 = 0;
+static jls_06314b382075: i64 = 0;
+static jls_2f424931d803: i64 = 0;
+

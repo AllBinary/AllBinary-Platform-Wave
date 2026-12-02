@@ -1,0 +1,329 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.installer
+// jclass InitializerData extends Object
+// jfield InitializerData DBUSER DBPASSWORD ADMINJDBCDRIVER ADMINSCHEMA ADMINSERVER ADMINPORT CUSTOMERJDBCDRIVER CUSTOMERNAME CUSTOMERUSERNAME CUSTOMERPASSWORD CUSTOMERSCHEMA CUSTOMERSERVER CUSTOMERPORT HISTORYJDBCDRIVER HISTORYNAME HISTORYUSERNAME HISTORYPASSWORD HISTORYSCHEMA HISTORYSERVER HISTORYPORT LOGJDBCDRIVER LOGNAME LOGUSERNAME LOGPASSWORD LOGSCHEMA LOGSERVER LOGPORT INVENTORYJDBCDRIVER INVENTORYNAME INVENTORYUSERNAME INVENTORYPASSWORD INVENTORYSCHEMA INVENTORYSERVER INVENTORYPORT STATICPAGESJDBCDRIVER STATICPAGESNAME STATICPAGESUSERNAME STATICPAGESPASSWORD STATICPAGESSCHEMA STATICPAGESSERVER STATICPAGESPORT
+static InitializerData__sinit: i64 = 0;
+static InitializerData__sv_instance: i64 = 0;
+fun InitializerData__sget_instance() -> i64 {
+    InitializerData__clinit();
+    return InitializerData__sv_instance;
+    return 0;
+}
+fun InitializerData__sset_instance(v: i64) -> i64 {
+    InitializerData__clinit();
+    InitializerData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun InitializerData__clinit() -> i64 {
+    if ((InitializerData__sinit != 0)) {
+        return 0;
+    }
+    InitializerData__sinit = 1;
+    Object__clinit();
+    InitializerData__sv_instance = InitializerData__new_0();
+    return 0;
+    return 0;
+}
+fun InitializerData__initFields(this: i64) -> i64 {
+    InitializerData__uset_DBUSER(this, jr_literal(&jls_72be373ee6a7, ("DBUSER" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_DBPASSWORD(this, jr_literal(&jls_0ea9f67de191, ("DBPASSWORD" as ptr<u8>), 10));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_ADMINJDBCDRIVER(this, jr_literal(&jls_8a814877c9ad, ("ADMIN_JDBCDRIVER" as ptr<u8>), 16));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_ADMINSCHEMA(this, jr_literal(&jls_99be2c5b5bd2, ("ADMINSCHEMA" as ptr<u8>), 11));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_ADMINSERVER(this, jr_literal(&jls_45909bba3557, ("ADMINSERVER" as ptr<u8>), 11));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_ADMINPORT(this, jr_literal(&jls_95d10ca5e474, ("ADMINPORT" as ptr<u8>), 9));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_CUSTOMERJDBCDRIVER(this, jr_literal(&jls_610459adde54, ("CUSTOMER_JDBCDRIVER" as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_CUSTOMERNAME(this, jr_literal(&jls_ec5ee282da33, ("CUSTOMERNAME" as ptr<u8>), 12));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_CUSTOMERUSERNAME(this, jr_literal(&jls_74d6a8b301a0, ("CUSTOMERUSERNAME" as ptr<u8>), 16));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_CUSTOMERPASSWORD(this, jr_literal(&jls_3f3bb098bf69, ("CUSTOMERPASSWORD" as ptr<u8>), 16));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_CUSTOMERSCHEMA(this, jr_literal(&jls_cfe98c27b033, ("CUSTOMERSCHEMA" as ptr<u8>), 14));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_CUSTOMERSERVER(this, jr_literal(&jls_c5f55f8f5fad, ("CUSTOMERSERVER" as ptr<u8>), 14));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_CUSTOMERPORT(this, jr_literal(&jls_8f7d7a14bffd, ("CUSTOMERPORT" as ptr<u8>), 12));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_HISTORYJDBCDRIVER(this, jr_literal(&jls_a39ee3fb1d6b, ("HISTORY_JDBCDRIVER" as ptr<u8>), 18));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_HISTORYNAME(this, jr_literal(&jls_20913884c322, ("HISTORYNAME" as ptr<u8>), 11));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_HISTORYUSERNAME(this, jr_literal(&jls_0f357ab86935, ("HISTORYUSERNAME" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_HISTORYPASSWORD(this, jr_literal(&jls_15e197a742ef, ("HISTORYPASSWORD" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_HISTORYSCHEMA(this, jr_literal(&jls_ccb3c2c02cc0, ("HISTORYSCHEMA" as ptr<u8>), 13));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_HISTORYSERVER(this, jr_literal(&jls_2d35bc1d3e20, ("HISTORYSERVER" as ptr<u8>), 13));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_HISTORYPORT(this, jr_literal(&jls_a7a70e4995ab, ("HISTORYPORT" as ptr<u8>), 11));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_LOGJDBCDRIVER(this, jr_literal(&jls_765a0f6b7a25, ("LOG_JDBCDRIVER" as ptr<u8>), 14));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_LOGNAME(this, jr_literal(&jls_6fd81fe65d00, ("LOGNAME" as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_LOGUSERNAME(this, jr_literal(&jls_92ed79035514, ("LOGUSERNAME" as ptr<u8>), 11));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_LOGPASSWORD(this, jr_literal(&jls_321cef9f92df, ("LOGPASSWORD" as ptr<u8>), 11));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_LOGSCHEMA(this, jr_literal(&jls_9529810aeedb, ("LOGSCHEMA" as ptr<u8>), 9));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_LOGSERVER(this, jr_literal(&jls_771d7ce66047, ("LOGSERVER" as ptr<u8>), 9));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_LOGPORT(this, jr_literal(&jls_81b410de3403, ("LOGPORT" as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_INVENTORYJDBCDRIVER(this, jr_literal(&jls_37889fedec82, ("INVENTORY_JDBCDRIVER" as ptr<u8>), 20));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_INVENTORYNAME(this, jr_literal(&jls_b69740196892, ("INVENTORYNAME" as ptr<u8>), 13));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_INVENTORYUSERNAME(this, jr_literal(&jls_5f2b987c0e40, ("INVENTORYUSERNAME" as ptr<u8>), 17));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_INVENTORYPASSWORD(this, jr_literal(&jls_d1ea4d13d328, ("INVENTORYPASSWORD" as ptr<u8>), 17));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_INVENTORYSCHEMA(this, jr_literal(&jls_48c3844ae0e2, ("INVENTORYSCHEMA" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_INVENTORYSERVER(this, jr_literal(&jls_42040321035d, ("INVENTORYSERVER" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_INVENTORYPORT(this, jr_literal(&jls_bc03e1df7edd, ("INVENTORYPORT" as ptr<u8>), 13));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_STATICPAGESJDBCDRIVER(this, jr_literal(&jls_0e828febd363, ("STATICPAGES_JDBCDRIVER" as ptr<u8>), 22));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_STATICPAGESNAME(this, jr_literal(&jls_054854882950, ("STATICPAGESNAME" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_STATICPAGESUSERNAME(this, jr_literal(&jls_73a216a05b4e, ("STATICPAGESUSERNAME" as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_STATICPAGESPASSWORD(this, jr_literal(&jls_edd936c4197b, ("STATICPAGESPASSWORD" as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_STATICPAGESSCHEMA(this, jr_literal(&jls_59d7ee2e20a7, ("STATICPAGESSCHEMA" as ptr<u8>), 17));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_STATICPAGESSERVER(this, jr_literal(&jls_2f490cac11d5, ("STATICPAGESSERVER" as ptr<u8>), 17));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializerData__uset_STATICPAGESPORT(this, jr_literal(&jls_8a028d789169, ("STATICPAGESPORT" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun InitializerData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return InitializerData__initFields(this);
+    return 0;
+}
+fun InitializerData__new_0() -> i64 {
+    InitializerData__clinit();
+    var this: i64 = jnew(jcid_InitializerData, jsize_InitializerData);
+    InitializerData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun InitializerData__s_getInstance_0() -> i64 {
+    InitializerData__clinit();
+    return InitializerData__sget_instance();
+    return 0;
+    return 0;
+}
+fun InitializerData__m_getJdbcDriverSolutionInfo_0(this: i64) -> i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_c939a2c899fb, ("The following describes the possible problems and solutions regarding the Jdbc Driver error(s):<p/>" as ptr<u8>), 99));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_40c392fd4b09, ("1. A JDBC driver you specified is not in your classpath.<br/>" as ptr<u8>), 61));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_69042b5e3de6, ("Solution 1: Move the JDBC driver into any directory specified in the existing classpath. <br/>" as ptr<u8>), 94));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_095929be4b2d, ("Solution 2: Add the directory that contains the JDBC driver to the classpath.<br/>" as ptr<u8>), 82));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_95a989512a80, ("Solution 3: Add the JDBC driver to the WEB-INF/lib directory where you installed this webapp.<br/>" as ptr<u8>), 98));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_3567468a578f, ("2. The JDBC driver you specified does not exit.<br/>" as ptr<u8>), 52));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_6d675859bcaa, ("Solution: Get a JDBC driver. <br/>" as ptr<u8>), 34));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_fb22612d2be0, ("3. The JDBC driver you specified is not valid.<br/>" as ptr<u8>), 51));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_e9ccdc9446b1, ("Solution: Use a valid JDBC driver.<p/>" as ptr<u8>), 38));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+}
+static jls_72be373ee6a7: i64 = 0;
+static jls_0ea9f67de191: i64 = 0;
+static jls_8a814877c9ad: i64 = 0;
+static jls_99be2c5b5bd2: i64 = 0;
+static jls_45909bba3557: i64 = 0;
+static jls_95d10ca5e474: i64 = 0;
+static jls_610459adde54: i64 = 0;
+static jls_ec5ee282da33: i64 = 0;
+static jls_74d6a8b301a0: i64 = 0;
+static jls_3f3bb098bf69: i64 = 0;
+static jls_cfe98c27b033: i64 = 0;
+static jls_c5f55f8f5fad: i64 = 0;
+static jls_8f7d7a14bffd: i64 = 0;
+static jls_a39ee3fb1d6b: i64 = 0;
+static jls_20913884c322: i64 = 0;
+static jls_0f357ab86935: i64 = 0;
+static jls_15e197a742ef: i64 = 0;
+static jls_ccb3c2c02cc0: i64 = 0;
+static jls_2d35bc1d3e20: i64 = 0;
+static jls_a7a70e4995ab: i64 = 0;
+static jls_765a0f6b7a25: i64 = 0;
+static jls_6fd81fe65d00: i64 = 0;
+static jls_92ed79035514: i64 = 0;
+static jls_321cef9f92df: i64 = 0;
+static jls_9529810aeedb: i64 = 0;
+static jls_771d7ce66047: i64 = 0;
+static jls_81b410de3403: i64 = 0;
+static jls_37889fedec82: i64 = 0;
+static jls_b69740196892: i64 = 0;
+static jls_5f2b987c0e40: i64 = 0;
+static jls_d1ea4d13d328: i64 = 0;
+static jls_48c3844ae0e2: i64 = 0;
+static jls_42040321035d: i64 = 0;
+static jls_bc03e1df7edd: i64 = 0;
+static jls_0e828febd363: i64 = 0;
+static jls_054854882950: i64 = 0;
+static jls_73a216a05b4e: i64 = 0;
+static jls_edd936c4197b: i64 = 0;
+static jls_59d7ee2e20a7: i64 = 0;
+static jls_2f490cac11d5: i64 = 0;
+static jls_8a028d789169: i64 = 0;
+static jls_c939a2c899fb: i64 = 0;
+static jls_40c392fd4b09: i64 = 0;
+static jls_69042b5e3de6: i64 = 0;
+static jls_095929be4b2d: i64 = 0;
+static jls_95a989512a80: i64 = 0;
+static jls_3567468a578f: i64 = 0;
+static jls_6d675859bcaa: i64 = 0;
+static jls_fb22612d2be0: i64 = 0;
+static jls_e9ccdc9446b1: i64 = 0;
+

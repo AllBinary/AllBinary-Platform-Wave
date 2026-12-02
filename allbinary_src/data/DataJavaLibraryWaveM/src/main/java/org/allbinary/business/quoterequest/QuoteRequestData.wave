@@ -1,0 +1,101 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.quoterequest
+// jclass QuoteRequestData extends Object
+// jfield QuoteRequestData ID PROJECT_INFO CUSTOMER_COMMENTS BUDGET TIMEFRAME COMMENTS
+static QuoteRequestData__sinit: i64 = 0;
+static QuoteRequestData__sv_instance: i64 = 0;
+fun QuoteRequestData__sget_instance() -> i64 {
+    QuoteRequestData__clinit();
+    return QuoteRequestData__sv_instance;
+    return 0;
+}
+fun QuoteRequestData__sset_instance(v: i64) -> i64 {
+    QuoteRequestData__clinit();
+    QuoteRequestData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun QuoteRequestData__clinit() -> i64 {
+    if ((QuoteRequestData__sinit != 0)) {
+        return 0;
+    }
+    QuoteRequestData__sinit = 1;
+    Object__clinit();
+    QuoteRequestData__sv_instance = QuoteRequestData__new_0();
+    return 0;
+    return 0;
+}
+fun QuoteRequestData__initFields(this: i64) -> i64 {
+    QuoteRequestData__uset_ID(this, jr_literal(&jls_822ccbb018ec, ("QUOTEREQUEST_ID" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    QuoteRequestData__uset_PROJECT_INFO(this, jr_literal(&jls_8a8137923ec7, ("QUOTEREQUEST_PROJECT_INFO" as ptr<u8>), 25));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    QuoteRequestData__uset_CUSTOMER_COMMENTS(this, jr_literal(&jls_7d2f4f26b5c8, ("QUOTEREQUEST_CUSTOMER_COMMENTS" as ptr<u8>), 30));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    QuoteRequestData__uset_BUDGET(this, jr_literal(&jls_6fba01de3d7c, ("QUOTEREQUEST_BUDGET" as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    QuoteRequestData__uset_TIMEFRAME(this, jr_literal(&jls_566d0012dd84, ("QUOTEREQUEST_TIMEFRAME" as ptr<u8>), 22));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    QuoteRequestData__uset_COMMENTS(this, jr_literal(&jls_b5e8b1537926, ("QUOTEREQUEST_COMMENTS" as ptr<u8>), 21));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun QuoteRequestData__s_getInstance_0() -> i64 {
+    QuoteRequestData__clinit();
+    return QuoteRequestData__sget_instance();
+    return 0;
+    return 0;
+}
+fun QuoteRequestData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    QuoteRequestData__initFields(this);
+    return 0;
+    return 0;
+}
+fun QuoteRequestData__new_0() -> i64 {
+    QuoteRequestData__clinit();
+    var this: i64 = jnew(jcid_QuoteRequestData, jsize_QuoteRequestData);
+    QuoteRequestData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_822ccbb018ec: i64 = 0;
+static jls_8a8137923ec7: i64 = 0;
+static jls_7d2f4f26b5c8: i64 = 0;
+static jls_6fba01de3d7c: i64 = 0;
+static jls_566d0012dd84: i64 = 0;
+static jls_b5e8b1537926: i64 = 0;
+

@@ -1,0 +1,143 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.media.graphics.geography.map.racetrack
+// jclass BasePathFinderGraphVisitor extends PathFinderGraphVisitorBase
+// jfield BasePathFinderGraphVisitor geographicMapInterface edgeMinimum minPathWeight maxPathWeight
+static BasePathFinderGraphVisitor__sinit: i64 = 0;
+fun BasePathFinderGraphVisitor__clinit() -> i64 {
+    if ((BasePathFinderGraphVisitor__sinit != 0)) {
+        return 0;
+    }
+    BasePathFinderGraphVisitor__sinit = 1;
+    PathFinderGraphVisitorBase__clinit();
+    return 0;
+    return 0;
+}
+fun BasePathFinderGraphVisitor__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun BasePathFinderGraphVisitor__init_4(this: i64, p_geographicMapInterface: i64, p_edgeMinimum: i64, p_minPathWeight: i64, p_maxPathWeight: i64) -> i64 {
+    var l_geographicMapInterface: i64 = p_geographicMapInterface;
+    var l_edgeMinimum: i64 = p_edgeMinimum;
+    var l_minPathWeight: i64 = p_minPathWeight;
+    var l_maxPathWeight: i64 = p_maxPathWeight;
+    PathFinderGraphVisitorBase__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasePathFinderGraphVisitor__initFields(this);
+    BasePathFinderGraphVisitor__uset_geographicMapInterface(this, l_geographicMapInterface);
+    BasePathFinderGraphVisitor__uset_edgeMinimum(this, l_edgeMinimum);
+    BasePathFinderGraphVisitor__uset_minPathWeight(this, l_minPathWeight);
+    BasePathFinderGraphVisitor__uset_maxPathWeight(this, l_maxPathWeight);
+    return 0;
+    return 0;
+}
+fun BasePathFinderGraphVisitor__new_4(p_geographicMapInterface: i64, p_edgeMinimum: i64, p_minPathWeight: i64, p_maxPathWeight: i64) -> i64 {
+    BasePathFinderGraphVisitor__clinit();
+    var this: i64 = jnew(jcid_BasePathFinderGraphVisitor, jsize_BasePathFinderGraphVisitor);
+    BasePathFinderGraphVisitor__init_4(this, p_geographicMapInterface, p_edgeMinimum, p_minPathWeight, p_maxPathWeight);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun BasePathFinderGraphVisitor__m_visit_3__pOOO(this: i64, p_graph: i64, p_startPathFindingNodeList: i64, p_endPathFindingNodeList: i64) -> i64 {
+    var l_graph: i64 = p_graph;
+    var l_startPathFindingNodeList: i64 = p_startPathFindingNodeList;
+    var l_endPathFindingNodeList: i64 = p_endPathFindingNodeList;
+    return 0;
+    return 0;
+}
+fun BasePathFinderGraphVisitor__m_fixPath_3__pOOO(this: i64, p_startPathFindingNodeList: i64, p_endPathFindingNodeList: i64, p_pathList: i64) -> i64 {
+    var l_startPathFindingNodeList: i64 = p_startPathFindingNodeList;
+    var l_endPathFindingNodeList: i64 = p_endPathFindingNodeList;
+    var l_pathList: i64 = p_pathList;
+    if (true) {
+        var l_index: i64 = ji((jm_size_0(l_startPathFindingNodeList) - 1));
+        var jfirst_N69098: bool = true;
+        while (true) {
+            if ((!jfirst_N69098)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N69098 = false;
+            if ((!jt(jb((l_index >= 0))))) {
+                break;
+            }
+            var l_startPathFindingNode: i64 = jm_get_1__hI(l_startPathFindingNodeList, l_index);
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_remove_1__hU(l_pathList, jgetf_geographicMapCellPosition(l_startPathFindingNode));
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_addAt_2__hIU(l_pathList, 0, jgetf_geographicMapCellPosition(l_startPathFindingNode));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun BasePathFinderGraphVisitor__m_isValid_1__pO(this: i64, p_graphPath: i64) -> i64 {
+    var l_graphPath: i64 = p_graphPath;
+    if (jt(jb((jt(jb((jt(jb((jm_size_0(jm_getEdgeList_0(l_graphPath)) > BasePathFinderGraphVisitor__uget_edgeMinimum(this)))) && jt(jb((jm_getWeight_0(l_graphPath) < BasePathFinderGraphVisitor__uget_maxPathWeight(this))))))) && jt(jb((jm_getWeight_0(l_graphPath) > BasePathFinderGraphVisitor__uget_minPathWeight(this)))))))) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun BasePathFinderGraphVisitor__m_getInvalidReason_1__pO(this: i64, p_graphPath: i64) -> i64 {
+    var l_graphPath: i64 = p_graphPath;
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if (jt(jb((jm_size_0(jm_getEdgeList_0(l_graphPath)) < BasePathFinderGraphVisitor__uget_edgeMinimum(this))))) {
+        jm_append_1__hS(l_stringBuffer, jr_concat(jr_literal(&jls_40f34e09264b, ("Ignoring Small: " as ptr<u8>), 16), jr_strOfLong(jm_size_0(jm_getEdgeList_0(l_graphPath)))));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    if (jt(jb((jm_getWeight_0(l_graphPath) <= BasePathFinderGraphVisitor__uget_minPathWeight(this))))) {
+        jm_append_1__hS(l_stringBuffer, jr_concat(jr_literal(&jls_45e274b6b171, (" Low Weighted Path: " as ptr<u8>), 20), jr_strOfLong(jm_getWeight_0(l_graphPath))));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    if (jt(jb((jm_getWeight_0(l_graphPath) >= BasePathFinderGraphVisitor__uget_maxPathWeight(this))))) {
+        jm_append_1__hS(l_stringBuffer, jr_concat(jr_literal(&jls_3b91a44995db, (" To High Weighted Path: " as ptr<u8>), 24), jr_strOfLong(jm_getWeight_0(l_graphPath))));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+}
+static jls_40f34e09264b: i64 = 0;
+static jls_45e274b6b171: i64 = 0;
+static jls_3b91a44995db: i64 = 0;
+

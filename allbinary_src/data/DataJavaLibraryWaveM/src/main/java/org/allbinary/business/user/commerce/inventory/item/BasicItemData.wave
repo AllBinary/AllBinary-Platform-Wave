@@ -1,0 +1,215 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.inventory.item
+// jclass BasicItemData extends Object
+// jfield BasicItemData ITEM TOTAL ID NUMBER INBASKETS WEIGHT NEWORUSED SUMMARY DISTRIBUTOR IDUSEDBYDISTRIBUTOR PRODUCEDBY PRODUCTIONDATE STARTPRODUCTIONDATE DESCRIPTION KEYWORDS CATEGORY TYPE IMAGE SMALLIMAGE MEDIUMIMAGE LARGEIMAGE PRICE COMMENT CUSTOMS DOWNLOADS GROUPS OPTIONS PERMISSIONS SPECIALS
+static BasicItemData__sinit: i64 = 0;
+static BasicItemData__sv_instance: i64 = 0;
+fun BasicItemData__sget_instance() -> i64 {
+    BasicItemData__clinit();
+    return BasicItemData__sv_instance;
+    return 0;
+}
+fun BasicItemData__sset_instance(v: i64) -> i64 {
+    BasicItemData__clinit();
+    BasicItemData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun BasicItemData__clinit() -> i64 {
+    if ((BasicItemData__sinit != 0)) {
+        return 0;
+    }
+    BasicItemData__sinit = 1;
+    Object__clinit();
+    BasicItemData__sv_instance = BasicItemData__new_0();
+    return 0;
+    return 0;
+}
+fun BasicItemData__initFields(this: i64) -> i64 {
+    BasicItemData__uset_ITEM(this, jr_literal(&jls_a5e584e638a3, ("BASICITEM" as ptr<u8>), 9));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_TOTAL(this, jr_literal(&jls_37092bc0b4ca, ("BASICITEM_TOTAL" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_ID(this, jr_literal(&jls_b85cd3831892, ("BASICITEM_ID" as ptr<u8>), 12));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_NUMBER(this, jr_literal(&jls_b250864a35d1, ("BASICITEM_NUMBER" as ptr<u8>), 16));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_INBASKETS(this, jr_literal(&jls_a7721edd7e37, ("BASICITEM_IN_BASKETS" as ptr<u8>), 20));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_WEIGHT(this, jr_literal(&jls_152ec56fed49, ("BASICITEM_WEIGHT" as ptr<u8>), 16));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_NEWORUSED(this, jr_literal(&jls_4a6ededefdb0, ("BASICITEM_NEW_OR_USED" as ptr<u8>), 21));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_SUMMARY(this, jr_literal(&jls_ae66ca9eb203, ("BASICITEM_SUMMARY" as ptr<u8>), 17));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_DISTRIBUTOR(this, jr_literal(&jls_5f659ceb38af, ("BASICITEM_DISTRIBUTOR" as ptr<u8>), 21));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_IDUSEDBYDISTRIBUTOR(this, jr_literal(&jls_fd49ea45f21e, ("BASICITEM_IDUSEDBYDISTRIBUTOR" as ptr<u8>), 29));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_PRODUCEDBY(this, jr_literal(&jls_43462a6bcf4c, ("BASICITEM_PRODUCEDBY" as ptr<u8>), 20));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_PRODUCTIONDATE(this, jr_literal(&jls_6e90a5f0584e, ("BASICITEM_PRODUCTIONDATE" as ptr<u8>), 24));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_STARTPRODUCTIONDATE(this, jr_literal(&jls_a5eac455910a, ("BASICITEM_STARTPRODUCTIONDATE" as ptr<u8>), 29));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_DESCRIPTION(this, jr_literal(&jls_c7ab1ebf23c1, ("BASICITEM_DESCRIPTION" as ptr<u8>), 21));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_KEYWORDS(this, jr_literal(&jls_f8a79655c188, ("BASICITEM_KEYWORDS" as ptr<u8>), 18));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_CATEGORY(this, jr_literal(&jls_d3922ed4d78e, ("BASICITEM_CATEGORY" as ptr<u8>), 18));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_TYPE(this, jr_literal(&jls_ff7e990a0571, ("BASICITEM_TYPE" as ptr<u8>), 14));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_IMAGE(this, jr_literal(&jls_ea41e427361e, ("BASICITEM_IMG" as ptr<u8>), 13));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_SMALLIMAGE(this, jr_literal(&jls_ca03bc060c69, ("BASICITEM_SMALL_IMG" as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_MEDIUMIMAGE(this, jr_literal(&jls_a45127b401aa, ("BASICITEM_MEDIUM_IMG" as ptr<u8>), 20));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_LARGEIMAGE(this, jr_literal(&jls_f646c59cead5, ("BASICITEM_LARGE_IMG" as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_PRICE(this, jr_literal(&jls_c134c7f91d3b, ("BASICITEM_PRICE" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_COMMENT(this, jr_literal(&jls_e7a620439ac5, ("BASICITEM_COMMENT" as ptr<u8>), 17));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_CUSTOMS(this, jr_literal(&jls_b4debc3a2984, ("BASICITEM_CUSTOMS" as ptr<u8>), 17));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_DOWNLOADS(this, jr_literal(&jls_8180faa7fb8d, ("BASICITEM_DOWNLOADS" as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_GROUPS(this, jr_literal(&jls_00503b88bec6, ("BASICITEM_GROUPS" as ptr<u8>), 16));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_OPTIONS(this, jr_literal(&jls_708ac6cf9a9a, ("BASICITEM_OPTIONS" as ptr<u8>), 17));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_PERMISSIONS(this, jr_literal(&jls_960813c33d89, ("BASICITEM_PERMISSIONS" as ptr<u8>), 21));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemData__uset_SPECIALS(this, jr_literal(&jls_e9b2dc0b54a6, ("BASICITEM_SPECIALS" as ptr<u8>), 18));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun BasicItemData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return BasicItemData__initFields(this);
+    return 0;
+}
+fun BasicItemData__new_0() -> i64 {
+    BasicItemData__clinit();
+    var this: i64 = jnew(jcid_BasicItemData, jsize_BasicItemData);
+    BasicItemData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun BasicItemData__s_getInstance_0() -> i64 {
+    BasicItemData__clinit();
+    return BasicItemData__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_a5e584e638a3: i64 = 0;
+static jls_37092bc0b4ca: i64 = 0;
+static jls_b85cd3831892: i64 = 0;
+static jls_b250864a35d1: i64 = 0;
+static jls_a7721edd7e37: i64 = 0;
+static jls_152ec56fed49: i64 = 0;
+static jls_4a6ededefdb0: i64 = 0;
+static jls_ae66ca9eb203: i64 = 0;
+static jls_5f659ceb38af: i64 = 0;
+static jls_fd49ea45f21e: i64 = 0;
+static jls_43462a6bcf4c: i64 = 0;
+static jls_6e90a5f0584e: i64 = 0;
+static jls_a5eac455910a: i64 = 0;
+static jls_c7ab1ebf23c1: i64 = 0;
+static jls_f8a79655c188: i64 = 0;
+static jls_d3922ed4d78e: i64 = 0;
+static jls_ff7e990a0571: i64 = 0;
+static jls_ea41e427361e: i64 = 0;
+static jls_ca03bc060c69: i64 = 0;
+static jls_a45127b401aa: i64 = 0;
+static jls_f646c59cead5: i64 = 0;
+static jls_c134c7f91d3b: i64 = 0;
+static jls_e7a620439ac5: i64 = 0;
+static jls_b4debc3a2984: i64 = 0;
+static jls_8180faa7fb8d: i64 = 0;
+static jls_00503b88bec6: i64 = 0;
+static jls_708ac6cf9a9a: i64 = 0;
+static jls_960813c33d89: i64 = 0;
+static jls_e9b2dc0b54a6: i64 = 0;
+

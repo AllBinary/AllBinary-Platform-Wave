@@ -1,0 +1,107 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.http.request
+// jclass RequestData extends Object
+static RequestData__sinit: i64 = 0;
+static RequestData__sv_REQUEST: i64 = 0;
+fun RequestData__sget_REQUEST() -> i64 {
+    RequestData__clinit();
+    return RequestData__sv_REQUEST;
+    return 0;
+}
+fun RequestData__sset_REQUEST(v: i64) -> i64 {
+    RequestData__clinit();
+    RequestData__sv_REQUEST = v;
+    return v;
+    return 0;
+}
+static RequestData__sv_PARAMETER: i64 = 0;
+fun RequestData__sget_PARAMETER() -> i64 {
+    RequestData__clinit();
+    return RequestData__sv_PARAMETER;
+    return 0;
+}
+fun RequestData__sset_PARAMETER(v: i64) -> i64 {
+    RequestData__clinit();
+    RequestData__sv_PARAMETER = v;
+    return v;
+    return 0;
+}
+static RequestData__sv_VIEWS: i64 = 0;
+fun RequestData__sget_VIEWS() -> i64 {
+    RequestData__clinit();
+    return RequestData__sv_VIEWS;
+    return 0;
+}
+fun RequestData__sset_VIEWS(v: i64) -> i64 {
+    RequestData__clinit();
+    RequestData__sv_VIEWS = v;
+    return v;
+    return 0;
+}
+static RequestData__sv_VISITORS: i64 = 0;
+fun RequestData__sget_VISITORS() -> i64 {
+    RequestData__clinit();
+    return RequestData__sv_VISITORS;
+    return 0;
+}
+fun RequestData__sset_VISITORS(v: i64) -> i64 {
+    RequestData__clinit();
+    RequestData__sv_VISITORS = v;
+    return v;
+    return 0;
+}
+fun RequestData__clinit() -> i64 {
+    if ((RequestData__sinit != 0)) {
+        return 0;
+    }
+    RequestData__sinit = 1;
+    Object__clinit();
+    RequestData__sv_REQUEST = jr_literal(&jls_2f9331b69f77, ("REQUESTDATA_REQUEST" as ptr<u8>), 19);
+    RequestData__sv_PARAMETER = jr_literal(&jls_5f852a19ec04, ("REQUESTDATA_PARAMETER" as ptr<u8>), 21);
+    RequestData__sv_VIEWS = jr_literal(&jls_2c3ea438c884, ("REQUESTDATA_VIEWS" as ptr<u8>), 17);
+    RequestData__sv_VISITORS = jr_literal(&jls_889362738d48, ("REQUESTDATA_VISITORS" as ptr<u8>), 20);
+    return 0;
+    return 0;
+}
+fun RequestData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun RequestData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    RequestData__initFields(this);
+    return 0;
+    return 0;
+}
+fun RequestData__new_0() -> i64 {
+    RequestData__clinit();
+    var this: i64 = jnew(jcid_RequestData, jsize_RequestData);
+    RequestData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_2f9331b69f77: i64 = 0;
+static jls_5f852a19ec04: i64 = 0;
+static jls_2c3ea438c884: i64 = 0;
+static jls_889362738d48: i64 = 0;
+

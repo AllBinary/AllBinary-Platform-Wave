@@ -1,0 +1,81 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.dhtml.style.css.property.font
+// jclass FontFamilyData extends Object
+// jfield FontFamilyData NAME VALUE
+static FontFamilyData__sinit: i64 = 0;
+static FontFamilyData__sv_instance: i64 = 0;
+fun FontFamilyData__sget_instance() -> i64 {
+    FontFamilyData__clinit();
+    return FontFamilyData__sv_instance;
+    return 0;
+}
+fun FontFamilyData__sset_instance(v: i64) -> i64 {
+    FontFamilyData__clinit();
+    FontFamilyData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun FontFamilyData__clinit() -> i64 {
+    if ((FontFamilyData__sinit != 0)) {
+        return 0;
+    }
+    FontFamilyData__sinit = 1;
+    Object__clinit();
+    FontFamilyData__sv_instance = FontFamilyData__new_0();
+    return 0;
+    return 0;
+}
+fun FontFamilyData__initFields(this: i64) -> i64 {
+    FontFamilyData__uset_NAME(this, jr_literal(&jls_dc56e49ca060, ("FONT_FAMILY_NAME" as ptr<u8>), 16));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    FontFamilyData__uset_VALUE(this, jr_literal(&jls_6b24014ea823, ("font-family" as ptr<u8>), 11));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun FontFamilyData__s_getInstance_0() -> i64 {
+    FontFamilyData__clinit();
+    return FontFamilyData__sget_instance();
+    return 0;
+    return 0;
+}
+fun FontFamilyData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    FontFamilyData__initFields(this);
+    return 0;
+    return 0;
+}
+fun FontFamilyData__new_0() -> i64 {
+    FontFamilyData__clinit();
+    var this: i64 = jnew(jcid_FontFamilyData, jsize_FontFamilyData);
+    FontFamilyData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_dc56e49ca060: i64 = 0;
+static jls_6b24014ea823: i64 = 0;
+

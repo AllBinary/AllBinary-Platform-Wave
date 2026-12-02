@@ -1,0 +1,105 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.context.modules.storefront
+// jclass StoreFrontsData extends Object
+// jfield StoreFrontsData TYPE RETAIL SUBSCRIPTION AUCTION NEWS BLOG FORUM
+static StoreFrontsData__sinit: i64 = 0;
+static StoreFrontsData__sv_instance: i64 = 0;
+fun StoreFrontsData__sget_instance() -> i64 {
+    StoreFrontsData__clinit();
+    return StoreFrontsData__sv_instance;
+    return 0;
+}
+fun StoreFrontsData__sset_instance(v: i64) -> i64 {
+    StoreFrontsData__clinit();
+    StoreFrontsData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun StoreFrontsData__clinit() -> i64 {
+    if ((StoreFrontsData__sinit != 0)) {
+        return 0;
+    }
+    StoreFrontsData__sinit = 1;
+    Object__clinit();
+    StoreFrontsData__sv_instance = StoreFrontsData__new_0();
+    return 0;
+    return 0;
+}
+fun StoreFrontsData__initFields(this: i64) -> i64 {
+    StoreFrontsData__uset_TYPE(this, jr_literal(&jls_873891ee8827, ("STOREFRONTS_TYPE" as ptr<u8>), 16));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    StoreFrontsData__uset_RETAIL(this, jr_literal(&jls_4f65c054ae51, ("STOREFRONTS_RETAIL" as ptr<u8>), 18));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    StoreFrontsData__uset_SUBSCRIPTION(this, jr_literal(&jls_56d313ba3bba, ("STOREFRONTS_SUBSCRIPTION" as ptr<u8>), 24));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    StoreFrontsData__uset_AUCTION(this, jr_literal(&jls_28df13d5a40e, ("STOREFRONTS_AUCTION" as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    StoreFrontsData__uset_NEWS(this, jr_literal(&jls_00e3e7682cf4, ("STOREFRONTS_NEWS" as ptr<u8>), 16));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    StoreFrontsData__uset_BLOG(this, jr_literal(&jls_5d5237e14d86, ("STOREFRONTS_BLOG" as ptr<u8>), 16));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    StoreFrontsData__uset_FORUM(this, jr_literal(&jls_45f7c2c6ce7a, ("STOREFRONTS_FORUM" as ptr<u8>), 17));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun StoreFrontsData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return StoreFrontsData__initFields(this);
+    return 0;
+}
+fun StoreFrontsData__new_0() -> i64 {
+    StoreFrontsData__clinit();
+    var this: i64 = jnew(jcid_StoreFrontsData, jsize_StoreFrontsData);
+    StoreFrontsData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun StoreFrontsData__s_getInstance_0() -> i64 {
+    StoreFrontsData__clinit();
+    return StoreFrontsData__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_873891ee8827: i64 = 0;
+static jls_4f65c054ae51: i64 = 0;
+static jls_56d313ba3bba: i64 = 0;
+static jls_28df13d5a40e: i64 = 0;
+static jls_00e3e7682cf4: i64 = 0;
+static jls_5d5237e14d86: i64 = 0;
+static jls_45f7c2c6ce7a: i64 = 0;
+

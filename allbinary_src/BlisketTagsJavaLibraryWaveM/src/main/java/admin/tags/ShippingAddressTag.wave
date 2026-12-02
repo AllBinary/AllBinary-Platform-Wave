@@ -1,0 +1,214 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage admin.tags
+// jclass ShippingAddressTag extends TableTag
+// jfield ShippingAddressTag logUtil value
+static ShippingAddressTag__sinit: i64 = 0;
+fun ShippingAddressTag__clinit() -> i64 {
+    if ((ShippingAddressTag__sinit != 0)) {
+        return 0;
+    }
+    ShippingAddressTag__sinit = 1;
+    TableTag__clinit();
+    return 0;
+    return 0;
+}
+fun ShippingAddressTag__initFields(this: i64) -> i64 {
+    ShippingAddressTag__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun ShippingAddressTag__init_0(this: i64) -> i64 {
+    TableTag__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ShippingAddressTag__initFields(this);
+    jm_setTagHelperFactory_1__hO(this, ShippingAddressHelperFactory__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_setTagRequestHelperFactory_1__hO(this, ShippingAddressHelperFactory__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun ShippingAddressTag__new_0() -> i64 {
+    ShippingAddressTag__clinit();
+    var this: i64 = jnew(jcid_ShippingAddressTag, jsize_ShippingAddressTag);
+    ShippingAddressTag__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun ShippingAddressTag__m_setValue_1__pS(this: i64, p_value: i64) -> i64 {
+    var l_value: i64 = p_value;
+    ShippingAddressTag__uset_value(this, l_value);
+    return 0;
+    return 0;
+}
+fun ShippingAddressTag__m_set_0(this: i64) -> i64 {
+    while (true) {
+        var l_anyType: i64 = jm_getInstance_2__hUU(ShippingAddressHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), ShippingAddressTag__uget_pageContext(this));
+        if ((jexc != 0)) {
+            break;
+        }
+        var l_addressHelperClass: i64 = jr_classNameOf(l_anyType);
+        if ((jexc != 0)) {
+            break;
+        }
+        var l_method: i64 = jm_getMethod_2__hSN(l_addressHelperClass, jr_literal(&jls_47098b941021, ("set" as ptr<u8>), 3), 0);
+        if ((jexc != 0)) {
+            break;
+        }
+        var l_result: i64 = jm_invoke_2__hON(l_method, l_anyType, 0);
+        if ((jexc != 0)) {
+            break;
+        }
+        return l_result;
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_LicensingException)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+    } else if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(&jls_abccb6aa7d46, ("Failed to set Shipping Address" as ptr<u8>), 30);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(ShippingAddressTag__uget_logUtil(this), jgetf_EXCEPTION(ShippingAddressTag__uget_commonStrings(this)), this, jr_literal(&jls_bbd8bd883a5f, ("set()" as ptr<u8>), 5), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+        return l_error;
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun ShippingAddressTag__m_setToBillingAddress_0(this: i64) -> i64 {
+    while (true) {
+        var l_anyType: i64 = jm_getInstance_2__hUU(ShippingAddressHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), ShippingAddressTag__uget_pageContext(this));
+        if ((jexc != 0)) {
+            break;
+        }
+        var l_addressHelperClass: i64 = jr_classNameOf(l_anyType);
+        if ((jexc != 0)) {
+            break;
+        }
+        var l_method: i64 = jm_getMethod_2__hSN(l_addressHelperClass, jr_literal(&jls_85dcba8006b4, ("setToBillingAddress" as ptr<u8>), 19), 0);
+        if ((jexc != 0)) {
+            break;
+        }
+        var l_result: i64 = jm_invoke_2__hON(l_method, l_anyType, 0);
+        if ((jexc != 0)) {
+            break;
+        }
+        return l_result;
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_LicensingException)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+    } else if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(&jls_cf3b50806ae7, ("Failed Setting Shipping address to Billing Address" as ptr<u8>), 50);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(ShippingAddressTag__uget_logUtil(this), jgetf_EXCEPTION(ShippingAddressTag__uget_commonStrings(this)), this, jr_literal(&jls_776c245cb4fd, ("setShippingAddressToBillingAddress()" as ptr<u8>), 36), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+        return l_error;
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun ShippingAddressTag__m_doStartTag_0(this: i64) -> i64 {
+    while (true) {
+        if (jt(jm_isEnabled_0(this))) {
+            if (jt(jb((jm_getCommand_0(this) != 0)))) {
+                if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), ShippingAddressData__sget_SELECT()) == 0)))) {
+                    jm_set_0(this);
+                    if ((jexc != 0)) {
+                        break;
+                    }
+                    return ShippingAddressTag__uget_EVAL_BODY_INCLUDE(this);
+                } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), ShippingAddressData__sget_SETTOBILLINGADDRESS()) == 0)))) {
+                    jm_setToBillingAddress_0(this);
+                    if ((jexc != 0)) {
+                        break;
+                    }
+                } else {
+                    return TableTag__m_doStartTag_0(this);
+                }
+            }
+        }
+        return ShippingAddressTag__uget_SKIP_BODY(this);
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_LicensingException)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(ShippingAddressTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        return ShippingAddressTag__uget_SKIP_BODY(this);
+    } else if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(ShippingAddressTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        return ShippingAddressTag__uget_SKIP_BODY(this);
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+static jls_47098b941021: i64 = 0;
+static jls_abccb6aa7d46: i64 = 0;
+static jls_bbd8bd883a5f: i64 = 0;
+static jls_85dcba8006b4: i64 = 0;
+static jls_cf3b50806ae7: i64 = 0;
+static jls_776c245cb4fd: i64 = 0;
+

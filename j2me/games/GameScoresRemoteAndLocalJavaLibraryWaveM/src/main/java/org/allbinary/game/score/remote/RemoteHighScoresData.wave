@@ -1,0 +1,100 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.score.remote
+// jclass RemoteHighScoresData extends Object
+// jfield RemoteHighScoresData HIGH_SCORES CUSTOMER_USER_NAME DISPLAY_NAME SCORE GAME_INFO GAME_CONFIGURATION
+static RemoteHighScoresData__sinit: i64 = 0;
+static RemoteHighScoresData__sv_SINGLETON: i64 = 0;
+fun RemoteHighScoresData__sget_SINGLETON() -> i64 {
+    RemoteHighScoresData__clinit();
+    return RemoteHighScoresData__sv_SINGLETON;
+    return 0;
+}
+fun RemoteHighScoresData__sset_SINGLETON(v: i64) -> i64 {
+    RemoteHighScoresData__clinit();
+    RemoteHighScoresData__sv_SINGLETON = v;
+    return v;
+    return 0;
+}
+fun RemoteHighScoresData__clinit() -> i64 {
+    if ((RemoteHighScoresData__sinit != 0)) {
+        return 0;
+    }
+    RemoteHighScoresData__sinit = 1;
+    Object__clinit();
+    RemoteHighScoresData__sv_SINGLETON = RemoteHighScoresData__new_0();
+    return 0;
+    return 0;
+}
+fun RemoteHighScoresData__initFields(this: i64) -> i64 {
+    RemoteHighScoresData__uset_HIGH_SCORES(this, jr_literal(&jls_2dfc14c061b2, ("HIGH_SCORES" as ptr<u8>), 11));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    RemoteHighScoresData__uset_CUSTOMER_USER_NAME(this, jr_literal(&jls_4d0f42f74451, ("CUSTOMER_USER_NAME" as ptr<u8>), 18));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    RemoteHighScoresData__uset_DISPLAY_NAME(this, jr_literal(&jls_e8330871043b, ("DISPLAY_NAME" as ptr<u8>), 12));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    RemoteHighScoresData__uset_SCORE(this, jr_literal(&jls_a978f7a14d36, ("SCORE" as ptr<u8>), 5));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    RemoteHighScoresData__uset_GAME_INFO(this, jr_literal(&jls_636eb3b79630, ("GAME_INFO" as ptr<u8>), 9));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    RemoteHighScoresData__uset_GAME_CONFIGURATION(this, jr_literal(&jls_25ece8bc43a7, ("GAME_CONFIGURATION" as ptr<u8>), 18));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RemoteHighScoresData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return RemoteHighScoresData__initFields(this);
+    return 0;
+}
+fun RemoteHighScoresData__new_0() -> i64 {
+    RemoteHighScoresData__clinit();
+    var this: i64 = jnew(jcid_RemoteHighScoresData, jsize_RemoteHighScoresData);
+    RemoteHighScoresData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun RemoteHighScoresData__s_getInstance_0() -> i64 {
+    RemoteHighScoresData__clinit();
+    return RemoteHighScoresData__sget_SINGLETON();
+    return 0;
+    return 0;
+}
+static jls_2dfc14c061b2: i64 = 0;
+static jls_4d0f42f74451: i64 = 0;
+static jls_e8330871043b: i64 = 0;
+static jls_a978f7a14d36: i64 = 0;
+static jls_636eb3b79630: i64 = 0;
+static jls_25ece8bc43a7: i64 = 0;
+

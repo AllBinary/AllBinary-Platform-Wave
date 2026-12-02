@@ -1,0 +1,130 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.string
+// jclass CommonStateStrings extends Object
+// jfield CommonStateStrings CONTEXT FINISH CREATE START RESTART RESUME PAUSE STOP DESTROY BIND ON_SAVE_INSTANCE_STATE ON_START_COMMAND
+static CommonStateStrings__sinit: i64 = 0;
+static CommonStateStrings__sv_instance: i64 = 0;
+fun CommonStateStrings__sget_instance() -> i64 {
+    CommonStateStrings__clinit();
+    return CommonStateStrings__sv_instance;
+    return 0;
+}
+fun CommonStateStrings__sset_instance(v: i64) -> i64 {
+    CommonStateStrings__clinit();
+    CommonStateStrings__sv_instance = v;
+    return v;
+    return 0;
+}
+fun CommonStateStrings__clinit() -> i64 {
+    if ((CommonStateStrings__sinit != 0)) {
+        return 0;
+    }
+    CommonStateStrings__sinit = 1;
+    Object__clinit();
+    CommonStateStrings__sv_instance = CommonStateStrings__new_0();
+    return 0;
+    return 0;
+}
+fun CommonStateStrings__initFields(this: i64) -> i64 {
+    CommonStateStrings__uset_CONTEXT(this, jr_literal(&jls_9f2758978d31, ("Context: " as ptr<u8>), 9));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonStateStrings__uset_FINISH(this, jr_literal(&jls_5769216b4f34, ("finish" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonStateStrings__uset_CREATE(this, jr_literal(&jls_1ffa943b23d2, ("onCreate" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonStateStrings__uset_START(this, jr_literal(&jls_c674e912eae6, ("onStart" as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonStateStrings__uset_RESTART(this, jr_literal(&jls_a0623867cdaa, ("onRestart" as ptr<u8>), 9));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonStateStrings__uset_RESUME(this, jr_literal(&jls_dc759be4492e, ("onResume" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonStateStrings__uset_PAUSE(this, jr_literal(&jls_764686a38511, ("onPause" as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonStateStrings__uset_STOP(this, jr_literal(&jls_790838d08619, ("onStop" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonStateStrings__uset_DESTROY(this, jr_literal(&jls_794a25476f2e, ("onDestroy" as ptr<u8>), 9));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonStateStrings__uset_BIND(this, jr_literal(&jls_bbcc37b133aa, ("onBind" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonStateStrings__uset_ON_SAVE_INSTANCE_STATE(this, jr_literal(&jls_eaff630b54bd, ("onSaveInstanceState" as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonStateStrings__uset_ON_START_COMMAND(this, jr_literal(&jls_b09a1f3c0994, ("onStartCommand" as ptr<u8>), 14));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun CommonStateStrings__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return CommonStateStrings__initFields(this);
+    return 0;
+}
+fun CommonStateStrings__new_0() -> i64 {
+    CommonStateStrings__clinit();
+    var this: i64 = jnew(jcid_CommonStateStrings, jsize_CommonStateStrings);
+    CommonStateStrings__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun CommonStateStrings__s_getInstance_0() -> i64 {
+    CommonStateStrings__clinit();
+    return CommonStateStrings__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_9f2758978d31: i64 = 0;
+static jls_5769216b4f34: i64 = 0;
+static jls_1ffa943b23d2: i64 = 0;
+static jls_c674e912eae6: i64 = 0;
+static jls_a0623867cdaa: i64 = 0;
+static jls_dc759be4492e: i64 = 0;
+static jls_764686a38511: i64 = 0;
+static jls_790838d08619: i64 = 0;
+static jls_794a25476f2e: i64 = 0;
+static jls_bbcc37b133aa: i64 = 0;
+static jls_eaff630b54bd: i64 = 0;
+static jls_b09a1f3c0994: i64 = 0;
+

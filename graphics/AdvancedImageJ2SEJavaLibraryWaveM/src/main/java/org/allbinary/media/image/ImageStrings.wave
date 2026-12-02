@@ -1,0 +1,80 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.image
+// jclass ImageStrings extends Object
+// jfield ImageStrings PNG PNG_EXTENSION
+static ImageStrings__sinit: i64 = 0;
+static ImageStrings__sv_instance: i64 = 0;
+fun ImageStrings__sget_instance() -> i64 {
+    ImageStrings__clinit();
+    return ImageStrings__sv_instance;
+    return 0;
+}
+fun ImageStrings__sset_instance(v: i64) -> i64 {
+    ImageStrings__clinit();
+    ImageStrings__sv_instance = v;
+    return v;
+    return 0;
+}
+fun ImageStrings__clinit() -> i64 {
+    if ((ImageStrings__sinit != 0)) {
+        return 0;
+    }
+    ImageStrings__sinit = 1;
+    Object__clinit();
+    ImageStrings__sv_instance = ImageStrings__new_0();
+    return 0;
+    return 0;
+}
+fun ImageStrings__initFields(this: i64) -> i64 {
+    ImageStrings__uset_PNG(this, jr_literal(&jls_1a87f5fbcfca, ("PNG" as ptr<u8>), 3));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ImageStrings__uset_PNG_EXTENSION(this, jr_literal(&jls_59036ef736a0, (".png" as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun ImageStrings__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return ImageStrings__initFields(this);
+    return 0;
+}
+fun ImageStrings__new_0() -> i64 {
+    ImageStrings__clinit();
+    var this: i64 = jnew(jcid_ImageStrings, jsize_ImageStrings);
+    ImageStrings__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun ImageStrings__s_getInstance_0() -> i64 {
+    ImageStrings__clinit();
+    return ImageStrings__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_1a87f5fbcfca: i64 = 0;
+static jls_59036ef736a0: i64 = 0;
+

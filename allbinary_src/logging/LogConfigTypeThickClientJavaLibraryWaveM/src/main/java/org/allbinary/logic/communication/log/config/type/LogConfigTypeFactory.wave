@@ -1,0 +1,124 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.log.config.type
+// jclass LogConfigTypeFactory extends Object
+// jfield LogConfigTypeFactory NO_DESCRIPTION OS FACTORYERROR FILE FILEERROR IDLOGGING REPLACE REPLACE_INFO REPLACEERROR
+static LogConfigTypeFactory__sinit: i64 = 0;
+static LogConfigTypeFactory__sv_instance: i64 = 0;
+fun LogConfigTypeFactory__sget_instance() -> i64 {
+    LogConfigTypeFactory__clinit();
+    return LogConfigTypeFactory__sv_instance;
+    return 0;
+}
+fun LogConfigTypeFactory__sset_instance(v: i64) -> i64 {
+    LogConfigTypeFactory__clinit();
+    LogConfigTypeFactory__sv_instance = v;
+    return v;
+    return 0;
+}
+fun LogConfigTypeFactory__clinit() -> i64 {
+    if ((LogConfigTypeFactory__sinit != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__sinit = 1;
+    Object__clinit();
+    LogConfigTypeFactory__sv_instance = LogConfigTypeFactory__new_0();
+    return 0;
+    return 0;
+}
+fun LogConfigTypeFactory__initFields(this: i64) -> i64 {
+    LogConfigTypeFactory__uset_NO_DESCRIPTION(this, jr_literal(&jls_dc489e09da6b, ("No Description" as ptr<u8>), 14));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_OS(this, LogConfigType__new_2(jr_literal(&jls_630bc63bfb78, ("Operating System" as ptr<u8>), 16), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_FACTORYERROR(this, LogConfigType__new_2(jr_literal(&jls_f752c0bc872d, ("Factory Error" as ptr<u8>), 13), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_FILE(this, LogConfigType__new_2(jr_literal(&jls_36932ccd9274, ("File" as ptr<u8>), 4), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_FILEERROR(this, LogConfigType__new_2(jr_literal(&jls_4c718d496822, ("File Error" as ptr<u8>), 10), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_IDLOGGING(this, LogConfigType__new_2(jr_literal(&jls_d5f7924a25b1, ("ID Logging" as ptr<u8>), 10), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_REPLACE(this, LogConfigType__new_2(jr_literal(&jls_3c3e7aacff0e, ("Replace" as ptr<u8>), 7), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_REPLACE_INFO(this, LogConfigType__new_2(jr_literal(&jls_f2d3920ada2e, ("Replace Info" as ptr<u8>), 12), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_REPLACEERROR(this, LogConfigType__new_2(jr_literal(&jls_e921b226d14d, ("Replace Error" as ptr<u8>), 13), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun LogConfigTypeFactory__s_getInstance_0() -> i64 {
+    LogConfigTypeFactory__clinit();
+    return LogConfigTypeFactory__sget_instance();
+    return 0;
+    return 0;
+}
+fun LogConfigTypeFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__initFields(this);
+    jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_FACTORYERROR(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun LogConfigTypeFactory__new_0() -> i64 {
+    LogConfigTypeFactory__clinit();
+    var this: i64 = jnew(jcid_LogConfigTypeFactory, jsize_LogConfigTypeFactory);
+    LogConfigTypeFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_dc489e09da6b: i64 = 0;
+static jls_630bc63bfb78: i64 = 0;
+static jls_f752c0bc872d: i64 = 0;
+static jls_36932ccd9274: i64 = 0;
+static jls_4c718d496822: i64 = 0;
+static jls_d5f7924a25b1: i64 = 0;
+static jls_3c3e7aacff0e: i64 = 0;
+static jls_f2d3920ada2e: i64 = 0;
+static jls_e921b226d14d: i64 = 0;
+

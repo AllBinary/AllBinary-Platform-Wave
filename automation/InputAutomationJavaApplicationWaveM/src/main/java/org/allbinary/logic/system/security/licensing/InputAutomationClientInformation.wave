@@ -1,0 +1,55 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass InputAutomationClientInformation extends AbeClientInformation
+static InputAutomationClientInformation__sinit: i64 = 0;
+fun InputAutomationClientInformation__clinit() -> i64 {
+    if ((InputAutomationClientInformation__sinit != 0)) {
+        return 0;
+    }
+    InputAutomationClientInformation__sinit = 1;
+    AbeClientInformation__clinit();
+    return 0;
+    return 0;
+}
+fun InputAutomationClientInformation__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun InputAutomationClientInformation__init_0(this: i64) -> i64 {
+    AbeClientInformation__init_4(this, jr_literal(&jls_20582bdd9847, ("InputAutomationTool" as ptr<u8>), 19), jr_literal(&jls_a8665399a310, ("0.0.1" as ptr<u8>), 5), jr_literal(&jls_5ff7418c71d7, ("InputAutomationTool 0.0.1" as ptr<u8>), 25), jr_literal(&jls_48ba78f38704, ("IA" as ptr<u8>), 2));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InputAutomationClientInformation__initFields(this);
+    return 0;
+    return 0;
+}
+fun InputAutomationClientInformation__new_0() -> i64 {
+    InputAutomationClientInformation__clinit();
+    var this: i64 = jnew(jcid_InputAutomationClientInformation, jsize_InputAutomationClientInformation);
+    InputAutomationClientInformation__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_20582bdd9847: i64 = 0;
+static jls_a8665399a310: i64 = 0;
+static jls_5ff7418c71d7: i64 = 0;
+static jls_48ba78f38704: i64 = 0;
+

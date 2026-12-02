@@ -1,0 +1,88 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.http
+// jclass AcceptableResponseFactory extends Object
+// jfield AcceptableResponseFactory HTML WML VXML
+static AcceptableResponseFactory__sinit: i64 = 0;
+static AcceptableResponseFactory__sv_instance: i64 = 0;
+fun AcceptableResponseFactory__sget_instance() -> i64 {
+    AcceptableResponseFactory__clinit();
+    return AcceptableResponseFactory__sv_instance;
+    return 0;
+}
+fun AcceptableResponseFactory__sset_instance(v: i64) -> i64 {
+    AcceptableResponseFactory__clinit();
+    AcceptableResponseFactory__sv_instance = v;
+    return v;
+    return 0;
+}
+fun AcceptableResponseFactory__clinit() -> i64 {
+    if ((AcceptableResponseFactory__sinit != 0)) {
+        return 0;
+    }
+    AcceptableResponseFactory__sinit = 1;
+    Object__clinit();
+    AcceptableResponseFactory__sv_instance = AcceptableResponseFactory__new_0();
+    return 0;
+    return 0;
+}
+fun AcceptableResponseFactory__initFields(this: i64) -> i64 {
+    AcceptableResponseFactory__uset_HTML(this, AcceptableResponse__new_3(jr_literal(&jls_1fa02db10893, ("text/html" as ptr<u8>), 9), jr_literal(&jls_16ad39b44eb1, ("html" as ptr<u8>), 4), 0));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AcceptableResponseFactory__uset_WML(this, AcceptableResponse__new_3(jr_literal(&jls_a8ac5443b522, ("text/wml" as ptr<u8>), 8), jr_literal(&jls_8ad560fe5c60, ("wml" as ptr<u8>), 3), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AcceptableResponseFactory__uset_VXML(this, AcceptableResponse__new_3(jr_literal(&jls_7e3ea900396c, ("text/vxml" as ptr<u8>), 9), jr_literal(&jls_29c7d336cc63, ("vxml" as ptr<u8>), 4), 2));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun AcceptableResponseFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return AcceptableResponseFactory__initFields(this);
+    return 0;
+}
+fun AcceptableResponseFactory__new_0() -> i64 {
+    AcceptableResponseFactory__clinit();
+    var this: i64 = jnew(jcid_AcceptableResponseFactory, jsize_AcceptableResponseFactory);
+    AcceptableResponseFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun AcceptableResponseFactory__s_getInstance_0() -> i64 {
+    AcceptableResponseFactory__clinit();
+    return AcceptableResponseFactory__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_1fa02db10893: i64 = 0;
+static jls_16ad39b44eb1: i64 = 0;
+static jls_a8ac5443b522: i64 = 0;
+static jls_8ad560fe5c60: i64 = 0;
+static jls_7e3ea900396c: i64 = 0;
+static jls_29c7d336cc63: i64 = 0;
+

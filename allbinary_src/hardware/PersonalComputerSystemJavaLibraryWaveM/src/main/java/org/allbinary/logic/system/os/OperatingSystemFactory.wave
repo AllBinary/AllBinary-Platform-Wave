@@ -1,0 +1,193 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.system.os
+// jclass OperatingSystemFactory extends Object
+// jfield OperatingSystemFactory logUtil commonStrings genericOperatingSystem hasDetected
+static OperatingSystemFactory__sinit: i64 = 0;
+static OperatingSystemFactory__sv_instance: i64 = 0;
+fun OperatingSystemFactory__sget_instance() -> i64 {
+    OperatingSystemFactory__clinit();
+    return OperatingSystemFactory__sv_instance;
+    return 0;
+}
+fun OperatingSystemFactory__sset_instance(v: i64) -> i64 {
+    OperatingSystemFactory__clinit();
+    OperatingSystemFactory__sv_instance = v;
+    return v;
+    return 0;
+}
+fun OperatingSystemFactory__clinit() -> i64 {
+    if ((OperatingSystemFactory__sinit != 0)) {
+        return 0;
+    }
+    OperatingSystemFactory__sinit = 1;
+    Object__clinit();
+    OperatingSystemFactory__sv_instance = OperatingSystemFactory__new_0();
+    return 0;
+    return 0;
+}
+fun OperatingSystemFactory__initFields(this: i64) -> i64 {
+    OperatingSystemFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    OperatingSystemFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    OperatingSystemFactory__uset_genericOperatingSystem(this, NoOperatingSystem__sget_NO_OPERATING_SYSTEM());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    OperatingSystemFactory__uset_hasDetected(this, 0);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun OperatingSystemFactory__s_getInstance_0() -> i64 {
+    OperatingSystemFactory__clinit();
+    return OperatingSystemFactory__sget_instance();
+    return 0;
+    return 0;
+}
+fun OperatingSystemFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    OperatingSystemFactory__initFields(this);
+    return 0;
+    return 0;
+}
+fun OperatingSystemFactory__new_0() -> i64 {
+    OperatingSystemFactory__clinit();
+    var this: i64 = jnew(jcid_OperatingSystemFactory, jsize_OperatingSystemFactory);
+    OperatingSystemFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun OperatingSystemFactory__m_getOperatingSystemInstance_0(this: i64) -> i64 {
+    while (true) {
+        var l_operatingSystems: i64 = OperatingSystems__s_getInstance_0();
+        if ((jexc != 0)) {
+            break;
+        }
+        var l_systemProperties: i64 = SystemProperties__s_getInstance_0();
+        if ((jexc != 0)) {
+            break;
+        }
+        var l_osName: i64 = jm_getName_0(l_systemProperties);
+        if ((jexc != 0)) {
+            break;
+        }
+        var l_osArch: i64 = jm_getArch_0(l_systemProperties);
+        if ((jexc != 0)) {
+            break;
+        }
+        var l_osVersion: i64 = jm_getVersion_0(l_systemProperties);
+        if ((jexc != 0)) {
+            break;
+        }
+        if (jt(jnot(OperatingSystemFactory__uget_hasDetected(this)))) {
+            jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jr_concat(jr_literal(&jls_9d44a6eda015, ("osName: " as ptr<u8>), 8), l_osName), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                break;
+            }
+            OperatingSystemFactory__uset_hasDetected(this, 1);
+            if (jt(jb((jm_indexOf_1__hS(l_osName, jgetf_LINUX(l_operatingSystems)) >= 0)))) {
+                if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+                    jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jr_literal(&jls_1a848e2b605c, ("Found a Linux OS" as ptr<u8>), 16), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this)));
+                    if ((jexc != 0)) {
+                        break;
+                    }
+                }
+                OperatingSystemFactory__uset_genericOperatingSystem(this, jm_getOperatingSystemInstance_0(LinuxOperatingSystemFactory__s_getInstance_0()));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_indexOf_1__hS(l_osName, jgetf_WINDOWS(l_operatingSystems)) >= 0)))) {
+                if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+                    jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jr_literal(&jls_b32ef2a47f4d, ("Found a Windows OS" as ptr<u8>), 18), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this)));
+                    if ((jexc != 0)) {
+                        break;
+                    }
+                }
+                OperatingSystemFactory__uset_genericOperatingSystem(this, jm_getOperatingSystemInstance_0(WindowsOperatingSystemFactory__s_getInstance_0()));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_indexOf_1__hS(l_osName, jgetf_SOLARIS(l_operatingSystems)) >= 0)))) {
+                if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+                    jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jr_literal(&jls_e3b6b58cad44, ("Found a Solaris OS" as ptr<u8>), 18), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this)));
+                    if ((jexc != 0)) {
+                        break;
+                    }
+                }
+                OperatingSystemFactory__uset_genericOperatingSystem(this, jm_getOperatingSystemInstance_0(SolarisOperatingSystemFactory__s_getInstance_0()));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else {
+                jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_a3e5b3bc272d, ("OS Not Supported: " as ptr<u8>), 18)), l_osName))));
+                if ((jexc != 0)) {
+                    break;
+                }
+            }
+            var l_log: i64 = LogFactory__s_getInstanceF_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_6188470f40c1, ("OperatingSystem Info: " as ptr<u8>), 22)), jm_toString_1__hO(StringUtil__s_getInstance_0(), OperatingSystemFactory__uget_genericOperatingSystem(this)))), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                break;
+            }
+            jr_println(jm_toString_0(l_log));
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_putL_1__hO(OperatingSystemFactory__uget_logUtil(this), l_log);
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        return OperatingSystemFactory__uget_genericOperatingSystem(this);
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(OperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(OperatingSystemFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+        return NoOperatingSystem__sget_NO_OPERATING_SYSTEM();
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+static jls_9d44a6eda015: i64 = 0;
+static jls_1a848e2b605c: i64 = 0;
+static jls_b32ef2a47f4d: i64 = 0;
+static jls_e3b6b58cad44: i64 = 0;
+static jls_a3e5b3bc272d: i64 = 0;
+static jls_6188470f40c1: i64 = 0;
+

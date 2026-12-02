@@ -1,0 +1,85 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.transform.template.customizer.bodies
+// jclass BodyData extends Object
+// jfield BodyData NAME VIEWNAMEKEY MIN
+static BodyData__sinit: i64 = 0;
+static BodyData__sv_instance: i64 = 0;
+fun BodyData__sget_instance() -> i64 {
+    BodyData__clinit();
+    return BodyData__sv_instance;
+    return 0;
+}
+fun BodyData__sset_instance(v: i64) -> i64 {
+    BodyData__clinit();
+    BodyData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun BodyData__clinit() -> i64 {
+    if ((BodyData__sinit != 0)) {
+        return 0;
+    }
+    BodyData__sinit = 1;
+    Object__clinit();
+    BodyData__sv_instance = BodyData__new_0();
+    return 0;
+    return 0;
+}
+fun BodyData__initFields(this: i64) -> i64 {
+    BodyData__uset_NAME(this, jr_literal(&jls_b1b0953ffaa6, ("BODY_NAME" as ptr<u8>), 9));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BodyData__uset_VIEWNAMEKEY(this, jr_literal(&jls_70edff79607e, ("Body" as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BodyData__uset_MIN(this, 0);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun BodyData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BodyData__initFields(this);
+    return 0;
+    return 0;
+}
+fun BodyData__new_0() -> i64 {
+    BodyData__clinit();
+    var this: i64 = jnew(jcid_BodyData, jsize_BodyData);
+    BodyData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun BodyData__s_getInstance_0() -> i64 {
+    BodyData__clinit();
+    return BodyData__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_b1b0953ffaa6: i64 = 0;
+static jls_70edff79607e: i64 = 0;
+

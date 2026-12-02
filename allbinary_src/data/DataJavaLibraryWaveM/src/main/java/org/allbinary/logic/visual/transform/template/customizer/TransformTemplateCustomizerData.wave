@@ -1,0 +1,65 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.transform.template.customizer
+// jclass TransformTemplateCustomizerData extends Object
+static TransformTemplateCustomizerData__sinit: i64 = 0;
+static TransformTemplateCustomizerData__sv_NAME: i64 = 0;
+fun TransformTemplateCustomizerData__sget_NAME() -> i64 {
+    TransformTemplateCustomizerData__clinit();
+    return TransformTemplateCustomizerData__sv_NAME;
+    return 0;
+}
+fun TransformTemplateCustomizerData__sset_NAME(v: i64) -> i64 {
+    TransformTemplateCustomizerData__clinit();
+    TransformTemplateCustomizerData__sv_NAME = v;
+    return v;
+    return 0;
+}
+fun TransformTemplateCustomizerData__clinit() -> i64 {
+    if ((TransformTemplateCustomizerData__sinit != 0)) {
+        return 0;
+    }
+    TransformTemplateCustomizerData__sinit = 1;
+    Object__clinit();
+    TransformTemplateCustomizerData__sv_NAME = jr_literal(&jls_d2b77486e54f, ("TEMPLATE_CUSTOMIZER_NAME" as ptr<u8>), 24);
+    return 0;
+    return 0;
+}
+fun TransformTemplateCustomizerData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun TransformTemplateCustomizerData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformTemplateCustomizerData__initFields(this);
+    return 0;
+    return 0;
+}
+fun TransformTemplateCustomizerData__new_0() -> i64 {
+    TransformTemplateCustomizerData__clinit();
+    var this: i64 = jnew(jcid_TransformTemplateCustomizerData, jsize_TransformTemplateCustomizerData);
+    TransformTemplateCustomizerData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_d2b77486e54f: i64 = 0;
+

@@ -1,0 +1,148 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.automation.module.game.skill
+// jclass GameSkillType extends Object
+// jfield GameSkillType SPELL_GAME_SKILL_TYPE name
+static GameSkillType__sinit: i64 = 0;
+static GameSkillType__sv_MANA: i64 = 0;
+fun GameSkillType__sget_MANA() -> i64 {
+    GameSkillType__clinit();
+    return GameSkillType__sv_MANA;
+    return 0;
+}
+fun GameSkillType__sset_MANA(v: i64) -> i64 {
+    GameSkillType__clinit();
+    GameSkillType__sv_MANA = v;
+    return v;
+    return 0;
+}
+static GameSkillType__sv_REPLENISH: i64 = 0;
+fun GameSkillType__sget_REPLENISH() -> i64 {
+    GameSkillType__clinit();
+    return GameSkillType__sv_REPLENISH;
+    return 0;
+}
+fun GameSkillType__sset_REPLENISH(v: i64) -> i64 {
+    GameSkillType__clinit();
+    GameSkillType__sv_REPLENISH = v;
+    return v;
+    return 0;
+}
+static GameSkillType__sv_TIMED: i64 = 0;
+fun GameSkillType__sget_TIMED() -> i64 {
+    GameSkillType__clinit();
+    return GameSkillType__sv_TIMED;
+    return 0;
+}
+fun GameSkillType__sset_TIMED(v: i64) -> i64 {
+    GameSkillType__clinit();
+    GameSkillType__sv_TIMED = v;
+    return v;
+    return 0;
+}
+static GameSkillType__sv_ATTACK: i64 = 0;
+fun GameSkillType__sget_ATTACK() -> i64 {
+    GameSkillType__clinit();
+    return GameSkillType__sv_ATTACK;
+    return 0;
+}
+fun GameSkillType__sset_ATTACK(v: i64) -> i64 {
+    GameSkillType__clinit();
+    GameSkillType__sv_ATTACK = v;
+    return v;
+    return 0;
+}
+static GameSkillType__sv_TRANSPORT: i64 = 0;
+fun GameSkillType__sget_TRANSPORT() -> i64 {
+    GameSkillType__clinit();
+    return GameSkillType__sv_TRANSPORT;
+    return 0;
+}
+fun GameSkillType__sset_TRANSPORT(v: i64) -> i64 {
+    GameSkillType__clinit();
+    GameSkillType__sv_TRANSPORT = v;
+    return v;
+    return 0;
+}
+fun GameSkillType__clinit() -> i64 {
+    if ((GameSkillType__sinit != 0)) {
+        return 0;
+    }
+    GameSkillType__sinit = 1;
+    Object__clinit();
+    GameSkillType__sv_MANA = GameSkillType__new_1(jr_literal(&jls_ce584be2122b, ("Mana" as ptr<u8>), 4));
+    GameSkillType__sv_REPLENISH = GameSkillType__new_1(jr_literal(&jls_370fae789bbc, ("Replenish" as ptr<u8>), 9));
+    GameSkillType__sv_TIMED = GameSkillType__new_1(jr_literal(&jls_f2dfaad47c8c, ("Timed" as ptr<u8>), 5));
+    GameSkillType__sv_ATTACK = GameSkillType__new_1(jr_literal(&jls_dcb737c4d78c, ("Attack" as ptr<u8>), 6));
+    GameSkillType__sv_TRANSPORT = GameSkillType__new_1(jr_literal(&jls_02f00de388a1, ("Transport" as ptr<u8>), 9));
+    return 0;
+    return 0;
+}
+fun GameSkillType__initFields(this: i64) -> i64 {
+    GameSkillType__uset_SPELL_GAME_SKILL_TYPE(this, jr_literal(&jls_0d0a6498c7fe, ("SpellGameSkillType: " as ptr<u8>), 20));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun GameSkillType__init_1(this: i64, p_name: i64) -> i64 {
+    var l_name: i64 = p_name;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameSkillType__initFields(this);
+    jm_setName_1__hS(this, l_name);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun GameSkillType__new_1(p_name: i64) -> i64 {
+    GameSkillType__clinit();
+    var this: i64 = jnew(jcid_GameSkillType, jsize_GameSkillType);
+    GameSkillType__init_1(this, p_name);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun GameSkillType__m_getName_0(this: i64) -> i64 {
+    return GameSkillType__uget_name(this);
+    return 0;
+    return 0;
+}
+fun GameSkillType__m_setName_1__pS(this: i64, p_name: i64) -> i64 {
+    var l_name: i64 = p_name;
+    GameSkillType__uset_name(this, l_name);
+    return 0;
+    return 0;
+}
+fun GameSkillType__m_toString_0(this: i64) -> i64 {
+    return jr_concat(GameSkillType__uget_SPELL_GAME_SKILL_TYPE(this), jm_getName_0(this));
+    return 0;
+    return 0;
+}
+static jls_ce584be2122b: i64 = 0;
+static jls_370fae789bbc: i64 = 0;
+static jls_f2dfaad47c8c: i64 = 0;
+static jls_dcb737c4d78c: i64 = 0;
+static jls_02f00de388a1: i64 = 0;
+static jls_0d0a6498c7fe: i64 = 0;
+

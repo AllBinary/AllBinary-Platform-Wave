@@ -1,0 +1,219 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.java.vm.stats
+// jclass JvmStatisticsData extends Object
+static JvmStatisticsData__sinit: i64 = 0;
+static JvmStatisticsData__sv_JVM_STATISTICS: i64 = 0;
+fun JvmStatisticsData__sget_JVM_STATISTICS() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_JVM_STATISTICS;
+    return 0;
+}
+fun JvmStatisticsData__sset_JVM_STATISTICS(v: i64) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_JVM_STATISTICS = v;
+    return v;
+    return 0;
+}
+static JvmStatisticsData__sv_NAME: i64 = 0;
+fun JvmStatisticsData__sget_NAME() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_NAME;
+    return 0;
+}
+fun JvmStatisticsData__sset_NAME(v: i64) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_NAME = v;
+    return v;
+    return 0;
+}
+static JvmStatisticsData__sv_TOTAL_MEMORY_BYTES: i64 = 0;
+fun JvmStatisticsData__sget_TOTAL_MEMORY_BYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_TOTAL_MEMORY_BYTES;
+    return 0;
+}
+fun JvmStatisticsData__sset_TOTAL_MEMORY_BYTES(v: i64) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_TOTAL_MEMORY_BYTES = v;
+    return v;
+    return 0;
+}
+static JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES: i64 = 0;
+fun JvmStatisticsData__sget_TOTAL_MEMORY_KILOBYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES;
+    return 0;
+}
+fun JvmStatisticsData__sset_TOTAL_MEMORY_KILOBYTES(v: i64) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES = v;
+    return v;
+    return 0;
+}
+static JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES: i64 = 0;
+fun JvmStatisticsData__sget_TOTAL_MEMORY_MEGABYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES;
+    return 0;
+}
+fun JvmStatisticsData__sset_TOTAL_MEMORY_MEGABYTES(v: i64) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES = v;
+    return v;
+    return 0;
+}
+static JvmStatisticsData__sv_FREE_MEMORY_BYTES: i64 = 0;
+fun JvmStatisticsData__sget_FREE_MEMORY_BYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_FREE_MEMORY_BYTES;
+    return 0;
+}
+fun JvmStatisticsData__sset_FREE_MEMORY_BYTES(v: i64) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_FREE_MEMORY_BYTES = v;
+    return v;
+    return 0;
+}
+static JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES: i64 = 0;
+fun JvmStatisticsData__sget_FREE_MEMORY_KILOBYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES;
+    return 0;
+}
+fun JvmStatisticsData__sset_FREE_MEMORY_KILOBYTES(v: i64) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES = v;
+    return v;
+    return 0;
+}
+static JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES: i64 = 0;
+fun JvmStatisticsData__sget_FREE_MEMORY_MEGABYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES;
+    return 0;
+}
+fun JvmStatisticsData__sset_FREE_MEMORY_MEGABYTES(v: i64) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES = v;
+    return v;
+    return 0;
+}
+static JvmStatisticsData__sv_MAX_MEMORY_BYTES: i64 = 0;
+fun JvmStatisticsData__sget_MAX_MEMORY_BYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_MAX_MEMORY_BYTES;
+    return 0;
+}
+fun JvmStatisticsData__sset_MAX_MEMORY_BYTES(v: i64) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_MAX_MEMORY_BYTES = v;
+    return v;
+    return 0;
+}
+static JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES: i64 = 0;
+fun JvmStatisticsData__sget_MAX_MEMORY_KILOBYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES;
+    return 0;
+}
+fun JvmStatisticsData__sset_MAX_MEMORY_KILOBYTES(v: i64) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES = v;
+    return v;
+    return 0;
+}
+static JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES: i64 = 0;
+fun JvmStatisticsData__sget_MAX_MEMORY_MEGABYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES;
+    return 0;
+}
+fun JvmStatisticsData__sset_MAX_MEMORY_MEGABYTES(v: i64) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES = v;
+    return v;
+    return 0;
+}
+static JvmStatisticsData__sv_NUMBER_OF_THREADS: i64 = 0;
+fun JvmStatisticsData__sget_NUMBER_OF_THREADS() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_NUMBER_OF_THREADS;
+    return 0;
+}
+fun JvmStatisticsData__sset_NUMBER_OF_THREADS(v: i64) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_NUMBER_OF_THREADS = v;
+    return v;
+    return 0;
+}
+fun JvmStatisticsData__clinit() -> i64 {
+    if ((JvmStatisticsData__sinit != 0)) {
+        return 0;
+    }
+    JvmStatisticsData__sinit = 1;
+    Object__clinit();
+    JvmStatisticsData__sv_JVM_STATISTICS = jr_literal(&jls_a6134cbcd378, ("JVM_STATISTICS_" as ptr<u8>), 15);
+    JvmStatisticsData__sv_NAME = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_literal(&jls_27f2dc33a55a, ("NAME" as ptr<u8>), 4));
+    JvmStatisticsData__sv_TOTAL_MEMORY_BYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_literal(&jls_3e6802fb9d9d, ("TOTAL_MEMORY_BYTES" as ptr<u8>), 18));
+    JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_literal(&jls_7364c7ae7124, ("TOTAL_MEMORY_KILOBYTES" as ptr<u8>), 22));
+    JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_literal(&jls_603c235f427c, ("TOTAL_MEMORY_MEGABYTES" as ptr<u8>), 22));
+    JvmStatisticsData__sv_FREE_MEMORY_BYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_literal(&jls_b619bef9bd47, ("FREE_MEMORY_BYTES" as ptr<u8>), 17));
+    JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_literal(&jls_316694ec01bd, ("FREE_MEMORY_KILOBYTES" as ptr<u8>), 21));
+    JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_literal(&jls_565916245a03, ("FREE_MEMORY_MEGABYTES" as ptr<u8>), 21));
+    JvmStatisticsData__sv_MAX_MEMORY_BYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_literal(&jls_d73323aeac35, ("MAX_MEMORY_BYTES" as ptr<u8>), 16));
+    JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_literal(&jls_5119224a9f45, ("MAX_MEMORY_KILOBYTES" as ptr<u8>), 20));
+    JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_literal(&jls_c0fc3199d801, ("MAX_MEMORY_MEGABYTES" as ptr<u8>), 20));
+    JvmStatisticsData__sv_NUMBER_OF_THREADS = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_literal(&jls_85d6b4ef56d5, ("NUMBER_OF_THREADS" as ptr<u8>), 17));
+    return 0;
+    return 0;
+}
+fun JvmStatisticsData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun JvmStatisticsData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    JvmStatisticsData__initFields(this);
+    return 0;
+    return 0;
+}
+fun JvmStatisticsData__new_0() -> i64 {
+    JvmStatisticsData__clinit();
+    var this: i64 = jnew(jcid_JvmStatisticsData, jsize_JvmStatisticsData);
+    JvmStatisticsData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_a6134cbcd378: i64 = 0;
+static jls_27f2dc33a55a: i64 = 0;
+static jls_3e6802fb9d9d: i64 = 0;
+static jls_7364c7ae7124: i64 = 0;
+static jls_603c235f427c: i64 = 0;
+static jls_b619bef9bd47: i64 = 0;
+static jls_316694ec01bd: i64 = 0;
+static jls_565916245a03: i64 = 0;
+static jls_d73323aeac35: i64 = 0;
+static jls_5119224a9f45: i64 = 0;
+static jls_c0fc3199d801: i64 = 0;
+static jls_85d6b4ef56d5: i64 = 0;
+

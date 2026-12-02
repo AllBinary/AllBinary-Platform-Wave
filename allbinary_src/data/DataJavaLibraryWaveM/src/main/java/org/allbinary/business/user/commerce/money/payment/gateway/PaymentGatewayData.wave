@@ -1,0 +1,506 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.money.payment.gateway
+// jclass PaymentGatewayData extends Object
+// jfield PaymentGatewayData key
+static PaymentGatewayData__sinit: i64 = 0;
+static PaymentGatewayData__sv_CRYPTNUM: i64 = 0;
+fun PaymentGatewayData__sget_CRYPTNUM() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_CRYPTNUM;
+    return 0;
+}
+fun PaymentGatewayData__sset_CRYPTNUM(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_CRYPTNUM = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_ID: i64 = 0;
+fun PaymentGatewayData__sget_ID() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_ID;
+    return 0;
+}
+fun PaymentGatewayData__sset_ID(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_ID = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_NAME: i64 = 0;
+fun PaymentGatewayData__sget_NAME() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_NAME;
+    return 0;
+}
+fun PaymentGatewayData__sset_NAME(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_NAME = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_VALUE: i64 = 0;
+fun PaymentGatewayData__sget_VALUE() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_VALUE;
+    return 0;
+}
+fun PaymentGatewayData__sset_VALUE(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_VALUE = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE: i64 = 0;
+fun PaymentGatewayData__sget_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE;
+    return 0;
+}
+fun PaymentGatewayData__sset_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE: i64 = 0;
+fun PaymentGatewayData__sget_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE;
+    return 0;
+}
+fun PaymentGatewayData__sset_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_MODE: i64 = 0;
+fun PaymentGatewayData__sget_MODE() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_MODE;
+    return 0;
+}
+fun PaymentGatewayData__sset_MODE(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_MODE = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_SERVERPROTOCOL: i64 = 0;
+fun PaymentGatewayData__sget_SERVERPROTOCOL() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_SERVERPROTOCOL;
+    return 0;
+}
+fun PaymentGatewayData__sset_SERVERPROTOCOL(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_SERVERPROTOCOL = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_SERVER: i64 = 0;
+fun PaymentGatewayData__sget_SERVER() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_SERVER;
+    return 0;
+}
+fun PaymentGatewayData__sset_SERVER(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_SERVER = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_SERVERPORT: i64 = 0;
+fun PaymentGatewayData__sget_SERVERPORT() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_SERVERPORT;
+    return 0;
+}
+fun PaymentGatewayData__sset_SERVERPORT(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_SERVERPORT = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_SERVERPATH: i64 = 0;
+fun PaymentGatewayData__sget_SERVERPATH() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_SERVERPATH;
+    return 0;
+}
+fun PaymentGatewayData__sset_SERVERPATH(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_SERVERPATH = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_TESTPROTOCOL: i64 = 0;
+fun PaymentGatewayData__sget_TESTPROTOCOL() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_TESTPROTOCOL;
+    return 0;
+}
+fun PaymentGatewayData__sset_TESTPROTOCOL(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_TESTPROTOCOL = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_TESTSERVER: i64 = 0;
+fun PaymentGatewayData__sget_TESTSERVER() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_TESTSERVER;
+    return 0;
+}
+fun PaymentGatewayData__sset_TESTSERVER(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_TESTSERVER = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_TESTPORT: i64 = 0;
+fun PaymentGatewayData__sget_TESTPORT() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_TESTPORT;
+    return 0;
+}
+fun PaymentGatewayData__sset_TESTPORT(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_TESTPORT = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_TESTPATH: i64 = 0;
+fun PaymentGatewayData__sget_TESTPATH() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_TESTPATH;
+    return 0;
+}
+fun PaymentGatewayData__sset_TESTPATH(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_TESTPATH = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_TIMEOUT: i64 = 0;
+fun PaymentGatewayData__sget_TIMEOUT() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_TIMEOUT;
+    return 0;
+}
+fun PaymentGatewayData__sset_TIMEOUT(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_TIMEOUT = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_PROXYPROTOCOL: i64 = 0;
+fun PaymentGatewayData__sget_PROXYPROTOCOL() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_PROXYPROTOCOL;
+    return 0;
+}
+fun PaymentGatewayData__sset_PROXYPROTOCOL(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_PROXYPROTOCOL = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_PROXYSERVER: i64 = 0;
+fun PaymentGatewayData__sget_PROXYSERVER() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_PROXYSERVER;
+    return 0;
+}
+fun PaymentGatewayData__sset_PROXYSERVER(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_PROXYSERVER = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_PROXYPATH: i64 = 0;
+fun PaymentGatewayData__sget_PROXYPATH() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_PROXYPATH;
+    return 0;
+}
+fun PaymentGatewayData__sset_PROXYPATH(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_PROXYPATH = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_PROXYUSERNAME: i64 = 0;
+fun PaymentGatewayData__sget_PROXYUSERNAME() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_PROXYUSERNAME;
+    return 0;
+}
+fun PaymentGatewayData__sset_PROXYUSERNAME(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_PROXYUSERNAME = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_PROXYPASSWORD: i64 = 0;
+fun PaymentGatewayData__sget_PROXYPASSWORD() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_PROXYPASSWORD;
+    return 0;
+}
+fun PaymentGatewayData__sset_PROXYPASSWORD(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_PROXYPASSWORD = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_PROXYPORT: i64 = 0;
+fun PaymentGatewayData__sget_PROXYPORT() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_PROXYPORT;
+    return 0;
+}
+fun PaymentGatewayData__sset_PROXYPORT(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_PROXYPORT = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_PROXYTIMEOUT: i64 = 0;
+fun PaymentGatewayData__sget_PROXYTIMEOUT() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_PROXYTIMEOUT;
+    return 0;
+}
+fun PaymentGatewayData__sset_PROXYTIMEOUT(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_PROXYTIMEOUT = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_SPECIAL1: i64 = 0;
+fun PaymentGatewayData__sget_SPECIAL1() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_SPECIAL1;
+    return 0;
+}
+fun PaymentGatewayData__sset_SPECIAL1(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_SPECIAL1 = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_SPECIAL2: i64 = 0;
+fun PaymentGatewayData__sget_SPECIAL2() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_SPECIAL2;
+    return 0;
+}
+fun PaymentGatewayData__sset_SPECIAL2(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_SPECIAL2 = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_SPECIAL3: i64 = 0;
+fun PaymentGatewayData__sget_SPECIAL3() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_SPECIAL3;
+    return 0;
+}
+fun PaymentGatewayData__sset_SPECIAL3(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_SPECIAL3 = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_SPECIAL4: i64 = 0;
+fun PaymentGatewayData__sget_SPECIAL4() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_SPECIAL4;
+    return 0;
+}
+fun PaymentGatewayData__sset_SPECIAL4(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_SPECIAL4 = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_SPECIAL5: i64 = 0;
+fun PaymentGatewayData__sget_SPECIAL5() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_SPECIAL5;
+    return 0;
+}
+fun PaymentGatewayData__sset_SPECIAL5(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_SPECIAL5 = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_SPECIAL6: i64 = 0;
+fun PaymentGatewayData__sget_SPECIAL6() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_SPECIAL6;
+    return 0;
+}
+fun PaymentGatewayData__sset_SPECIAL6(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_SPECIAL6 = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_SPECIAL7: i64 = 0;
+fun PaymentGatewayData__sget_SPECIAL7() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_SPECIAL7;
+    return 0;
+}
+fun PaymentGatewayData__sset_SPECIAL7(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_SPECIAL7 = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_SPECIAL8: i64 = 0;
+fun PaymentGatewayData__sget_SPECIAL8() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_SPECIAL8;
+    return 0;
+}
+fun PaymentGatewayData__sset_SPECIAL8(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_SPECIAL8 = v;
+    return v;
+    return 0;
+}
+static PaymentGatewayData__sv_SPECIAL9: i64 = 0;
+fun PaymentGatewayData__sget_SPECIAL9() -> i64 {
+    PaymentGatewayData__clinit();
+    return PaymentGatewayData__sv_SPECIAL9;
+    return 0;
+}
+fun PaymentGatewayData__sset_SPECIAL9(v: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    PaymentGatewayData__sv_SPECIAL9 = v;
+    return v;
+    return 0;
+}
+fun PaymentGatewayData__clinit() -> i64 {
+    if ((PaymentGatewayData__sinit != 0)) {
+        return 0;
+    }
+    PaymentGatewayData__sinit = 1;
+    Object__clinit();
+    PaymentGatewayData__sv_CRYPTNUM = 5;
+    PaymentGatewayData__sv_ID = PaymentGatewayData__new_1(jr_literal(&jls_bccf2173da03, ("PAYMENTGATEWAY_ID" as ptr<u8>), 17));
+    PaymentGatewayData__sv_NAME = PaymentGatewayData__new_1(jr_literal(&jls_c0b3891caf3e, ("PAYMENTGATEWAY_NAME" as ptr<u8>), 19));
+    PaymentGatewayData__sv_VALUE = PaymentGatewayData__new_1(jr_literal(&jls_4aedc47255d1, ("PAYMENTGATEWAY_VALUE" as ptr<u8>), 20));
+    PaymentGatewayData__sv_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE = PaymentGatewayData__new_1(jr_literal(&jls_19a90e0d1805, ("PAYMENTGATEWAY_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE" as ptr<u8>), 58));
+    PaymentGatewayData__sv_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE = PaymentGatewayData__new_1(jr_literal(&jls_6ccaf4461981, ("PAYMENTGATEWAY_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE" as ptr<u8>), 56));
+    PaymentGatewayData__sv_MODE = PaymentGatewayData__new_1(jr_literal(&jls_95904e2696fe, ("MODE" as ptr<u8>), 4));
+    PaymentGatewayData__sv_SERVERPROTOCOL = PaymentGatewayData__new_1(jr_literal(&jls_37927580c5a0, ("SERVERPROTOCOL" as ptr<u8>), 14));
+    PaymentGatewayData__sv_SERVER = PaymentGatewayData__new_1(jr_literal(&jls_274324db355f, ("SERVER" as ptr<u8>), 6));
+    PaymentGatewayData__sv_SERVERPORT = PaymentGatewayData__new_1(jr_literal(&jls_b9b347a005cb, ("SERVERPORT" as ptr<u8>), 10));
+    PaymentGatewayData__sv_SERVERPATH = PaymentGatewayData__new_1(jr_literal(&jls_414b51954fc4, ("SERVERPATH" as ptr<u8>), 10));
+    PaymentGatewayData__sv_TESTPROTOCOL = PaymentGatewayData__new_1(jr_literal(&jls_1df75f582124, ("TESTSERVERPROTOCOL" as ptr<u8>), 18));
+    PaymentGatewayData__sv_TESTSERVER = PaymentGatewayData__new_1(jr_literal(&jls_3919947c4737, ("TESTSERVER" as ptr<u8>), 10));
+    PaymentGatewayData__sv_TESTPORT = PaymentGatewayData__new_1(jr_literal(&jls_b83588d0e48a, ("TESTPORT" as ptr<u8>), 8));
+    PaymentGatewayData__sv_TESTPATH = PaymentGatewayData__new_1(jr_literal(&jls_f09ee93b4f98, ("TESTSERVERPATH" as ptr<u8>), 14));
+    PaymentGatewayData__sv_TIMEOUT = PaymentGatewayData__new_1(jr_literal(&jls_c6f6dc95e6a5, ("TIMEOUT" as ptr<u8>), 7));
+    PaymentGatewayData__sv_PROXYPROTOCOL = PaymentGatewayData__new_1(jr_literal(&jls_9e004cc11ca3, ("PROXYPROTOCOL" as ptr<u8>), 13));
+    PaymentGatewayData__sv_PROXYSERVER = PaymentGatewayData__new_1(jr_literal(&jls_83f23feca144, ("PROXYSERVER" as ptr<u8>), 11));
+    PaymentGatewayData__sv_PROXYPATH = PaymentGatewayData__new_1(jr_literal(&jls_b85d8c35c26b, ("PROXYPATH" as ptr<u8>), 9));
+    PaymentGatewayData__sv_PROXYUSERNAME = PaymentGatewayData__new_1(jr_literal(&jls_f4d20ac1dadf, ("PROXYUSERNAME" as ptr<u8>), 13));
+    PaymentGatewayData__sv_PROXYPASSWORD = PaymentGatewayData__new_1(jr_literal(&jls_2669c3e9c471, ("PROXYPASSWORD" as ptr<u8>), 13));
+    PaymentGatewayData__sv_PROXYPORT = PaymentGatewayData__new_1(jr_literal(&jls_9c45bc7ff432, ("PROXYPORT" as ptr<u8>), 9));
+    PaymentGatewayData__sv_PROXYTIMEOUT = PaymentGatewayData__new_1(jr_literal(&jls_74644f2b7d44, ("PROXYTIMEOUT" as ptr<u8>), 12));
+    PaymentGatewayData__sv_SPECIAL1 = PaymentGatewayData__new_1(jr_literal(&jls_70c14ad0e14b, ("SPECIAL1" as ptr<u8>), 8));
+    PaymentGatewayData__sv_SPECIAL2 = PaymentGatewayData__new_1(jr_literal(&jls_af46fa2767be, ("SPECIAL2" as ptr<u8>), 8));
+    PaymentGatewayData__sv_SPECIAL3 = PaymentGatewayData__new_1(jr_literal(&jls_317f75b2611a, ("SPECIAL3" as ptr<u8>), 8));
+    PaymentGatewayData__sv_SPECIAL4 = PaymentGatewayData__new_1(jr_literal(&jls_667607b1f7dd, ("SPECIAL4" as ptr<u8>), 8));
+    PaymentGatewayData__sv_SPECIAL5 = PaymentGatewayData__new_1(jr_literal(&jls_e3dbf3835688, ("SPECIAL5" as ptr<u8>), 8));
+    PaymentGatewayData__sv_SPECIAL6 = PaymentGatewayData__new_1(jr_literal(&jls_50b66188b924, ("SPECIAL6" as ptr<u8>), 8));
+    PaymentGatewayData__sv_SPECIAL7 = PaymentGatewayData__new_1(jr_literal(&jls_614e91fbea62, ("SPECIAL7" as ptr<u8>), 8));
+    PaymentGatewayData__sv_SPECIAL8 = PaymentGatewayData__new_1(jr_literal(&jls_0eecf7fb98bf, ("SPECIAL8" as ptr<u8>), 8));
+    PaymentGatewayData__sv_SPECIAL9 = PaymentGatewayData__new_1(jr_literal(&jls_f9406b2b7935, ("SPECIAL9" as ptr<u8>), 8));
+    return 0;
+    return 0;
+}
+fun PaymentGatewayData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun PaymentGatewayData__init_1(this: i64, p_value: i64) -> i64 {
+    var l_value: i64 = p_value;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PaymentGatewayData__initFields(this);
+    PaymentGatewayData__uset_key(this, l_value);
+    return 0;
+    return 0;
+}
+fun PaymentGatewayData__new_1(p_value: i64) -> i64 {
+    PaymentGatewayData__clinit();
+    var this: i64 = jnew(jcid_PaymentGatewayData, jsize_PaymentGatewayData);
+    PaymentGatewayData__init_1(this, p_value);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun PaymentGatewayData__m_toString_0(this: i64) -> i64 {
+    return PaymentGatewayData__uget_key(this);
+    return 0;
+    return 0;
+}
+static jls_bccf2173da03: i64 = 0;
+static jls_c0b3891caf3e: i64 = 0;
+static jls_4aedc47255d1: i64 = 0;
+static jls_19a90e0d1805: i64 = 0;
+static jls_6ccaf4461981: i64 = 0;
+static jls_95904e2696fe: i64 = 0;
+static jls_37927580c5a0: i64 = 0;
+static jls_274324db355f: i64 = 0;
+static jls_b9b347a005cb: i64 = 0;
+static jls_414b51954fc4: i64 = 0;
+static jls_1df75f582124: i64 = 0;
+static jls_3919947c4737: i64 = 0;
+static jls_b83588d0e48a: i64 = 0;
+static jls_f09ee93b4f98: i64 = 0;
+static jls_c6f6dc95e6a5: i64 = 0;
+static jls_9e004cc11ca3: i64 = 0;
+static jls_83f23feca144: i64 = 0;
+static jls_b85d8c35c26b: i64 = 0;
+static jls_f4d20ac1dadf: i64 = 0;
+static jls_2669c3e9c471: i64 = 0;
+static jls_9c45bc7ff432: i64 = 0;
+static jls_74644f2b7d44: i64 = 0;
+static jls_70c14ad0e14b: i64 = 0;
+static jls_af46fa2767be: i64 = 0;
+static jls_317f75b2611a: i64 = 0;
+static jls_667607b1f7dd: i64 = 0;
+static jls_e3dbf3835688: i64 = 0;
+static jls_50b66188b924: i64 = 0;
+static jls_614e91fbea62: i64 = 0;
+static jls_0eecf7fb98bf: i64 = 0;
+static jls_f9406b2b7935: i64 = 0;
+

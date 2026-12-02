@@ -1,0 +1,85 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.string
+// jclass ServletStrings extends Object
+// jfield ServletStrings DOPOST DOGET REQUEST_EXCEPTION
+static ServletStrings__sinit: i64 = 0;
+static ServletStrings__sv_instance: i64 = 0;
+fun ServletStrings__sget_instance() -> i64 {
+    ServletStrings__clinit();
+    return ServletStrings__sv_instance;
+    return 0;
+}
+fun ServletStrings__sset_instance(v: i64) -> i64 {
+    ServletStrings__clinit();
+    ServletStrings__sv_instance = v;
+    return v;
+    return 0;
+}
+fun ServletStrings__clinit() -> i64 {
+    if ((ServletStrings__sinit != 0)) {
+        return 0;
+    }
+    ServletStrings__sinit = 1;
+    Object__clinit();
+    ServletStrings__sv_instance = ServletStrings__new_0();
+    return 0;
+    return 0;
+}
+fun ServletStrings__initFields(this: i64) -> i64 {
+    ServletStrings__uset_DOPOST(this, jr_literal(&jls_50a41d81b88f, ("doPost" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ServletStrings__uset_DOGET(this, jr_literal(&jls_0e90eb387aaa, ("doGet" as ptr<u8>), 5));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ServletStrings__uset_REQUEST_EXCEPTION(this, jr_literal(&jls_6c1ace4fc25e, ("Request Failed" as ptr<u8>), 14));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun ServletStrings__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return ServletStrings__initFields(this);
+    return 0;
+}
+fun ServletStrings__new_0() -> i64 {
+    ServletStrings__clinit();
+    var this: i64 = jnew(jcid_ServletStrings, jsize_ServletStrings);
+    ServletStrings__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun ServletStrings__s_getInstance_0() -> i64 {
+    ServletStrings__clinit();
+    return ServletStrings__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_50a41d81b88f: i64 = 0;
+static jls_0e90eb387aaa: i64 = 0;
+static jls_6c1ace4fc25e: i64 = 0;
+

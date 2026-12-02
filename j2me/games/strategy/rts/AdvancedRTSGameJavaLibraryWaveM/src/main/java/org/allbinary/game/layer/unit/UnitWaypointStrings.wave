@@ -1,0 +1,160 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer.unit
+// jclass UnitWaypointStrings extends Object
+// jfield UnitWaypointStrings PATHING WANDERING THINKING THINKING_ABOUT_TARGET TARGET KILL STOP WAYPOINT_DESTROYED_SHORT WAYPOINT_DESTROYED ALL_VISITED_SHORT ALL_VISITED ALREADY_THERE_SHORT ALREADY_THERE NEXT_PATH_NODE _ALL_VISITED_SHORT _ALREADY_THERE_SHORT VISITED_MOST_OF_THE_PATH RETURNING_AS_WAYPOINT_PATH_LIST
+static UnitWaypointStrings__sinit: i64 = 0;
+static UnitWaypointStrings__sv_instance: i64 = 0;
+fun UnitWaypointStrings__sget_instance() -> i64 {
+    UnitWaypointStrings__clinit();
+    return UnitWaypointStrings__sv_instance;
+    return 0;
+}
+fun UnitWaypointStrings__sset_instance(v: i64) -> i64 {
+    UnitWaypointStrings__clinit();
+    UnitWaypointStrings__sv_instance = v;
+    return v;
+    return 0;
+}
+fun UnitWaypointStrings__clinit() -> i64 {
+    if ((UnitWaypointStrings__sinit != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__sinit = 1;
+    Object__clinit();
+    UnitWaypointStrings__sv_instance = UnitWaypointStrings__new_0();
+    return 0;
+    return 0;
+}
+fun UnitWaypointStrings__initFields(this: i64) -> i64 {
+    UnitWaypointStrings__uset_PATHING(this, jr_literal(&jls_db0f8f4d87ec, ("Pathing" as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_WANDERING(this, jr_literal(&jls_025ab504b9e6, ("Order?" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_THINKING(this, jr_literal(&jls_1baeb6699f91, ("Thinking" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_THINKING_ABOUT_TARGET(this, jr_literal(&jls_a79c332b83b6, ("Hmmm" as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_TARGET(this, jr_literal(&jls_810ce45e0357, ("Target" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_KILL(this, jr_literal(&jls_8817408aeff5, ("Kill!" as ptr<u8>), 5));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_STOP(this, jr_literal(&jls_da2b0cb80e6e, ("Stop" as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_WAYPOINT_DESTROYED_SHORT(this, jr_literal(&jls_1365c2bb9bd2, ("Uh Oh" as ptr<u8>), 5));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_WAYPOINT_DESTROYED(this, jr_literal(&jls_fbc3346eb974, ("Waypoint Destroyed" as ptr<u8>), 18));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_ALL_VISITED_SHORT(this, jr_literal(&jls_b798c068a5be, ("Arrived" as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_ALL_VISITED(this, jr_literal(&jls_b35aea9c68fd, ("All Visited" as ptr<u8>), 11));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_ALREADY_THERE_SHORT(this, jr_literal(&jls_10d3697caf8f, ("Again?" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_ALREADY_THERE(this, jr_literal(&jls_16df53f66d24, ("Already There" as ptr<u8>), 13));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_NEXT_PATH_NODE(this, jr_concat(jgetf_NEXT(CommonLabels__s_getInstance_0()), jr_literal(&jls_d33441ee13ce, (" Path Node" as ptr<u8>), 10)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset__ALL_VISITED_SHORT(this, jr_literal(&jls_6bedd0288b33, (" Arrived" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset__ALREADY_THERE_SHORT(this, jr_literal(&jls_3f197d3a021a, (" Again?" as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_VISITED_MOST_OF_THE_PATH(this, jr_literal(&jls_522f58b8eb99, (" visited most of the path" as ptr<u8>), 25));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_RETURNING_AS_WAYPOINT_PATH_LIST(this, jr_literal(&jls_46e277cfd1bf, (" returning as waypointPathsList was runningWaypointPathList" as ptr<u8>), 59));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun UnitWaypointStrings__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return UnitWaypointStrings__initFields(this);
+    return 0;
+}
+fun UnitWaypointStrings__new_0() -> i64 {
+    UnitWaypointStrings__clinit();
+    var this: i64 = jnew(jcid_UnitWaypointStrings, jsize_UnitWaypointStrings);
+    UnitWaypointStrings__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun UnitWaypointStrings__s_getInstance_0() -> i64 {
+    UnitWaypointStrings__clinit();
+    return UnitWaypointStrings__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_db0f8f4d87ec: i64 = 0;
+static jls_025ab504b9e6: i64 = 0;
+static jls_1baeb6699f91: i64 = 0;
+static jls_a79c332b83b6: i64 = 0;
+static jls_810ce45e0357: i64 = 0;
+static jls_8817408aeff5: i64 = 0;
+static jls_da2b0cb80e6e: i64 = 0;
+static jls_1365c2bb9bd2: i64 = 0;
+static jls_fbc3346eb974: i64 = 0;
+static jls_b798c068a5be: i64 = 0;
+static jls_b35aea9c68fd: i64 = 0;
+static jls_10d3697caf8f: i64 = 0;
+static jls_16df53f66d24: i64 = 0;
+static jls_d33441ee13ce: i64 = 0;
+static jls_6bedd0288b33: i64 = 0;
+static jls_3f197d3a021a: i64 = 0;
+static jls_522f58b8eb99: i64 = 0;
+static jls_46e277cfd1bf: i64 = 0;
+

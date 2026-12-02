@@ -1,0 +1,148 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.inventory.order
+// jclass OrderData extends Object
+static OrderData__sinit: i64 = 0;
+static OrderData__sv_ORDERS: i64 = 0;
+fun OrderData__sget_ORDERS() -> i64 {
+    OrderData__clinit();
+    return OrderData__sv_ORDERS;
+    return 0;
+}
+fun OrderData__sset_ORDERS(v: i64) -> i64 {
+    OrderData__clinit();
+    OrderData__sv_ORDERS = v;
+    return v;
+    return 0;
+}
+static OrderData__sv_ORDER: i64 = 0;
+fun OrderData__sget_ORDER() -> i64 {
+    OrderData__clinit();
+    return OrderData__sv_ORDER;
+    return 0;
+}
+fun OrderData__sset_ORDER(v: i64) -> i64 {
+    OrderData__clinit();
+    OrderData__sv_ORDER = v;
+    return v;
+    return 0;
+}
+static OrderData__sv_ID: i64 = 0;
+fun OrderData__sget_ID() -> i64 {
+    OrderData__clinit();
+    return OrderData__sv_ID;
+    return 0;
+}
+fun OrderData__sset_ID(v: i64) -> i64 {
+    OrderData__clinit();
+    OrderData__sv_ID = v;
+    return v;
+    return 0;
+}
+static OrderData__sv_CUSTOMERCOMMENT: i64 = 0;
+fun OrderData__sget_CUSTOMERCOMMENT() -> i64 {
+    OrderData__clinit();
+    return OrderData__sv_CUSTOMERCOMMENT;
+    return 0;
+}
+fun OrderData__sset_CUSTOMERCOMMENT(v: i64) -> i64 {
+    OrderData__clinit();
+    OrderData__sv_CUSTOMERCOMMENT = v;
+    return v;
+    return 0;
+}
+static OrderData__sv_CUSTOMERCANCELCOMMENT: i64 = 0;
+fun OrderData__sget_CUSTOMERCANCELCOMMENT() -> i64 {
+    OrderData__clinit();
+    return OrderData__sv_CUSTOMERCANCELCOMMENT;
+    return 0;
+}
+fun OrderData__sset_CUSTOMERCANCELCOMMENT(v: i64) -> i64 {
+    OrderData__clinit();
+    OrderData__sv_CUSTOMERCANCELCOMMENT = v;
+    return v;
+    return 0;
+}
+static OrderData__sv_STORECOMMENT: i64 = 0;
+fun OrderData__sget_STORECOMMENT() -> i64 {
+    OrderData__clinit();
+    return OrderData__sv_STORECOMMENT;
+    return 0;
+}
+fun OrderData__sset_STORECOMMENT(v: i64) -> i64 {
+    OrderData__clinit();
+    OrderData__sv_STORECOMMENT = v;
+    return v;
+    return 0;
+}
+static OrderData__sv_STORECANCELCOMMENT: i64 = 0;
+fun OrderData__sget_STORECANCELCOMMENT() -> i64 {
+    OrderData__clinit();
+    return OrderData__sv_STORECANCELCOMMENT;
+    return 0;
+}
+fun OrderData__sset_STORECANCELCOMMENT(v: i64) -> i64 {
+    OrderData__clinit();
+    OrderData__sv_STORECANCELCOMMENT = v;
+    return v;
+    return 0;
+}
+fun OrderData__clinit() -> i64 {
+    if ((OrderData__sinit != 0)) {
+        return 0;
+    }
+    OrderData__sinit = 1;
+    Object__clinit();
+    OrderData__sv_ORDERS = jr_literal(&jls_ac629fa53271, ("ORDERS" as ptr<u8>), 6);
+    OrderData__sv_ORDER = jr_literal(&jls_f723e675ad8c, ("ORDER" as ptr<u8>), 5);
+    OrderData__sv_ID = jr_literal(&jls_2d4442a590f0, ("ORDER_ID" as ptr<u8>), 8);
+    OrderData__sv_CUSTOMERCOMMENT = jr_literal(&jls_d2fbac79e596, ("ORDER_CUSTOMER_COMMENT" as ptr<u8>), 22);
+    OrderData__sv_CUSTOMERCANCELCOMMENT = jr_literal(&jls_7d4efc5174d6, ("ORDER_CUSTOMER_CANCEL_COMMENT" as ptr<u8>), 29);
+    OrderData__sv_STORECOMMENT = jr_literal(&jls_c5fb274c8e53, ("ORDER_STORE_COMMENT" as ptr<u8>), 19);
+    OrderData__sv_STORECANCELCOMMENT = jr_literal(&jls_2a9db1344b7a, ("ORDER_STORE_CANCEL_COMMENT" as ptr<u8>), 26);
+    return 0;
+    return 0;
+}
+fun OrderData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun OrderData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return OrderData__initFields(this);
+    return 0;
+}
+fun OrderData__new_0() -> i64 {
+    OrderData__clinit();
+    var this: i64 = jnew(jcid_OrderData, jsize_OrderData);
+    OrderData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_ac629fa53271: i64 = 0;
+static jls_f723e675ad8c: i64 = 0;
+static jls_2d4442a590f0: i64 = 0;
+static jls_d2fbac79e596: i64 = 0;
+static jls_7d4efc5174d6: i64 = 0;
+static jls_c5fb274c8e53: i64 = 0;
+static jls_2a9db1344b7a: i64 = 0;
+

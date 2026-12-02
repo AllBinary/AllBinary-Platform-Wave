@@ -1,0 +1,623 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.inventory.order
+// jclass OrderHistoryData extends Object
+static OrderHistoryData__sinit: i64 = 0;
+static OrderHistoryData__sv_MAXIDLEN: i64 = 0;
+fun OrderHistoryData__sget_MAXIDLEN() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_MAXIDLEN;
+    return 0;
+}
+fun OrderHistoryData__sset_MAXIDLEN(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_MAXIDLEN = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_DATEDELTA: i64 = 0;
+fun OrderHistoryData__sget_DATEDELTA() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_DATEDELTA;
+    return 0;
+}
+fun OrderHistoryData__sset_DATEDELTA(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_DATEDELTA = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_DATETYPE: i64 = 0;
+fun OrderHistoryData__sget_DATETYPE() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_DATETYPE;
+    return 0;
+}
+fun OrderHistoryData__sset_DATETYPE(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_DATETYPE = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_TYPELONG: i64 = 0;
+fun OrderHistoryData__sget_TYPELONG() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_TYPELONG;
+    return 0;
+}
+fun OrderHistoryData__sset_TYPELONG(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_TYPELONG = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_TYPECAESAR: i64 = 0;
+fun OrderHistoryData__sget_TYPECAESAR() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_TYPECAESAR;
+    return 0;
+}
+fun OrderHistoryData__sset_TYPECAESAR(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_TYPECAESAR = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_TODATE: i64 = 0;
+fun OrderHistoryData__sget_TODATE() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_TODATE;
+    return 0;
+}
+fun OrderHistoryData__sset_TODATE(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_TODATE = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_FROMHOUR: i64 = 0;
+fun OrderHistoryData__sget_FROMHOUR() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_FROMHOUR;
+    return 0;
+}
+fun OrderHistoryData__sset_FROMHOUR(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_FROMHOUR = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_FROMDAY: i64 = 0;
+fun OrderHistoryData__sget_FROMDAY() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_FROMDAY;
+    return 0;
+}
+fun OrderHistoryData__sset_FROMDAY(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_FROMDAY = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_FROMMONTH: i64 = 0;
+fun OrderHistoryData__sget_FROMMONTH() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_FROMMONTH;
+    return 0;
+}
+fun OrderHistoryData__sset_FROMMONTH(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_FROMMONTH = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_FROMYEAR: i64 = 0;
+fun OrderHistoryData__sget_FROMYEAR() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_FROMYEAR;
+    return 0;
+}
+fun OrderHistoryData__sset_FROMYEAR(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_FROMYEAR = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_TOHOUR: i64 = 0;
+fun OrderHistoryData__sget_TOHOUR() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_TOHOUR;
+    return 0;
+}
+fun OrderHistoryData__sset_TOHOUR(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_TOHOUR = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_TODAY: i64 = 0;
+fun OrderHistoryData__sget_TODAY() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_TODAY;
+    return 0;
+}
+fun OrderHistoryData__sset_TODAY(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_TODAY = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_TOMONTH: i64 = 0;
+fun OrderHistoryData__sget_TOMONTH() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_TOMONTH;
+    return 0;
+}
+fun OrderHistoryData__sset_TOMONTH(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_TOMONTH = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_TOYEAR: i64 = 0;
+fun OrderHistoryData__sget_TOYEAR() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_TOYEAR;
+    return 0;
+}
+fun OrderHistoryData__sset_TOYEAR(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_TOYEAR = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_ORDERHISTORY: i64 = 0;
+fun OrderHistoryData__sget_ORDERHISTORY() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_ORDERHISTORY;
+    return 0;
+}
+fun OrderHistoryData__sset_ORDERHISTORY(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_ORDERHISTORY = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_SHIPPEDDATE: i64 = 0;
+fun OrderHistoryData__sget_SHIPPEDDATE() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_SHIPPEDDATE;
+    return 0;
+}
+fun OrderHistoryData__sset_SHIPPEDDATE(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_SHIPPEDDATE = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_ORDERDATE: i64 = 0;
+fun OrderHistoryData__sget_ORDERDATE() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_ORDERDATE;
+    return 0;
+}
+fun OrderHistoryData__sset_ORDERDATE(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_ORDERDATE = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_TRANSDATE: i64 = 0;
+fun OrderHistoryData__sget_TRANSDATE() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_TRANSDATE;
+    return 0;
+}
+fun OrderHistoryData__sset_TRANSDATE(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_TRANSDATE = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_CANCELDATE: i64 = 0;
+fun OrderHistoryData__sget_CANCELDATE() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_CANCELDATE;
+    return 0;
+}
+fun OrderHistoryData__sset_CANCELDATE(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_CANCELDATE = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_SHIPPEDDATEFORMATTED: i64 = 0;
+fun OrderHistoryData__sget_SHIPPEDDATEFORMATTED() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_SHIPPEDDATEFORMATTED;
+    return 0;
+}
+fun OrderHistoryData__sset_SHIPPEDDATEFORMATTED(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_SHIPPEDDATEFORMATTED = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_ORDERDATEFORMATTED: i64 = 0;
+fun OrderHistoryData__sget_ORDERDATEFORMATTED() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_ORDERDATEFORMATTED;
+    return 0;
+}
+fun OrderHistoryData__sset_ORDERDATEFORMATTED(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_ORDERDATEFORMATTED = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_TRANSDATEFORMATTED: i64 = 0;
+fun OrderHistoryData__sget_TRANSDATEFORMATTED() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_TRANSDATEFORMATTED;
+    return 0;
+}
+fun OrderHistoryData__sset_TRANSDATEFORMATTED(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_TRANSDATEFORMATTED = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_CANCELDATEFORMATTED: i64 = 0;
+fun OrderHistoryData__sget_CANCELDATEFORMATTED() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_CANCELDATEFORMATTED;
+    return 0;
+}
+fun OrderHistoryData__sset_CANCELDATEFORMATTED(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_CANCELDATEFORMATTED = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_SUBTOTAL: i64 = 0;
+fun OrderHistoryData__sget_SUBTOTAL() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_SUBTOTAL;
+    return 0;
+}
+fun OrderHistoryData__sset_SUBTOTAL(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_SUBTOTAL = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_SHIPPINGCOST: i64 = 0;
+fun OrderHistoryData__sget_SHIPPINGCOST() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_SHIPPINGCOST;
+    return 0;
+}
+fun OrderHistoryData__sset_SHIPPINGCOST(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_SHIPPINGCOST = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_TAX: i64 = 0;
+fun OrderHistoryData__sget_TAX() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_TAX;
+    return 0;
+}
+fun OrderHistoryData__sset_TAX(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_TAX = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_TOTAL: i64 = 0;
+fun OrderHistoryData__sget_TOTAL() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_TOTAL;
+    return 0;
+}
+fun OrderHistoryData__sset_TOTAL(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_TOTAL = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_CANCELINFO: i64 = 0;
+fun OrderHistoryData__sget_CANCELINFO() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_CANCELINFO;
+    return 0;
+}
+fun OrderHistoryData__sset_CANCELINFO(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_CANCELINFO = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_CANCELTYPE: i64 = 0;
+fun OrderHistoryData__sget_CANCELTYPE() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_CANCELTYPE;
+    return 0;
+}
+fun OrderHistoryData__sset_CANCELTYPE(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_CANCELTYPE = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_STATUS: i64 = 0;
+fun OrderHistoryData__sget_STATUS() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_STATUS;
+    return 0;
+}
+fun OrderHistoryData__sset_STATUS(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_STATUS = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_PREPROCESSINGNAME: i64 = 0;
+fun OrderHistoryData__sget_PREPROCESSINGNAME() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_PREPROCESSINGNAME;
+    return 0;
+}
+fun OrderHistoryData__sset_PREPROCESSINGNAME(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_PREPROCESSINGNAME = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_PROCESSINGNAME: i64 = 0;
+fun OrderHistoryData__sget_PROCESSINGNAME() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_PROCESSINGNAME;
+    return 0;
+}
+fun OrderHistoryData__sset_PROCESSINGNAME(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_PROCESSINGNAME = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_CANCELLEDNAME: i64 = 0;
+fun OrderHistoryData__sget_CANCELLEDNAME() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_CANCELLEDNAME;
+    return 0;
+}
+fun OrderHistoryData__sset_CANCELLEDNAME(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_CANCELLEDNAME = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_PARTIALLYSHIPPEDNAME: i64 = 0;
+fun OrderHistoryData__sget_PARTIALLYSHIPPEDNAME() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_PARTIALLYSHIPPEDNAME;
+    return 0;
+}
+fun OrderHistoryData__sset_PARTIALLYSHIPPEDNAME(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_PARTIALLYSHIPPEDNAME = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_SHIPPEDNAME: i64 = 0;
+fun OrderHistoryData__sget_SHIPPEDNAME() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_SHIPPEDNAME;
+    return 0;
+}
+fun OrderHistoryData__sset_SHIPPEDNAME(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_SHIPPEDNAME = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_PREPROCESSING: i64 = 0;
+fun OrderHistoryData__sget_PREPROCESSING() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_PREPROCESSING;
+    return 0;
+}
+fun OrderHistoryData__sset_PREPROCESSING(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_PREPROCESSING = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_PROCESSING: i64 = 0;
+fun OrderHistoryData__sget_PROCESSING() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_PROCESSING;
+    return 0;
+}
+fun OrderHistoryData__sset_PROCESSING(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_PROCESSING = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_CANCELLED: i64 = 0;
+fun OrderHistoryData__sget_CANCELLED() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_CANCELLED;
+    return 0;
+}
+fun OrderHistoryData__sset_CANCELLED(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_CANCELLED = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_PARTIALLYSHIPPED: i64 = 0;
+fun OrderHistoryData__sget_PARTIALLYSHIPPED() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_PARTIALLYSHIPPED;
+    return 0;
+}
+fun OrderHistoryData__sset_PARTIALLYSHIPPED(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_PARTIALLYSHIPPED = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_SHIPPED: i64 = 0;
+fun OrderHistoryData__sget_SHIPPED() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_SHIPPED;
+    return 0;
+}
+fun OrderHistoryData__sset_SHIPPED(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_SHIPPED = v;
+    return v;
+    return 0;
+}
+static OrderHistoryData__sv_SETSTATUS: i64 = 0;
+fun OrderHistoryData__sget_SETSTATUS() -> i64 {
+    OrderHistoryData__clinit();
+    return OrderHistoryData__sv_SETSTATUS;
+    return 0;
+}
+fun OrderHistoryData__sset_SETSTATUS(v: i64) -> i64 {
+    OrderHistoryData__clinit();
+    OrderHistoryData__sv_SETSTATUS = v;
+    return v;
+    return 0;
+}
+fun OrderHistoryData__clinit() -> i64 {
+    if ((OrderHistoryData__sinit != 0)) {
+        return 0;
+    }
+    OrderHistoryData__sinit = 1;
+    Object__clinit();
+    OrderHistoryData__sv_MAXIDLEN = 19;
+    OrderHistoryData__sv_DATEDELTA = jr_literal(&jls_727a87f38f28, ("DATE_DELTA" as ptr<u8>), 10);
+    OrderHistoryData__sv_DATETYPE = jr_literal(&jls_c4bf96d947de, ("DATE_TYPE" as ptr<u8>), 9);
+    OrderHistoryData__sv_TYPELONG = jr_literal(&jls_33f68ff22acb, ("TYPE_LONG" as ptr<u8>), 9);
+    OrderHistoryData__sv_TYPECAESAR = jr_literal(&jls_584c52792db3, ("TYPE_CAESAR" as ptr<u8>), 11);
+    OrderHistoryData__sv_TODATE = jr_literal(&jls_48e4fb4b13b3, ("TO_DATE" as ptr<u8>), 7);
+    OrderHistoryData__sv_FROMHOUR = jr_literal(&jls_31943cb60a2c, ("FROM_HOUR" as ptr<u8>), 9);
+    OrderHistoryData__sv_FROMDAY = jr_literal(&jls_930f3321c0b1, ("FROM_DAY" as ptr<u8>), 8);
+    OrderHistoryData__sv_FROMMONTH = jr_literal(&jls_2b14d43277d3, ("FROM_MONTH" as ptr<u8>), 10);
+    OrderHistoryData__sv_FROMYEAR = jr_literal(&jls_4f91e21eed3c, ("FROM_YEAR" as ptr<u8>), 9);
+    OrderHistoryData__sv_TOHOUR = jr_literal(&jls_eb57383009f0, ("TO_HOUR" as ptr<u8>), 7);
+    OrderHistoryData__sv_TODAY = jr_literal(&jls_ff3eb3ecc95d, ("TO_DAY" as ptr<u8>), 6);
+    OrderHistoryData__sv_TOMONTH = jr_literal(&jls_636d65ce0fdf, ("TO_MONTH" as ptr<u8>), 8);
+    OrderHistoryData__sv_TOYEAR = jr_literal(&jls_41f4917e2f18, ("TO_YEAR" as ptr<u8>), 7);
+    OrderHistoryData__sv_ORDERHISTORY = jr_literal(&jls_e263beee3d08, ("ORDERHISTORY" as ptr<u8>), 12);
+    OrderHistoryData__sv_SHIPPEDDATE = jr_literal(&jls_bd67a159c545, ("ORDERHISTORY_SHIPPED_DATE" as ptr<u8>), 25);
+    OrderHistoryData__sv_ORDERDATE = jr_literal(&jls_32ecb900031c, ("ORDERHISTORY_ORDER_DATE" as ptr<u8>), 23);
+    OrderHistoryData__sv_TRANSDATE = jr_literal(&jls_c07f7357c181, ("ORDERHISTORY_TRANS_DATE" as ptr<u8>), 23);
+    OrderHistoryData__sv_CANCELDATE = jr_literal(&jls_dc2ca77bc106, ("ORDERHISTORY_CANCEL_DATE" as ptr<u8>), 24);
+    OrderHistoryData__sv_SHIPPEDDATEFORMATTED = jr_literal(&jls_3d2f0401758d, ("ORDERHISTORY_SHIPPED_DATE_FORMATTED" as ptr<u8>), 35);
+    OrderHistoryData__sv_ORDERDATEFORMATTED = jr_literal(&jls_8e9c22f76935, ("ORDERHISTORY_ORDER_DATE_FORMATTED" as ptr<u8>), 33);
+    OrderHistoryData__sv_TRANSDATEFORMATTED = jr_literal(&jls_4b2ef3b91e22, ("ORDERHISTORY_TRANS_DATE_FORMATTED" as ptr<u8>), 33);
+    OrderHistoryData__sv_CANCELDATEFORMATTED = jr_literal(&jls_41e3c907713e, ("ORDERHISTORY_CANCEL_DATE_FORMATTED" as ptr<u8>), 34);
+    OrderHistoryData__sv_SUBTOTAL = jr_literal(&jls_cf58724a7f99, ("ORDERHISTORY_SUB_TOTAL" as ptr<u8>), 22);
+    OrderHistoryData__sv_SHIPPINGCOST = jr_literal(&jls_2ab6d5003f34, ("ORDERHISTORY_SHIPPING_COST" as ptr<u8>), 26);
+    OrderHistoryData__sv_TAX = jr_literal(&jls_ead9dbb5248f, ("ORDERHISTORY_TAX" as ptr<u8>), 16);
+    OrderHistoryData__sv_TOTAL = jr_literal(&jls_67aee8c2b912, ("ORDERHISTORY_TOTAL" as ptr<u8>), 18);
+    OrderHistoryData__sv_CANCELINFO = jr_literal(&jls_f2e7ee317798, ("ORDERHISTORY_CANCEL_INFO" as ptr<u8>), 24);
+    OrderHistoryData__sv_CANCELTYPE = jr_literal(&jls_45b8cd2c0dd2, ("ORDERHISTORY_CANCEL_TYPE" as ptr<u8>), 24);
+    OrderHistoryData__sv_STATUS = jr_literal(&jls_df1cfbaaf08a, ("ORDERHISTORY_STATUS" as ptr<u8>), 19);
+    OrderHistoryData__sv_PREPROCESSINGNAME = jr_literal(&jls_3e171f11e6d0, ("PREPROCESSING" as ptr<u8>), 13);
+    OrderHistoryData__sv_PROCESSINGNAME = jr_literal(&jls_8a1212cc2b5b, ("PROCESSING" as ptr<u8>), 10);
+    OrderHistoryData__sv_CANCELLEDNAME = jr_literal(&jls_d742d981c0b8, ("CANCELLED" as ptr<u8>), 9);
+    OrderHistoryData__sv_PARTIALLYSHIPPEDNAME = jr_literal(&jls_8f562f64d69d, ("PARTIALLYSHIPPED" as ptr<u8>), 16);
+    OrderHistoryData__sv_SHIPPEDNAME = jr_literal(&jls_cd8b1c308ef5, ("SHIPPED" as ptr<u8>), 7);
+    OrderHistoryData__sv_PREPROCESSING = jr_literal(&jls_8433bea56810, ("Order Preprocessing" as ptr<u8>), 19);
+    OrderHistoryData__sv_PROCESSING = jr_literal(&jls_923448a68502, ("Order Processing" as ptr<u8>), 16);
+    OrderHistoryData__sv_CANCELLED = jr_literal(&jls_f2b2a04e1a0f, ("Order Cancelled" as ptr<u8>), 15);
+    OrderHistoryData__sv_PARTIALLYSHIPPED = jr_literal(&jls_b7fea25963aa, ("Order Partially Shipped" as ptr<u8>), 23);
+    OrderHistoryData__sv_SHIPPED = jr_literal(&jls_edf7372fefd4, ("Order Shipped" as ptr<u8>), 13);
+    OrderHistoryData__sv_SETSTATUS = jr_literal(&jls_0f78308324d8, ("Set Status" as ptr<u8>), 10);
+    return 0;
+    return 0;
+}
+fun OrderHistoryData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun OrderHistoryData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return OrderHistoryData__initFields(this);
+    return 0;
+}
+fun OrderHistoryData__new_0() -> i64 {
+    OrderHistoryData__clinit();
+    var this: i64 = jnew(jcid_OrderHistoryData, jsize_OrderHistoryData);
+    OrderHistoryData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_727a87f38f28: i64 = 0;
+static jls_c4bf96d947de: i64 = 0;
+static jls_33f68ff22acb: i64 = 0;
+static jls_584c52792db3: i64 = 0;
+static jls_48e4fb4b13b3: i64 = 0;
+static jls_31943cb60a2c: i64 = 0;
+static jls_930f3321c0b1: i64 = 0;
+static jls_2b14d43277d3: i64 = 0;
+static jls_4f91e21eed3c: i64 = 0;
+static jls_eb57383009f0: i64 = 0;
+static jls_ff3eb3ecc95d: i64 = 0;
+static jls_636d65ce0fdf: i64 = 0;
+static jls_41f4917e2f18: i64 = 0;
+static jls_e263beee3d08: i64 = 0;
+static jls_bd67a159c545: i64 = 0;
+static jls_32ecb900031c: i64 = 0;
+static jls_c07f7357c181: i64 = 0;
+static jls_dc2ca77bc106: i64 = 0;
+static jls_3d2f0401758d: i64 = 0;
+static jls_8e9c22f76935: i64 = 0;
+static jls_4b2ef3b91e22: i64 = 0;
+static jls_41e3c907713e: i64 = 0;
+static jls_cf58724a7f99: i64 = 0;
+static jls_2ab6d5003f34: i64 = 0;
+static jls_ead9dbb5248f: i64 = 0;
+static jls_67aee8c2b912: i64 = 0;
+static jls_f2e7ee317798: i64 = 0;
+static jls_45b8cd2c0dd2: i64 = 0;
+static jls_df1cfbaaf08a: i64 = 0;
+static jls_3e171f11e6d0: i64 = 0;
+static jls_8a1212cc2b5b: i64 = 0;
+static jls_d742d981c0b8: i64 = 0;
+static jls_8f562f64d69d: i64 = 0;
+static jls_cd8b1c308ef5: i64 = 0;
+static jls_8433bea56810: i64 = 0;
+static jls_923448a68502: i64 = 0;
+static jls_f2b2a04e1a0f: i64 = 0;
+static jls_b7fea25963aa: i64 = 0;
+static jls_edf7372fefd4: i64 = 0;
+static jls_0f78308324d8: i64 = 0;
+

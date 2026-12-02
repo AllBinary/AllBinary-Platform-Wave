@@ -1,0 +1,95 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.displayable.command
+// jclass MyCommandsFactory extends Object
+// jfield MyCommandsFactory NO_COMMAND GAUGE_CHANGE SET_DISPLAYABLE PAUSE_COMMAND RESUME_COMMAND
+static MyCommandsFactory__sinit: i64 = 0;
+static MyCommandsFactory__sv_instance: i64 = 0;
+fun MyCommandsFactory__sget_instance() -> i64 {
+    MyCommandsFactory__clinit();
+    return MyCommandsFactory__sv_instance;
+    return 0;
+}
+fun MyCommandsFactory__sset_instance(v: i64) -> i64 {
+    MyCommandsFactory__clinit();
+    MyCommandsFactory__sv_instance = v;
+    return v;
+    return 0;
+}
+fun MyCommandsFactory__clinit() -> i64 {
+    if ((MyCommandsFactory__sinit != 0)) {
+        return 0;
+    }
+    MyCommandsFactory__sinit = 1;
+    Object__clinit();
+    MyCommandsFactory__sv_instance = MyCommandsFactory__new_0();
+    return 0;
+    return 0;
+}
+fun MyCommandsFactory__initFields(this: i64) -> i64 {
+    MyCommandsFactory__uset_NO_COMMAND(this, Command__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ((-1)), ((-1))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    MyCommandsFactory__uset_GAUGE_CHANGE(this, Command__new_4(jr_literal(&jls_175f543ba619, ("GAUGE_CHANGE" as ptr<u8>), 12), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_ITEM(), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    MyCommandsFactory__uset_SET_DISPLAYABLE(this, Command__new_4(jr_literal(&jls_14afc64a2ec0, ("Display" as ptr<u8>), 7), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 2));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    MyCommandsFactory__uset_PAUSE_COMMAND(this, Command__new_4(jr_literal(&jls_ad81a25fc930, ("Pause" as ptr<u8>), 5), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 0));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    MyCommandsFactory__uset_RESUME_COMMAND(this, Command__new_4(jr_literal(&jls_9a6e311a2cba, ("Resume" as ptr<u8>), 6), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 0));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun MyCommandsFactory__s_getInstance_0() -> i64 {
+    MyCommandsFactory__clinit();
+    return MyCommandsFactory__sget_instance();
+    return 0;
+    return 0;
+}
+fun MyCommandsFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    MyCommandsFactory__initFields(this);
+    return 0;
+    return 0;
+}
+fun MyCommandsFactory__new_0() -> i64 {
+    MyCommandsFactory__clinit();
+    var this: i64 = jnew(jcid_MyCommandsFactory, jsize_MyCommandsFactory);
+    MyCommandsFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_175f543ba619: i64 = 0;
+static jls_14afc64a2ec0: i64 = 0;
+static jls_ad81a25fc930: i64 = 0;
+static jls_9a6e311a2cba: i64 = 0;
+

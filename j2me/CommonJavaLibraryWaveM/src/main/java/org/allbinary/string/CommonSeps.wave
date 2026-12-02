@@ -1,0 +1,198 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2011 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.string
+// jclass CommonSeps extends Object
+// jfield CommonSeps NEW_LINE SEMICOLON EQUALS SPACE COMMA COLON PERIOD UNDERSCORE COLON_SEP COMMA_SEP PARENTHESIS_OPEN PARENTHESIS_CLOSE BRACE_OPEN BRACE_CLOSE BRACKET_OPEN BRACKET_CLOSE DASH PERCENT AMPERSAND FORWARD_SLASH BACK_SLASH QUESTION QUOTE QUOTE_END COMMENT INDENT
+static CommonSeps__sinit: i64 = 0;
+static CommonSeps__sv_instance: i64 = 0;
+fun CommonSeps__sget_instance() -> i64 {
+    CommonSeps__clinit();
+    return CommonSeps__sv_instance;
+    return 0;
+}
+fun CommonSeps__sset_instance(v: i64) -> i64 {
+    CommonSeps__clinit();
+    CommonSeps__sv_instance = v;
+    return v;
+    return 0;
+}
+fun CommonSeps__clinit() -> i64 {
+    if ((CommonSeps__sinit != 0)) {
+        return 0;
+    }
+    CommonSeps__sinit = 1;
+    Object__clinit();
+    CommonSeps__sv_instance = CommonSeps__new_0();
+    return 0;
+    return 0;
+}
+fun CommonSeps__initFields(this: i64) -> i64 {
+    CommonSeps__uset_NEW_LINE(this, jr_literal(&jls_942a585a906f, ("\x0a" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_SEMICOLON(this, jr_literal(&jls_f037de8b6b94, (";" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_EQUALS(this, jr_literal(&jls_c23bf00c18d5, ("=" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_SPACE(this, jr_literal(&jls_3b658728e888, (" " as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_COMMA(this, jr_literal(&jls_01a668bd9c14, ("," as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_COLON(this, jr_literal(&jls_51bc6f531d55, (":" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_PERIOD(this, jr_literal(&jls_4cdf32870867, ("." as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_UNDERSCORE(this, jr_literal(&jls_0c87cc048bf1, ("_" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_COLON_SEP(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CommonSeps__uget_COLON(this)), CommonSeps__uget_SPACE(this))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_COMMA_SEP(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CommonSeps__uget_COMMA(this)), CommonSeps__uget_SPACE(this))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_PARENTHESIS_OPEN(this, jr_literal(&jls_753af3737510, ("(" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_PARENTHESIS_CLOSE(this, jr_literal(&jls_fb8e4d6f0fbd, (")" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_BRACE_OPEN(this, jr_literal(&jls_da6a5ab0f131, ("{" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_BRACE_CLOSE(this, jr_literal(&jls_d3c3d9e2606a, ("}" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_BRACKET_OPEN(this, jr_literal(&jls_7080924e8dcc, ("[" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_BRACKET_CLOSE(this, jr_literal(&jls_3045bb7d4e2c, ("]" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_DASH(this, jr_literal(&jls_2930cc344a06, ("-" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_PERCENT(this, jr_literal(&jls_bc2ad751de6d, ("%" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_AMPERSAND(this, jr_literal(&jls_f4aa9dcb9e9d, ("&" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_FORWARD_SLASH(this, jr_literal(&jls_e43536dd1aeb, ("/" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_BACK_SLASH(this, jr_literal(&jls_e0e29c99d050, ("\\" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_QUESTION(this, jr_literal(&jls_28deb36ac093, ("?" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_QUOTE(this, jr_literal(&jls_54736c1ef5a8, ("\"" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_QUOTE_END(this, jr_literal(&jls_e5a2d7d4b7d7, ("\"," as ptr<u8>), 2));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_COMMENT(this, jr_literal(&jls_c2b8ccdacd20, ("//" as ptr<u8>), 2));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonSeps__uset_INDENT(this, jr_literal(&jls_66b631ecee34, ("    " as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun CommonSeps__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return CommonSeps__initFields(this);
+    return 0;
+}
+fun CommonSeps__new_0() -> i64 {
+    CommonSeps__clinit();
+    var this: i64 = jnew(jcid_CommonSeps, jsize_CommonSeps);
+    CommonSeps__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun CommonSeps__s_getInstance_0() -> i64 {
+    CommonSeps__clinit();
+    return CommonSeps__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_942a585a906f: i64 = 0;
+static jls_f037de8b6b94: i64 = 0;
+static jls_c23bf00c18d5: i64 = 0;
+static jls_3b658728e888: i64 = 0;
+static jls_01a668bd9c14: i64 = 0;
+static jls_51bc6f531d55: i64 = 0;
+static jls_4cdf32870867: i64 = 0;
+static jls_0c87cc048bf1: i64 = 0;
+static jls_753af3737510: i64 = 0;
+static jls_fb8e4d6f0fbd: i64 = 0;
+static jls_da6a5ab0f131: i64 = 0;
+static jls_d3c3d9e2606a: i64 = 0;
+static jls_7080924e8dcc: i64 = 0;
+static jls_3045bb7d4e2c: i64 = 0;
+static jls_2930cc344a06: i64 = 0;
+static jls_bc2ad751de6d: i64 = 0;
+static jls_f4aa9dcb9e9d: i64 = 0;
+static jls_e43536dd1aeb: i64 = 0;
+static jls_e0e29c99d050: i64 = 0;
+static jls_28deb36ac093: i64 = 0;
+static jls_54736c1ef5a8: i64 = 0;
+static jls_e5a2d7d4b7d7: i64 = 0;
+static jls_c2b8ccdacd20: i64 = 0;
+static jls_66b631ecee34: i64 = 0;
+

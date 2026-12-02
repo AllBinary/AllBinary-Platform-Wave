@@ -1,0 +1,119 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer.pickup
+// jclass PickedUpLayerTypeFactory extends Object
+// jfield PickedUpLayerTypeFactory NONE BEAM MINE PROJECTILE ENHANCEMENT MORPH PART HEAL LIFE POINTS
+static PickedUpLayerTypeFactory__sinit: i64 = 0;
+static PickedUpLayerTypeFactory__sv_instance: i64 = 0;
+fun PickedUpLayerTypeFactory__sget_instance() -> i64 {
+    PickedUpLayerTypeFactory__clinit();
+    return PickedUpLayerTypeFactory__sv_instance;
+    return 0;
+}
+fun PickedUpLayerTypeFactory__sset_instance(v: i64) -> i64 {
+    PickedUpLayerTypeFactory__clinit();
+    PickedUpLayerTypeFactory__sv_instance = v;
+    return v;
+    return 0;
+}
+fun PickedUpLayerTypeFactory__clinit() -> i64 {
+    if ((PickedUpLayerTypeFactory__sinit != 0)) {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__sinit = 1;
+    Object__clinit();
+    PickedUpLayerTypeFactory__sv_instance = PickedUpLayerTypeFactory__new_0();
+    return 0;
+    return 0;
+}
+fun PickedUpLayerTypeFactory__initFields(this: i64) -> i64 {
+    PickedUpLayerTypeFactory__uset_NONE(this, PickedUpLayerType__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_BEAM(this, PickedUpLayerType__new_1(jr_literal(&jls_02af40785088, ("BEAM" as ptr<u8>), 4)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_MINE(this, PickedUpLayerType__new_1(jr_literal(&jls_0b37c2d0d12c, ("MINE" as ptr<u8>), 4)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_PROJECTILE(this, PickedUpLayerType__new_1(jr_literal(&jls_d92ccba59466, ("PROJECTILE" as ptr<u8>), 10)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_ENHANCEMENT(this, PickedUpLayerType__new_1(jr_literal(&jls_8a47ee5201c0, ("Enhancement" as ptr<u8>), 11)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_MORPH(this, PickedUpLayerType__new_1(jr_literal(&jls_0501d7cf3593, ("Morph" as ptr<u8>), 5)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_PART(this, PickedUpLayerType__new_1(jr_literal(&jls_308c92137527, ("Part" as ptr<u8>), 4)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_HEAL(this, PickedUpLayerType__new_1(jr_literal(&jls_9deb90312fad, ("Heal" as ptr<u8>), 4)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_LIFE(this, PickedUpLayerType__new_1(jr_literal(&jls_b8f6f4cf414c, ("Life" as ptr<u8>), 4)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_POINTS(this, PickedUpLayerType__new_1(jr_literal(&jls_87576cafeab2, ("Points" as ptr<u8>), 6)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun PickedUpLayerTypeFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return PickedUpLayerTypeFactory__initFields(this);
+    return 0;
+}
+fun PickedUpLayerTypeFactory__new_0() -> i64 {
+    PickedUpLayerTypeFactory__clinit();
+    var this: i64 = jnew(jcid_PickedUpLayerTypeFactory, jsize_PickedUpLayerTypeFactory);
+    PickedUpLayerTypeFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun PickedUpLayerTypeFactory__s_getInstance_0() -> i64 {
+    PickedUpLayerTypeFactory__clinit();
+    return PickedUpLayerTypeFactory__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_02af40785088: i64 = 0;
+static jls_0b37c2d0d12c: i64 = 0;
+static jls_d92ccba59466: i64 = 0;
+static jls_8a47ee5201c0: i64 = 0;
+static jls_0501d7cf3593: i64 = 0;
+static jls_308c92137527: i64 = 0;
+static jls_9deb90312fad: i64 = 0;
+static jls_b8f6f4cf414c: i64 = 0;
+static jls_87576cafeab2: i64 = 0;
+

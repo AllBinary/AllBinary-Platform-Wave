@@ -1,0 +1,177 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.automation.actions.script.condition
+// jclass ColorAtActionScriptConditionData extends Object
+static ColorAtActionScriptConditionData__sinit: i64 = 0;
+static ColorAtActionScriptConditionData__sv_NAME: i64 = 0;
+fun ColorAtActionScriptConditionData__sget_NAME() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_NAME;
+    return 0;
+}
+fun ColorAtActionScriptConditionData__sset_NAME(v: i64) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_NAME = v;
+    return v;
+    return 0;
+}
+static ColorAtActionScriptConditionData__sv_LOCATION_X: i64 = 0;
+fun ColorAtActionScriptConditionData__sget_LOCATION_X() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_LOCATION_X;
+    return 0;
+}
+fun ColorAtActionScriptConditionData__sset_LOCATION_X(v: i64) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_LOCATION_X = v;
+    return v;
+    return 0;
+}
+static ColorAtActionScriptConditionData__sv_LOCATION_Y: i64 = 0;
+fun ColorAtActionScriptConditionData__sget_LOCATION_Y() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_LOCATION_Y;
+    return 0;
+}
+fun ColorAtActionScriptConditionData__sset_LOCATION_Y(v: i64) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_LOCATION_Y = v;
+    return v;
+    return 0;
+}
+static ColorAtActionScriptConditionData__sv_MIN_RED: i64 = 0;
+fun ColorAtActionScriptConditionData__sget_MIN_RED() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MIN_RED;
+    return 0;
+}
+fun ColorAtActionScriptConditionData__sset_MIN_RED(v: i64) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MIN_RED = v;
+    return v;
+    return 0;
+}
+static ColorAtActionScriptConditionData__sv_MAX_RED: i64 = 0;
+fun ColorAtActionScriptConditionData__sget_MAX_RED() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MAX_RED;
+    return 0;
+}
+fun ColorAtActionScriptConditionData__sset_MAX_RED(v: i64) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MAX_RED = v;
+    return v;
+    return 0;
+}
+static ColorAtActionScriptConditionData__sv_MIN_GREEN: i64 = 0;
+fun ColorAtActionScriptConditionData__sget_MIN_GREEN() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MIN_GREEN;
+    return 0;
+}
+fun ColorAtActionScriptConditionData__sset_MIN_GREEN(v: i64) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MIN_GREEN = v;
+    return v;
+    return 0;
+}
+static ColorAtActionScriptConditionData__sv_MAX_GREEN: i64 = 0;
+fun ColorAtActionScriptConditionData__sget_MAX_GREEN() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MAX_GREEN;
+    return 0;
+}
+fun ColorAtActionScriptConditionData__sset_MAX_GREEN(v: i64) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MAX_GREEN = v;
+    return v;
+    return 0;
+}
+static ColorAtActionScriptConditionData__sv_MIN_BLUE: i64 = 0;
+fun ColorAtActionScriptConditionData__sget_MIN_BLUE() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MIN_BLUE;
+    return 0;
+}
+fun ColorAtActionScriptConditionData__sset_MIN_BLUE(v: i64) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MIN_BLUE = v;
+    return v;
+    return 0;
+}
+static ColorAtActionScriptConditionData__sv_MAX_BLUE: i64 = 0;
+fun ColorAtActionScriptConditionData__sget_MAX_BLUE() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MAX_BLUE;
+    return 0;
+}
+fun ColorAtActionScriptConditionData__sset_MAX_BLUE(v: i64) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MAX_BLUE = v;
+    return v;
+    return 0;
+}
+fun ColorAtActionScriptConditionData__clinit() -> i64 {
+    if ((ColorAtActionScriptConditionData__sinit != 0)) {
+        return 0;
+    }
+    ColorAtActionScriptConditionData__sinit = 1;
+    Object__clinit();
+    ColorAtActionScriptConditionData__sv_NAME = jr_literal(&jls_ae1eb1503893, ("COLOR_AT_ACTION_CONDITION_NAME" as ptr<u8>), 30);
+    ColorAtActionScriptConditionData__sv_LOCATION_X = jr_literal(&jls_bfa67cab5641, ("COLOR_AT_ACTION_CONDITION_LOCATION_X" as ptr<u8>), 36);
+    ColorAtActionScriptConditionData__sv_LOCATION_Y = jr_literal(&jls_6fa980880a4a, ("COLOR_AT_ACTION_CONDITION_LOCATION_Y" as ptr<u8>), 36);
+    ColorAtActionScriptConditionData__sv_MIN_RED = jr_literal(&jls_2554b069a5da, ("COLOR_AT_ACTION_CONDITION_MIN_RED" as ptr<u8>), 33);
+    ColorAtActionScriptConditionData__sv_MAX_RED = jr_literal(&jls_f6248f93217d, ("COLOR_AT_ACTION_CONDITION_MAX_RED" as ptr<u8>), 33);
+    ColorAtActionScriptConditionData__sv_MIN_GREEN = jr_literal(&jls_8fd12a8bca33, ("COLOR_AT_ACTION_CONDITION_MIN_GREEN" as ptr<u8>), 35);
+    ColorAtActionScriptConditionData__sv_MAX_GREEN = jr_literal(&jls_f4f38a67fedf, ("COLOR_AT_ACTION_CONDITION_MAX_GREEN" as ptr<u8>), 35);
+    ColorAtActionScriptConditionData__sv_MIN_BLUE = jr_literal(&jls_f8baf98a090a, ("COLOR_AT_ACTION_CONDITION_MIN_BLUE" as ptr<u8>), 34);
+    ColorAtActionScriptConditionData__sv_MAX_BLUE = jr_literal(&jls_6b135ead6045, ("COLOR_AT_ACTION_CONDITION_MAX_BLUE" as ptr<u8>), 34);
+    return 0;
+    return 0;
+}
+fun ColorAtActionScriptConditionData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun ColorAtActionScriptConditionData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ColorAtActionScriptConditionData__initFields(this);
+    return 0;
+    return 0;
+}
+fun ColorAtActionScriptConditionData__new_0() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    var this: i64 = jnew(jcid_ColorAtActionScriptConditionData, jsize_ColorAtActionScriptConditionData);
+    ColorAtActionScriptConditionData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_ae1eb1503893: i64 = 0;
+static jls_bfa67cab5641: i64 = 0;
+static jls_6fa980880a4a: i64 = 0;
+static jls_2554b069a5da: i64 = 0;
+static jls_f6248f93217d: i64 = 0;
+static jls_8fd12a8bca33: i64 = 0;
+static jls_f4f38a67fedf: i64 = 0;
+static jls_f8baf98a090a: i64 = 0;
+static jls_6b135ead6045: i64 = 0;
+

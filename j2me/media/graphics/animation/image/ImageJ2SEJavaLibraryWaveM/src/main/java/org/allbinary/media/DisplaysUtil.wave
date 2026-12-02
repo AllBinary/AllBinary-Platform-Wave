@@ -1,0 +1,131 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media
+// jclass DisplaysUtil extends Object
+static DisplaysUtil__sinit: i64 = 0;
+static DisplaysUtil__sv_instance: i64 = 0;
+fun DisplaysUtil__sget_instance() -> i64 {
+    DisplaysUtil__clinit();
+    return DisplaysUtil__sv_instance;
+    return 0;
+}
+fun DisplaysUtil__sset_instance(v: i64) -> i64 {
+    DisplaysUtil__clinit();
+    DisplaysUtil__sv_instance = v;
+    return v;
+    return 0;
+}
+fun DisplaysUtil__clinit() -> i64 {
+    if ((DisplaysUtil__sinit != 0)) {
+        return 0;
+    }
+    DisplaysUtil__sinit = 1;
+    Object__clinit();
+    DisplaysUtil__sv_instance = DisplaysUtil__new_0();
+    return 0;
+    return 0;
+}
+fun DisplaysUtil__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun DisplaysUtil__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return DisplaysUtil__initFields(this);
+    return 0;
+}
+fun DisplaysUtil__new_0() -> i64 {
+    DisplaysUtil__clinit();
+    var this: i64 = jnew(jcid_DisplaysUtil, jsize_DisplaysUtil);
+    DisplaysUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun DisplaysUtil__s_getInstance_0() -> i64 {
+    DisplaysUtil__clinit();
+    return DisplaysUtil__sget_instance();
+    return 0;
+    return 0;
+}
+fun DisplaysUtil__m_getPrimaryScreenSize_0(this: i64) -> i64 {
+    var l_dimension: i64 = jm_getScreenSize_0(Toolkit__s_getDefaultToolkit_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jgetf_width(l_dimension), jgetf_height(l_dimension));
+    return 0;
+    return 0;
+}
+fun DisplaysUtil__m_getScreenSizesAsRectangleArray_0(this: i64) -> i64 {
+    var l_graphicsEnvironment: i64 = GraphicsEnvironment__s_getLocalGraphicsEnvironment_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_graphicsDeviceArray: i64 = jm_getScreenDevices_0(l_graphicsEnvironment);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_graphicsDevice: i64 = 0;
+    var l_displayMode: i64 = 0;
+    var l_rectangle: i64 = 0;
+    var l_size: i64 = jr_alen(l_graphicsDeviceArray);
+    var l_rectangleArray: i64 = jr_newArray(l_size);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if (true) {
+        var l_index: i64 = 0;
+        var jfirst_N67116: bool = true;
+        while (true) {
+            if ((!jfirst_N67116)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N67116 = false;
+            if ((!jt(jb((l_index < l_size))))) {
+                break;
+            }
+            l_graphicsDevice = jr_aget(l_graphicsDeviceArray, l_index);
+            if ((jexc != 0)) {
+                break;
+            }
+            l_displayMode = jm_getDisplayMode_0(l_graphicsDevice);
+            if ((jexc != 0)) {
+                break;
+            }
+            l_rectangle = Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jm_getWidth_0(l_displayMode), jm_getHeight_0(l_displayMode));
+            if ((jexc != 0)) {
+                break;
+            }
+            jr_aset(l_rectangleArray, l_index, l_rectangle);
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return l_rectangleArray;
+    return 0;
+    return 0;
+}
+

@@ -1,0 +1,121 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.shipping
+// jclass ShippingMethodData extends Object
+static ShippingMethodData__sinit: i64 = 0;
+static ShippingMethodData__sv_DESCRIPTION: i64 = 0;
+fun ShippingMethodData__sget_DESCRIPTION() -> i64 {
+    ShippingMethodData__clinit();
+    return ShippingMethodData__sv_DESCRIPTION;
+    return 0;
+}
+fun ShippingMethodData__sset_DESCRIPTION(v: i64) -> i64 {
+    ShippingMethodData__clinit();
+    ShippingMethodData__sv_DESCRIPTION = v;
+    return v;
+    return 0;
+}
+static ShippingMethodData__sv_DEFAULT: i64 = 0;
+fun ShippingMethodData__sget_DEFAULT() -> i64 {
+    ShippingMethodData__clinit();
+    return ShippingMethodData__sv_DEFAULT;
+    return 0;
+}
+fun ShippingMethodData__sset_DEFAULT(v: i64) -> i64 {
+    ShippingMethodData__clinit();
+    ShippingMethodData__sv_DEFAULT = v;
+    return v;
+    return 0;
+}
+static ShippingMethodData__sv_NAME: i64 = 0;
+fun ShippingMethodData__sget_NAME() -> i64 {
+    ShippingMethodData__clinit();
+    return ShippingMethodData__sv_NAME;
+    return 0;
+}
+fun ShippingMethodData__sset_NAME(v: i64) -> i64 {
+    ShippingMethodData__clinit();
+    ShippingMethodData__sv_NAME = v;
+    return v;
+    return 0;
+}
+static ShippingMethodData__sv_GROUP: i64 = 0;
+fun ShippingMethodData__sget_GROUP() -> i64 {
+    ShippingMethodData__clinit();
+    return ShippingMethodData__sv_GROUP;
+    return 0;
+}
+fun ShippingMethodData__sset_GROUP(v: i64) -> i64 {
+    ShippingMethodData__clinit();
+    ShippingMethodData__sv_GROUP = v;
+    return v;
+    return 0;
+}
+static ShippingMethodData__sv_COST: i64 = 0;
+fun ShippingMethodData__sget_COST() -> i64 {
+    ShippingMethodData__clinit();
+    return ShippingMethodData__sv_COST;
+    return 0;
+}
+fun ShippingMethodData__sset_COST(v: i64) -> i64 {
+    ShippingMethodData__clinit();
+    ShippingMethodData__sv_COST = v;
+    return v;
+    return 0;
+}
+fun ShippingMethodData__clinit() -> i64 {
+    if ((ShippingMethodData__sinit != 0)) {
+        return 0;
+    }
+    ShippingMethodData__sinit = 1;
+    Object__clinit();
+    ShippingMethodData__sv_DESCRIPTION = jr_literal(&jls_08ec85e42e3c, ("SHIPPINGMETHOD_DESCRIPTION" as ptr<u8>), 26);
+    ShippingMethodData__sv_DEFAULT = jr_literal(&jls_6e88a3a6b492, ("SHIPPINGMETHOD_DEFAULT" as ptr<u8>), 22);
+    ShippingMethodData__sv_NAME = jr_literal(&jls_38d9cd26c4fd, ("SHIPPINGMETHOD_NAME" as ptr<u8>), 19);
+    ShippingMethodData__sv_GROUP = jr_literal(&jls_4e4294bd64d4, ("SHIPPINGMETHOD_GROUP" as ptr<u8>), 20);
+    ShippingMethodData__sv_COST = jr_literal(&jls_a9be4a6700b3, ("SHIPPINGMETHOD_COST" as ptr<u8>), 19);
+    return 0;
+    return 0;
+}
+fun ShippingMethodData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun ShippingMethodData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ShippingMethodData__initFields(this);
+    return 0;
+    return 0;
+}
+fun ShippingMethodData__new_0() -> i64 {
+    ShippingMethodData__clinit();
+    var this: i64 = jnew(jcid_ShippingMethodData, jsize_ShippingMethodData);
+    ShippingMethodData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_08ec85e42e3c: i64 = 0;
+static jls_6e88a3a6b492: i64 = 0;
+static jls_38d9cd26c4fd: i64 = 0;
+static jls_4e4294bd64d4: i64 = 0;
+static jls_a9be4a6700b3: i64 = 0;
+

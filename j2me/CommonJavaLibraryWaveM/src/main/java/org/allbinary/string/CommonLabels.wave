@@ -1,0 +1,144 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// * 
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.string
+// jclass CommonLabels extends Object
+// jfield CommonLabels WIDTH_LABEL HEIGHT_LABEL END_LABEL TOTAL_LABEL INDEX_LABEL START_LABEL COMMAND_LABEL NAME_LABEL START ELAPSED CURRENT NEXT ITEM_LABEL RESULT_ COLON_SEP
+static CommonLabels__sinit: i64 = 0;
+static CommonLabels__sv_instance: i64 = 0;
+fun CommonLabels__sget_instance() -> i64 {
+    CommonLabels__clinit();
+    return CommonLabels__sv_instance;
+    return 0;
+}
+fun CommonLabels__sset_instance(v: i64) -> i64 {
+    CommonLabels__clinit();
+    CommonLabels__sv_instance = v;
+    return v;
+    return 0;
+}
+fun CommonLabels__clinit() -> i64 {
+    if ((CommonLabels__sinit != 0)) {
+        return 0;
+    }
+    CommonLabels__sinit = 1;
+    Object__clinit();
+    CommonLabels__sv_instance = CommonLabels__new_0();
+    return 0;
+    return 0;
+}
+fun CommonLabels__initFields(this: i64) -> i64 {
+    CommonLabels__uset_WIDTH_LABEL(this, jr_literal(&jls_0c9c977c228e, (" Width: " as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonLabels__uset_HEIGHT_LABEL(this, jr_literal(&jls_da5c5e685add, (" Height: " as ptr<u8>), 9));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonLabels__uset_END_LABEL(this, jr_literal(&jls_b4836a147b6c, ("End: " as ptr<u8>), 5));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonLabels__uset_TOTAL_LABEL(this, jr_literal(&jls_d692d551e094, ("Total: " as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonLabels__uset_INDEX_LABEL(this, jr_literal(&jls_086437105abc, ("index: " as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonLabels__uset_START_LABEL(this, jr_literal(&jls_4107481dacaa, ("Start: " as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonLabels__uset_COMMAND_LABEL(this, jr_literal(&jls_474ddedfb18f, ("Command: " as ptr<u8>), 9));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonLabels__uset_NAME_LABEL(this, jr_literal(&jls_e049161eaadd, ("Name: " as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonLabels__uset_START(this, CommonLabels__uget_START_LABEL(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonLabels__uset_ELAPSED(this, jr_literal(&jls_2118daef9fca, (" Elapsed: " as ptr<u8>), 10));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonLabels__uset_CURRENT(this, jr_literal(&jls_ed2477d6b7c4, (" Current: " as ptr<u8>), 10));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonLabels__uset_NEXT(this, jr_literal(&jls_8d83701080ef, ("Next" as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonLabels__uset_ITEM_LABEL(this, jr_literal(&jls_8e65b3bc4f12, ("Item: " as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonLabels__uset_RESULT_(this, jr_literal(&jls_ab4ce1d09d8f, ("Result: " as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CommonLabels__uset_COLON_SEP(this, jr_literal(&jls_e86c4bc7e730, (": " as ptr<u8>), 2));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun CommonLabels__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return CommonLabels__initFields(this);
+    return 0;
+}
+fun CommonLabels__new_0() -> i64 {
+    CommonLabels__clinit();
+    var this: i64 = jnew(jcid_CommonLabels, jsize_CommonLabels);
+    CommonLabels__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun CommonLabels__s_getInstance_0() -> i64 {
+    CommonLabels__clinit();
+    return CommonLabels__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_0c9c977c228e: i64 = 0;
+static jls_da5c5e685add: i64 = 0;
+static jls_b4836a147b6c: i64 = 0;
+static jls_d692d551e094: i64 = 0;
+static jls_086437105abc: i64 = 0;
+static jls_4107481dacaa: i64 = 0;
+static jls_474ddedfb18f: i64 = 0;
+static jls_e049161eaadd: i64 = 0;
+static jls_2118daef9fca: i64 = 0;
+static jls_ed2477d6b7c4: i64 = 0;
+static jls_8d83701080ef: i64 = 0;
+static jls_8e65b3bc4f12: i64 = 0;
+static jls_ab4ce1d09d8f: i64 = 0;
+static jls_e86c4bc7e730: i64 = 0;
+

@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPWave</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPWave</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryWaveP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryWaveM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryWaveM</module>        
+
+        <module>../data/DataTableInterfacesWaveM</module>
+        
+        <module>../QueueJavaLibraryWaveM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryWaveM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryWaveM</module>
+
+        <module>../JavaUtilLibraryWaveM</module>
+        <module>../NullInitInfoJavaLibraryWaveM</module>        
+        <module>../InitInfoJavaLibraryWaveM</module>
+        <module>../PreLoaderHttpJavaLibraryWaveM</module>
+        
+        <module>../TagsBaseJavaLibraryWaveM</module>
+        <module>../CustomLoaderJavaLibraryWaveM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryWaveM</module>
+        <module>../logic/data/file/FileJavaLibraryWaveM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryWaveM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryWaveM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryWaveM</module>
+
+        <module>../VisualStyleJavaLibraryWaveM</module>
+
+        <module>../ConfigurationJavaLibraryWaveM</module>
+
+        <module>../VisualTransformBaseJavaLibraryWaveM</module>
+
+        <module>../CategoryBaseJavaLibraryWaveM</module>
+        <module>../CategoryJavaLibraryWaveM</module>
+
+        <module>../UserJavaLibraryWaveM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryWaveM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryWaveM</module>
+        <module>../PaymentGatewayJavaLibraryWaveM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryWaveM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryWaveM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryWaveM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryWaveM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryWaveM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryWaveM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryWaveM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryWaveM</module>
+        <module>../data/EntityVisualTransformJavaLibraryWaveM</module>
+        <module>../data/EntityUserJavaLibraryWaveM</module>
+        <module>../data/EntityWorkflowJavaLibraryWaveM</module>
+
+        <module>../SMTPConfigurationJavaLibraryWaveM</module>
+        <module>../SMTPBaseJavaLibraryWaveM</module>
+
+        <module>../VisualTransformJavaLibraryWaveM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryWaveM</module>
+        <module>../GatewayJavaLibraryWaveM</module>
+        
+        <module>../WorkflowBaseJavaLibraryWaveM</module>
+        <module>../WorkflowJavaLibraryWaveM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryWaveM</module>
+        <module>../BlisketPreVOJavaLibraryWaveM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryWaveM</module>
+
+        <module>../UserCommerceJavaLibraryWaveM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryWaveM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryWaveM</module>
+        <module>../BlisketBaseJavaLibraryWaveM</module>
+
+        <module>../logging/LoggingGAEAllWaveM</module>
+        <module>../BlisketJavaLibraryWaveM</module>
+        
+    </modules>
+
+</project>
+

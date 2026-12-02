@@ -1,0 +1,421 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.log.config.type
+// jclass LogConfigTypeFactory extends Object
+// jfield LogConfigTypeFactory NO_DESCRIPTION AUTHENTICATION AUTHENTICATIONERROR CATEGORY CATEGORYERROR CRYPT CRYPTERROR EMAILLOGGING EMAILLOGGINGERROR ENTITYFACTORYERROR NETBEANS_MODULE NETBEANS_MODULE_ERROR FACTORYERROR FILE FILEERROR HTTP HTTPERROR HTTPREQUEST HTTPREQUESTERROR IDLOGGING JSPEXTRAOUTPUT JSPTAGEXTRAOUTPUT JSPTAG JSPTAGERROR LICENSING LICENSINGERROR LOADER LOADERERROR OS OSERROR PAYMENT PAYMENTERROR PRELOADER PRELOADERERROR PRODUCTSEARCHLOGGING PRODUCTSEARCHLOGGINGERROR SERVLET SERVLETERROR SHIPPINGERROR SQLLOGGINGERROR SQLLOGGING SQLTAGS SQLTAGSERROR STYLE STYLEERROR TAGHELPER TAGHELPERERROR TAGHELPERFACTORY TAGHELPERFACTORYERROR TAX TAXERROR VALIDATION VALIDATIONERROR VIEW VIEWERROR VIEWFACTORYERROR WORKFLOW WORKFLOWERROR XMLLOGGING XMLLOGGINGERROR XSLLOGGING XSLLOGGINGERROR REPLACE REPLACE_INFO REPLACEERROR SQLLOGGINGPOOL SQLLOGGINGPOOLERROR STATICPAGEGENERATIONLOGGING STATICPAGEGENERATIONLOGGINGERROR
+static LogConfigTypeFactory__sinit: i64 = 0;
+static LogConfigTypeFactory__sv_instance: i64 = 0;
+fun LogConfigTypeFactory__sget_instance() -> i64 {
+    LogConfigTypeFactory__clinit();
+    return LogConfigTypeFactory__sv_instance;
+    return 0;
+}
+fun LogConfigTypeFactory__sset_instance(v: i64) -> i64 {
+    LogConfigTypeFactory__clinit();
+    LogConfigTypeFactory__sv_instance = v;
+    return v;
+    return 0;
+}
+fun LogConfigTypeFactory__clinit() -> i64 {
+    if ((LogConfigTypeFactory__sinit != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__sinit = 1;
+    Object__clinit();
+    LogConfigTypeFactory__sv_instance = LogConfigTypeFactory__new_0();
+    return 0;
+    return 0;
+}
+fun LogConfigTypeFactory__initFields(this: i64) -> i64 {
+    LogConfigTypeFactory__uset_NO_DESCRIPTION(this, jr_literal(&jls_dc489e09da6b, ("No Description" as ptr<u8>), 14));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_AUTHENTICATION(this, LogConfigType__new_2(jr_literal(&jls_f6c114f21641, ("Authentication" as ptr<u8>), 14), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_AUTHENTICATIONERROR(this, LogConfigType__new_2(jr_literal(&jls_89e7cd25f14d, ("Authentication Error" as ptr<u8>), 20), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_CATEGORY(this, LogConfigType__new_2(jr_literal(&jls_6a682c2e7dd3, ("Category" as ptr<u8>), 8), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_CATEGORYERROR(this, LogConfigType__new_2(jr_literal(&jls_f788d3b6324a, ("Category Error" as ptr<u8>), 14), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_CRYPT(this, LogConfigType__new_2(jr_literal(&jls_700548ce1a81, ("Crypt" as ptr<u8>), 5), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_CRYPTERROR(this, LogConfigType__new_2(jr_literal(&jls_074a0ed0e94f, ("Crypt Error" as ptr<u8>), 11), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_EMAILLOGGING(this, LogConfigType__new_2(jr_literal(&jls_78b96187ffa3, ("Email" as ptr<u8>), 5), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_EMAILLOGGINGERROR(this, LogConfigType__new_2(jr_literal(&jls_1fcbda0dc74e, ("Email Error" as ptr<u8>), 11), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_ENTITYFACTORYERROR(this, LogConfigType__new_2(jr_literal(&jls_78f857237c31, ("Entity Factory Error" as ptr<u8>), 20), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_NETBEANS_MODULE(this, LogConfigType__new_2(jr_literal(&jls_a570a4317b38, ("NetBeans Module" as ptr<u8>), 15), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_NETBEANS_MODULE_ERROR(this, LogConfigType__new_2(jr_literal(&jls_7fdbc0379701, ("NetBeans Module Error" as ptr<u8>), 21), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_FACTORYERROR(this, LogConfigType__new_2(jr_literal(&jls_ef80fd509005, ("General Factory Error" as ptr<u8>), 21), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_FILE(this, LogConfigType__new_2(jr_literal(&jls_36932ccd9274, ("File" as ptr<u8>), 4), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_FILEERROR(this, LogConfigType__new_2(jr_literal(&jls_4c718d496822, ("File Error" as ptr<u8>), 10), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_HTTP(this, LogConfigType__new_2(jr_literal(&jls_b31f6ad93bf9, ("HTTP" as ptr<u8>), 4), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_HTTPERROR(this, LogConfigType__new_2(jr_literal(&jls_5a185f21b845, ("HTTP Error" as ptr<u8>), 10), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_HTTPREQUEST(this, LogConfigType__new_2(jr_literal(&jls_cce2f3c62ca4, ("Http Request" as ptr<u8>), 12), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_HTTPREQUESTERROR(this, LogConfigType__new_2(jr_literal(&jls_361a06c8779f, ("Http Request Error" as ptr<u8>), 18), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_IDLOGGING(this, LogConfigType__new_2(jr_literal(&jls_d5f7924a25b1, ("ID Logging" as ptr<u8>), 10), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_JSPEXTRAOUTPUT(this, LogConfigType__new_2(jr_literal(&jls_649a53956d0b, ("JSP Extra Output" as ptr<u8>), 16), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_JSPTAGEXTRAOUTPUT(this, LogConfigType__new_2(jr_literal(&jls_5dc029bc4b4c, ("JSP Tag Extra Output" as ptr<u8>), 20), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_JSPTAG(this, LogConfigType__new_2(jr_literal(&jls_dac743d92df5, ("JSP Tag" as ptr<u8>), 7), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_JSPTAGERROR(this, LogConfigType__new_2(jr_literal(&jls_6c478a748f64, ("JSP Tag Error" as ptr<u8>), 13), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_LICENSING(this, LogConfigType__new_2(jr_literal(&jls_a7e6ec559d51, ("Licensing" as ptr<u8>), 9), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_LICENSINGERROR(this, LogConfigType__new_2(jr_literal(&jls_b1c461289f27, ("Licensing Error" as ptr<u8>), 15), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_LOADER(this, LogConfigType__new_2(jr_literal(&jls_d03c773a3b77, ("Loader" as ptr<u8>), 6), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_LOADERERROR(this, LogConfigType__new_2(jr_literal(&jls_22a5e3e17b9b, ("Loader Error" as ptr<u8>), 12), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_OS(this, LogConfigType__new_2(jr_literal(&jls_4cf526a82466, ("OS" as ptr<u8>), 2), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_OSERROR(this, LogConfigType__new_2(jr_literal(&jls_5e09ee617fd7, ("OS Error" as ptr<u8>), 8), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_PAYMENT(this, LogConfigType__new_2(jr_literal(&jls_7e2cf5ff507e, ("Payment" as ptr<u8>), 7), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_PAYMENTERROR(this, LogConfigType__new_2(jr_literal(&jls_faa7b6bd8e7b, ("Payment Error" as ptr<u8>), 13), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_PRELOADER(this, LogConfigType__new_2(jr_literal(&jls_66d6daea5d61, ("PreLoader" as ptr<u8>), 9), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_PRELOADERERROR(this, LogConfigType__new_2(jr_literal(&jls_9e7672ad4638, ("PreLoader Error" as ptr<u8>), 15), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_PRODUCTSEARCHLOGGING(this, LogConfigType__new_2(jr_literal(&jls_929a40b20181, ("Product Search Logging" as ptr<u8>), 22), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_PRODUCTSEARCHLOGGINGERROR(this, LogConfigType__new_2(jr_literal(&jls_902a9e3be0ed, ("Product Search Logging Error" as ptr<u8>), 28), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_SERVLET(this, LogConfigType__new_2(jr_literal(&jls_4c4729215302, ("Servlet" as ptr<u8>), 7), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_SERVLETERROR(this, LogConfigType__new_2(jr_literal(&jls_46a9e921e0ec, ("Servlet Error" as ptr<u8>), 13), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_SHIPPINGERROR(this, LogConfigType__new_2(jr_literal(&jls_3b5c8233c964, ("Shipping Error" as ptr<u8>), 14), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_SQLLOGGINGERROR(this, LogConfigType__new_2(jr_literal(&jls_7818d28089fd, ("SQL Error" as ptr<u8>), 9), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_SQLLOGGING(this, LogConfigType__new_2(jr_literal(&jls_55d2aff0d423, ("SQL Logging" as ptr<u8>), 11), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_SQLTAGS(this, LogConfigType__new_2(jr_literal(&jls_14b63257995d, ("SQL Tag Logging" as ptr<u8>), 15), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_SQLTAGSERROR(this, LogConfigType__new_2(jr_literal(&jls_f424e8368ca2, ("SQL Tag Error" as ptr<u8>), 13), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_STYLE(this, LogConfigType__new_2(jr_literal(&jls_1eaa1bf7cf3b, ("Style" as ptr<u8>), 5), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_STYLEERROR(this, LogConfigType__new_2(jr_literal(&jls_f792b1e3ea90, ("Style Error" as ptr<u8>), 11), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_TAGHELPER(this, LogConfigType__new_2(jr_literal(&jls_972a8a1c17a0, ("Tag Helper" as ptr<u8>), 10), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_TAGHELPERERROR(this, LogConfigType__new_2(jr_literal(&jls_69c4035b48a9, ("Tag Helper Error" as ptr<u8>), 16), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_TAGHELPERFACTORY(this, LogConfigType__new_2(jr_literal(&jls_c55e58190b45, ("Tag Helper Factory" as ptr<u8>), 18), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_TAGHELPERFACTORYERROR(this, LogConfigType__new_2(jr_literal(&jls_70e1aa0c94f2, ("Tag Helper Factory Error" as ptr<u8>), 24), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_TAX(this, LogConfigType__new_2(jr_literal(&jls_17a5d5b9fd86, ("Tax" as ptr<u8>), 3), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_TAXERROR(this, LogConfigType__new_2(jr_literal(&jls_a893e6f7a313, ("Tax Error" as ptr<u8>), 9), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_VALIDATION(this, LogConfigType__new_2(jr_literal(&jls_b8d0c1b0e028, ("Validation" as ptr<u8>), 10), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_VALIDATIONERROR(this, LogConfigType__new_2(jr_literal(&jls_f2839d1211f7, ("Validation Error" as ptr<u8>), 16), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_VIEW(this, LogConfigType__new_2(jr_literal(&jls_702d088a82d8, ("View" as ptr<u8>), 4), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_VIEWERROR(this, LogConfigType__new_2(jr_literal(&jls_3860e30975d9, ("View Error" as ptr<u8>), 10), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_VIEWFACTORYERROR(this, LogConfigType__new_2(jr_literal(&jls_b0bc003e42ac, ("View Factory Error" as ptr<u8>), 18), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_WORKFLOW(this, LogConfigType__new_2(jr_literal(&jls_17e1abf590b5, ("Workflow" as ptr<u8>), 8), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_WORKFLOWERROR(this, LogConfigType__new_2(jr_literal(&jls_86a3a2b7cbce, ("Workflow Error" as ptr<u8>), 14), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_XMLLOGGING(this, LogConfigType__new_2(jr_literal(&jls_18eacb266829, ("XML Logging" as ptr<u8>), 11), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_XMLLOGGINGERROR(this, LogConfigType__new_2(jr_literal(&jls_737e38cae5ab, ("XML Logging Error" as ptr<u8>), 17), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_XSLLOGGING(this, LogConfigType__new_2(jr_literal(&jls_7e7d08c510d9, ("XSL Logging" as ptr<u8>), 11), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_XSLLOGGINGERROR(this, LogConfigType__new_2(jr_literal(&jls_03c3c18df293, ("XSL Logging Error" as ptr<u8>), 17), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_REPLACE(this, LogConfigType__new_2(jr_literal(&jls_3c3e7aacff0e, ("Replace" as ptr<u8>), 7), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_REPLACE_INFO(this, LogConfigType__new_2(jr_literal(&jls_f2d3920ada2e, ("Replace Info" as ptr<u8>), 12), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_REPLACEERROR(this, LogConfigType__new_2(jr_literal(&jls_e921b226d14d, ("Replace Error" as ptr<u8>), 13), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_SQLLOGGINGPOOL(this, LogConfigType__new_2(jr_literal(&jls_8b003f5657d7, ("SQL Pool" as ptr<u8>), 8), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_SQLLOGGINGPOOLERROR(this, LogConfigType__new_2(jr_literal(&jls_0b72eca237cc, ("SQL Pool Error" as ptr<u8>), 14), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_STATICPAGEGENERATIONLOGGING(this, LogConfigType__new_2(jr_literal(&jls_2e30d3ba2e40, ("Static Page Generation Logging" as ptr<u8>), 30), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__uset_STATICPAGEGENERATIONLOGGINGERROR(this, LogConfigType__new_2(jr_literal(&jls_1f0630f884cf, ("Static Page Generation Logging Error" as ptr<u8>), 36), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun LogConfigTypeFactory__s_getInstance_0() -> i64 {
+    LogConfigTypeFactory__clinit();
+    return LogConfigTypeFactory__sget_instance();
+    return 0;
+    return 0;
+}
+fun LogConfigTypeFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogConfigTypeFactory__initFields(this);
+    PreLogUtil__s_put_3__hSOS(jr_literal(&jls_1d7990708359, ("FreeBlisket" as ptr<u8>), 11), this, jgetf_CONSTRUCTOR(CommonStrings__s_getInstance_0()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun LogConfigTypeFactory__new_0() -> i64 {
+    LogConfigTypeFactory__clinit();
+    var this: i64 = jnew(jcid_LogConfigTypeFactory, jsize_LogConfigTypeFactory);
+    LogConfigTypeFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_dc489e09da6b: i64 = 0;
+static jls_f6c114f21641: i64 = 0;
+static jls_89e7cd25f14d: i64 = 0;
+static jls_6a682c2e7dd3: i64 = 0;
+static jls_f788d3b6324a: i64 = 0;
+static jls_700548ce1a81: i64 = 0;
+static jls_074a0ed0e94f: i64 = 0;
+static jls_78b96187ffa3: i64 = 0;
+static jls_1fcbda0dc74e: i64 = 0;
+static jls_78f857237c31: i64 = 0;
+static jls_a570a4317b38: i64 = 0;
+static jls_7fdbc0379701: i64 = 0;
+static jls_ef80fd509005: i64 = 0;
+static jls_36932ccd9274: i64 = 0;
+static jls_4c718d496822: i64 = 0;
+static jls_b31f6ad93bf9: i64 = 0;
+static jls_5a185f21b845: i64 = 0;
+static jls_cce2f3c62ca4: i64 = 0;
+static jls_361a06c8779f: i64 = 0;
+static jls_d5f7924a25b1: i64 = 0;
+static jls_649a53956d0b: i64 = 0;
+static jls_5dc029bc4b4c: i64 = 0;
+static jls_dac743d92df5: i64 = 0;
+static jls_6c478a748f64: i64 = 0;
+static jls_a7e6ec559d51: i64 = 0;
+static jls_b1c461289f27: i64 = 0;
+static jls_d03c773a3b77: i64 = 0;
+static jls_22a5e3e17b9b: i64 = 0;
+static jls_4cf526a82466: i64 = 0;
+static jls_5e09ee617fd7: i64 = 0;
+static jls_7e2cf5ff507e: i64 = 0;
+static jls_faa7b6bd8e7b: i64 = 0;
+static jls_66d6daea5d61: i64 = 0;
+static jls_9e7672ad4638: i64 = 0;
+static jls_929a40b20181: i64 = 0;
+static jls_902a9e3be0ed: i64 = 0;
+static jls_4c4729215302: i64 = 0;
+static jls_46a9e921e0ec: i64 = 0;
+static jls_3b5c8233c964: i64 = 0;
+static jls_7818d28089fd: i64 = 0;
+static jls_55d2aff0d423: i64 = 0;
+static jls_14b63257995d: i64 = 0;
+static jls_f424e8368ca2: i64 = 0;
+static jls_1eaa1bf7cf3b: i64 = 0;
+static jls_f792b1e3ea90: i64 = 0;
+static jls_972a8a1c17a0: i64 = 0;
+static jls_69c4035b48a9: i64 = 0;
+static jls_c55e58190b45: i64 = 0;
+static jls_70e1aa0c94f2: i64 = 0;
+static jls_17a5d5b9fd86: i64 = 0;
+static jls_a893e6f7a313: i64 = 0;
+static jls_b8d0c1b0e028: i64 = 0;
+static jls_f2839d1211f7: i64 = 0;
+static jls_702d088a82d8: i64 = 0;
+static jls_3860e30975d9: i64 = 0;
+static jls_b0bc003e42ac: i64 = 0;
+static jls_17e1abf590b5: i64 = 0;
+static jls_86a3a2b7cbce: i64 = 0;
+static jls_18eacb266829: i64 = 0;
+static jls_737e38cae5ab: i64 = 0;
+static jls_7e7d08c510d9: i64 = 0;
+static jls_03c3c18df293: i64 = 0;
+static jls_3c3e7aacff0e: i64 = 0;
+static jls_f2d3920ada2e: i64 = 0;
+static jls_e921b226d14d: i64 = 0;
+static jls_8b003f5657d7: i64 = 0;
+static jls_0b72eca237cc: i64 = 0;
+static jls_2e30d3ba2e40: i64 = 0;
+static jls_1f0630f884cf: i64 = 0;
+static jls_1d7990708359: i64 = 0;
+

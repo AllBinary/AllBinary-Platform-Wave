@@ -1,0 +1,134 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.inventory.item.permission
+// jclass PermissionItemData extends Object
+static PermissionItemData__sinit: i64 = 0;
+static PermissionItemData__sv_WHO: i64 = 0;
+fun PermissionItemData__sget_WHO() -> i64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_WHO;
+    return 0;
+}
+fun PermissionItemData__sset_WHO(v: i64) -> i64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_WHO = v;
+    return v;
+    return 0;
+}
+static PermissionItemData__sv_WHAT: i64 = 0;
+fun PermissionItemData__sget_WHAT() -> i64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_WHAT;
+    return 0;
+}
+fun PermissionItemData__sset_WHAT(v: i64) -> i64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_WHAT = v;
+    return v;
+    return 0;
+}
+static PermissionItemData__sv_TYPE: i64 = 0;
+fun PermissionItemData__sget_TYPE() -> i64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_TYPE;
+    return 0;
+}
+fun PermissionItemData__sset_TYPE(v: i64) -> i64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_TYPE = v;
+    return v;
+    return 0;
+}
+static PermissionItemData__sv_START_TIME: i64 = 0;
+fun PermissionItemData__sget_START_TIME() -> i64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_START_TIME;
+    return 0;
+}
+fun PermissionItemData__sset_START_TIME(v: i64) -> i64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_START_TIME = v;
+    return v;
+    return 0;
+}
+static PermissionItemData__sv_END_TIME: i64 = 0;
+fun PermissionItemData__sget_END_TIME() -> i64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_END_TIME;
+    return 0;
+}
+fun PermissionItemData__sset_END_TIME(v: i64) -> i64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_END_TIME = v;
+    return v;
+    return 0;
+}
+static PermissionItemData__sv_REMOTE_ADDR: i64 = 0;
+fun PermissionItemData__sget_REMOTE_ADDR() -> i64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_REMOTE_ADDR;
+    return 0;
+}
+fun PermissionItemData__sset_REMOTE_ADDR(v: i64) -> i64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_REMOTE_ADDR = v;
+    return v;
+    return 0;
+}
+fun PermissionItemData__clinit() -> i64 {
+    if ((PermissionItemData__sinit != 0)) {
+        return 0;
+    }
+    PermissionItemData__sinit = 1;
+    Object__clinit();
+    PermissionItemData__sv_WHO = jr_literal(&jls_5e227a7964dc, ("PERMISSIONSITEM_WHO" as ptr<u8>), 19);
+    PermissionItemData__sv_WHAT = jr_literal(&jls_1ba3dfba7309, ("PERMISSIONSITEM_WHAT" as ptr<u8>), 20);
+    PermissionItemData__sv_TYPE = jr_literal(&jls_d01f061bfde7, ("PERMISSIONSITEM_TYPE" as ptr<u8>), 20);
+    PermissionItemData__sv_START_TIME = jr_literal(&jls_4d2b36d7fd0b, ("PERMISSIONSITEM_START_TIME" as ptr<u8>), 26);
+    PermissionItemData__sv_END_TIME = jr_literal(&jls_9b37b1b46d3f, ("PERMISSIONSITEM_END_TIME" as ptr<u8>), 24);
+    PermissionItemData__sv_REMOTE_ADDR = jr_literal(&jls_3b1ff0de8f82, ("PERMISSIONSITEM_REMOTE_ADDR" as ptr<u8>), 27);
+    return 0;
+    return 0;
+}
+fun PermissionItemData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun PermissionItemData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return PermissionItemData__initFields(this);
+    return 0;
+}
+fun PermissionItemData__new_0() -> i64 {
+    PermissionItemData__clinit();
+    var this: i64 = jnew(jcid_PermissionItemData, jsize_PermissionItemData);
+    PermissionItemData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_5e227a7964dc: i64 = 0;
+static jls_1ba3dfba7309: i64 = 0;
+static jls_d01f061bfde7: i64 = 0;
+static jls_4d2b36d7fd0b: i64 = 0;
+static jls_9b37b1b46d3f: i64 = 0;
+static jls_3b1ff0de8f82: i64 = 0;
+

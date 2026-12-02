@@ -1,0 +1,125 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage views.admin.workflow
+// jclass UpdateView extends WorkFlowView implements ValidationComponentInterface
+// jfield UpdateView logUtil
+static UpdateView__sinit: i64 = 0;
+fun UpdateView__clinit() -> i64 {
+    if ((UpdateView__sinit != 0)) {
+        return 0;
+    }
+    UpdateView__sinit = 1;
+    WorkFlowView__clinit();
+    return 0;
+    return 0;
+}
+fun UpdateView__initFields(this: i64) -> i64 {
+    UpdateView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun UpdateView__init_1(this: i64, p_transformInfoInterface: i64) -> i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    WorkFlowView__init_1(this, l_transformInfoInterface);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UpdateView__initFields(this);
+    return 0;
+    return 0;
+}
+fun UpdateView__new_1(p_transformInfoInterface: i64) -> i64 {
+    UpdateView__clinit();
+    var this: i64 = jnew(jcid_UpdateView, jsize_UpdateView);
+    UpdateView__init_1(this, p_transformInfoInterface);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun UpdateView__m_isValid_0(this: i64) -> i64 {
+    while (true) {
+        return 1;
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(UpdateView__uget_logUtil(this), jr_literal(&jls_7fbb735f37b2, ("Failed to validate" as ptr<u8>), 18), this, jgetf_IS_VALID(UpdateView__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun UpdateView__m_validationInfo_0(this: i64) -> i64 {
+    while (true) {
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            break;
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(UpdateView__uget_logUtil(this), jr_literal(&jls_fb2323b5b7fe, ("Failed to generate validation error info" as ptr<u8>), 40), this, jr_literal(&jls_24ba068a6e3b, ("validationInfo()" as ptr<u8>), 16), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+        return jr_literal(&jls_8546b9332ad4, ("Error Getting Validation Info" as ptr<u8>), 29);
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun UpdateView__m_toValidationInfoDoc_0(this: i64) -> i64 {
+    return 0;
+    return 0;
+    return 0;
+}
+fun UpdateView__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) -> i64 {
+    var l_document: i64 = p_document;
+    return 0;
+    return 0;
+    return 0;
+}
+fun UpdateView__m_getTransformInfoInterface_0(this: i64) -> i64 {
+    return WorkFlowView__m_getTransformInfoInterface_0(this);
+    return 0;
+    return 0;
+}
+static jls_7fbb735f37b2: i64 = 0;
+static jls_fb2323b5b7fe: i64 = 0;
+static jls_24ba068a6e3b: i64 = 0;
+static jls_8546b9332ad4: i64 = 0;
+

@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMWave</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMWave</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryWaveM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryWaveM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryWaveM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryWaveM</module>
+                <module>../../games/GameScoresLocalLibraryWaveM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryWaveM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryWaveM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryWaveM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryWaveM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryWaveM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryWaveM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryWaveM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryWaveM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryWaveM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workwave/j2me/media/graphics/FormJMEJavaLibraryWaveM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workwave/j2me/media/graphics/FormJSEJavaLibraryWaveM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryWaveM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryWaveM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryWaveM</module>-->
+
+        <!--
+                <module>../../../../workwave/j2me/ScreenCaptureAndroidJavaLibraryWaveM</module>
+        -->
+    </modules>
+
+</project>
+

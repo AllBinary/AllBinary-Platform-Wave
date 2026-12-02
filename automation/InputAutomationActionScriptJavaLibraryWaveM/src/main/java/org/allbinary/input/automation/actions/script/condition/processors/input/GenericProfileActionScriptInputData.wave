@@ -1,0 +1,93 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+// jclass GenericProfileActionScriptInputData extends Object
+static GenericProfileActionScriptInputData__sinit: i64 = 0;
+static GenericProfileActionScriptInputData__sv_NAME: i64 = 0;
+fun GenericProfileActionScriptInputData__sget_NAME() -> i64 {
+    GenericProfileActionScriptInputData__clinit();
+    return GenericProfileActionScriptInputData__sv_NAME;
+    return 0;
+}
+fun GenericProfileActionScriptInputData__sset_NAME(v: i64) -> i64 {
+    GenericProfileActionScriptInputData__clinit();
+    GenericProfileActionScriptInputData__sv_NAME = v;
+    return v;
+    return 0;
+}
+static GenericProfileActionScriptInputData__sv_TYPE: i64 = 0;
+fun GenericProfileActionScriptInputData__sget_TYPE() -> i64 {
+    GenericProfileActionScriptInputData__clinit();
+    return GenericProfileActionScriptInputData__sv_TYPE;
+    return 0;
+}
+fun GenericProfileActionScriptInputData__sset_TYPE(v: i64) -> i64 {
+    GenericProfileActionScriptInputData__clinit();
+    GenericProfileActionScriptInputData__sv_TYPE = v;
+    return v;
+    return 0;
+}
+static GenericProfileActionScriptInputData__sv_DELAY: i64 = 0;
+fun GenericProfileActionScriptInputData__sget_DELAY() -> i64 {
+    GenericProfileActionScriptInputData__clinit();
+    return GenericProfileActionScriptInputData__sv_DELAY;
+    return 0;
+}
+fun GenericProfileActionScriptInputData__sset_DELAY(v: i64) -> i64 {
+    GenericProfileActionScriptInputData__clinit();
+    GenericProfileActionScriptInputData__sv_DELAY = v;
+    return v;
+    return 0;
+}
+fun GenericProfileActionScriptInputData__clinit() -> i64 {
+    if ((GenericProfileActionScriptInputData__sinit != 0)) {
+        return 0;
+    }
+    GenericProfileActionScriptInputData__sinit = 1;
+    Object__clinit();
+    GenericProfileActionScriptInputData__sv_NAME = jr_literal(&jls_df9a15c409c7, ("GENERIC_CONFIGURATION_PROFILE_ACTION_INPUT_NAME" as ptr<u8>), 47);
+    GenericProfileActionScriptInputData__sv_TYPE = jr_literal(&jls_2cb5f630e4d6, ("GENERIC_CONFIGURATION_PROFILE_ACTION_INPUT_TYPE" as ptr<u8>), 47);
+    GenericProfileActionScriptInputData__sv_DELAY = jr_literal(&jls_55b9be9ef337, ("GENERIC_CONFIGURATION_PROFILE_ACTION_INPUT_DELAY" as ptr<u8>), 48);
+    return 0;
+    return 0;
+}
+fun GenericProfileActionScriptInputData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun GenericProfileActionScriptInputData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GenericProfileActionScriptInputData__initFields(this);
+    return 0;
+    return 0;
+}
+fun GenericProfileActionScriptInputData__new_0() -> i64 {
+    GenericProfileActionScriptInputData__clinit();
+    var this: i64 = jnew(jcid_GenericProfileActionScriptInputData, jsize_GenericProfileActionScriptInputData);
+    GenericProfileActionScriptInputData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_df9a15c409c7: i64 = 0;
+static jls_2cb5f630e4d6: i64 = 0;
+static jls_55b9be9ef337: i64 = 0;
+

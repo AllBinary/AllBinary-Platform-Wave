@@ -1,0 +1,86 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage admin.taghelpers
+// jclass DownloadItemsHelperFactory extends Object implements TagHelperFactoryInterface
+static DownloadItemsHelperFactory__sinit: i64 = 0;
+static DownloadItemsHelperFactory__sv_CLASSNAME: i64 = 0;
+fun DownloadItemsHelperFactory__sget_CLASSNAME() -> i64 {
+    DownloadItemsHelperFactory__clinit();
+    return DownloadItemsHelperFactory__sv_CLASSNAME;
+    return 0;
+}
+fun DownloadItemsHelperFactory__sset_CLASSNAME(v: i64) -> i64 {
+    DownloadItemsHelperFactory__clinit();
+    DownloadItemsHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0;
+}
+static DownloadItemsHelperFactory__sv_FACTORYNAME: i64 = 0;
+fun DownloadItemsHelperFactory__sget_FACTORYNAME() -> i64 {
+    DownloadItemsHelperFactory__clinit();
+    return DownloadItemsHelperFactory__sv_FACTORYNAME;
+    return 0;
+}
+fun DownloadItemsHelperFactory__sset_FACTORYNAME(v: i64) -> i64 {
+    DownloadItemsHelperFactory__clinit();
+    DownloadItemsHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0;
+}
+fun DownloadItemsHelperFactory__clinit() -> i64 {
+    if ((DownloadItemsHelperFactory__sinit != 0)) {
+        return 0;
+    }
+    DownloadItemsHelperFactory__sinit = 1;
+    Object__clinit();
+    DownloadItemsHelperFactory__sv_CLASSNAME = jr_literal(&jls_5837b8c18a41, ("admin.taghelpers.DownloadItemsHelper" as ptr<u8>), 36);
+    DownloadItemsHelperFactory__sv_FACTORYNAME = jr_literal(&jls_4cb5531fc5ab, ("DownloadItemsHelperFactory" as ptr<u8>), 26);
+    return 0;
+    return 0;
+}
+fun DownloadItemsHelperFactory__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun DownloadItemsHelperFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    DownloadItemsHelperFactory__initFields(this);
+    return 0;
+    return 0;
+}
+fun DownloadItemsHelperFactory__new_0() -> i64 {
+    DownloadItemsHelperFactory__clinit();
+    var this: i64 = jnew(jcid_DownloadItemsHelperFactory, jsize_DownloadItemsHelperFactory);
+    DownloadItemsHelperFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun DownloadItemsHelperFactory__m_getInstance_2__pOO(this: i64, p_hashMap: i64, p_pageContext: i64) -> i64 {
+    var l_hashMap: i64 = p_hashMap;
+    var l_pageContext: i64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(DownloadItemsHelperFactory__uget_FACTORYNAME(this), DownloadItemsHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0;
+    return 0;
+}
+static jls_5837b8c18a41: i64 = 0;
+static jls_4cb5531fc5ab: i64 = 0;
+

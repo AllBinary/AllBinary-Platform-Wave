@@ -1,0 +1,665 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.input
+// jclass AndroidKeyFactory extends ActivityFractureUtil
+// jfield AndroidKeyFactory logUtil UNKNOWN KEYCODE_BUTTON_L1 KEYCODE_BUTTON_R1 KEYCODE_BUTTON_THUMBR KEYCODE_BUTTON_THUMBL KEYCODE_BUTTON_START KEYCODE_BUTTON_MODE KEYCODE_BUTTON_B KEYCODE_BUTTON_A KEYCODE_BUTTON_X KEYCODE_BUTTON_Y KEYCODE_BUTTON_L2 KEYCODE_BUTTON_R2 KEYCODE_BUTTON_SELECT KEYCODE_BUTTON_C KEYCODE_BUTTON_Z KEYCODE_BUTTON_1 KEYCODE_BUTTON_10 KEYCODE_BUTTON_11 KEYCODE_BUTTON_12 KEYCODE_BUTTON_13 KEYCODE_BUTTON_14 KEYCODE_BUTTON_15 KEYCODE_BUTTON_16 KEYCODE_BUTTON_2 KEYCODE_BUTTON_3 KEYCODE_BUTTON_4 KEYCODE_BUTTON_5 KEYCODE_BUTTON_6 KEYCODE_BUTTON_7 KEYCODE_BUTTON_8 KEYCODE_BUTTON_9 SOFT_LEFT SOFT_RIGHT HOME BACK CALL ENDCALL ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE STAR POUND DPAD_UP DPAD_DOWN DPAD_LEFT DPAD_RIGHT DPAD_CENTER VOLUME_UP VOLUME_DOWN POWER CAMERA CLEAR A B C D E F G H I J K L M N O P Q R S T U V W X Y Z COMMA PERIOD ALT_LEFT ALT_RIGHT SHIFT_LEFT SHIFT_RIGHT TAB SPACE SYM EXPLORER ENVELOPE ENTER DEL GRAVE MINUS EQUALS LEFT_BRACKET RIGHT_BRACKET BACKSLASH SEMICOLON APOSTROPHE SLASH AT NUM HEADSETHOOK FOCUS PLUS MENU NOTIFICATION SEARCH
+static AndroidKeyFactory__sinit: i64 = 0;
+fun AndroidKeyFactory__clinit() -> i64 {
+    if ((AndroidKeyFactory__sinit != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__sinit = 1;
+    ActivityFractureUtil__clinit();
+    return 0;
+    return 0;
+}
+fun AndroidKeyFactory__initFields(this: i64) -> i64 {
+    AndroidKeyFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_UNKNOWN(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_UNKNOWN(), jr_literal(&jls_559dee10da9c, ("UNKNOWN" as ptr<u8>), 7)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_L1(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_R1(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_THUMBR(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_THUMBL(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_START(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_MODE(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_B(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_A(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_X(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_Y(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_L2(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_R2(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_SELECT(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_C(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_Z(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_1(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_10(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_11(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_12(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_13(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_14(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_15(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_16(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_2(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_3(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_4(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_5(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_6(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_7(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_8(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_KEYCODE_BUTTON_9(this, AndroidKeyFactory__uget_UNKNOWN(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_SOFT_LEFT(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_SOFT_LEFT(), jr_literal(&jls_20efc674868e, ("SOFT_LEFT" as ptr<u8>), 9)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_SOFT_RIGHT(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_SOFT_RIGHT(), jr_literal(&jls_57f41d539ff6, ("SOFT_RIGHT" as ptr<u8>), 10)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_HOME(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_HOME(), jr_literal(&jls_2269900079e1, ("HOME" as ptr<u8>), 4)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_BACK(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BACK(), jr_literal(&jls_7216786f1a34, ("BACK" as ptr<u8>), 4)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_CALL(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_CALL(), jr_literal(&jls_a2ba72e56242, ("CALL" as ptr<u8>), 4)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_ENDCALL(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_ENDCALL(), jr_literal(&jls_9eb2005570a0, ("ENDCALL" as ptr<u8>), 7)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_ZERO(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_0(), jgetf_ZERO(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_ONE(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_1(), jgetf_ONE(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_TWO(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_2(), jgetf_TWO(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_THREE(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_3(), jgetf_THREE(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_FOUR(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_4(), jgetf_FOUR(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_FIVE(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_5(), jgetf_FIVE(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_SIX(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_6(), jgetf_SIX(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_SEVEN(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_7(), jgetf_SEVEN(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_EIGHT(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_8(), jgetf_EIGHT(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_NINE(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_9(), jgetf_NINE(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_STAR(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_STAR(), jgetf_STAR(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_POUND(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_POUND(), jgetf_POUND(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_DPAD_UP(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_DPAD_UP(), jr_literal(&jls_52409d53b735, ("UP" as ptr<u8>), 2)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_DPAD_DOWN(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_DPAD_DOWN(), jr_literal(&jls_db0c1376b015, ("DOWN" as ptr<u8>), 4)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_DPAD_LEFT(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_DPAD_LEFT(), jr_literal(&jls_f98d149f443b, ("LEFT" as ptr<u8>), 4)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_DPAD_RIGHT(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_DPAD_RIGHT(), jr_literal(&jls_38298b5e0d3e, ("RIGHT" as ptr<u8>), 5)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_DPAD_CENTER(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_DPAD_CENTER(), jr_literal(&jls_9d503f542de7, ("CENTER" as ptr<u8>), 6)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_VOLUME_UP(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_VOLUME_UP(), jr_literal(&jls_b69c50b1037b, ("VOLUME_UP" as ptr<u8>), 9)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_VOLUME_DOWN(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_VOLUME_DOWN(), jr_literal(&jls_2c4f0a6f1b0a, ("VOLUME_DOWN" as ptr<u8>), 11)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_POWER(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_POWER(), jr_literal(&jls_254231bf7215, ("POWER" as ptr<u8>), 5)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_CAMERA(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_CAMERA(), jr_literal(&jls_561a8004eba5, ("CAMERA" as ptr<u8>), 6)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_CLEAR(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_CLEAR(), jr_literal(&jls_a49bbaca0fbc, ("CLEAR" as ptr<u8>), 5)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_A(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_A(), jr_literal(&jls_db4f41239876, ("A" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_B(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_B(), jr_literal(&jls_615286faab39, ("B" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_C(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_C(), jr_literal(&jls_55f658f3136d, ("C" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_D(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_D(), jr_literal(&jls_22bdc58db2d9, ("D" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_E(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_E(), jr_literal(&jls_14b4feefcf75, ("E" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_F(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_F(), jr_literal(&jls_68615fca130b, ("F" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_G(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_G(), jr_literal(&jls_82f0c5762fdc, ("G" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_H(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_H(), jr_literal(&jls_ded1d877c38f, ("H" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_I(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_I(), jr_literal(&jls_032d1e7b6fd6, ("I" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_J(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_J(), jr_literal(&jls_308fc8d04a0c, ("J" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_K(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_K(), jr_literal(&jls_70fb35cf24d8, ("K" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_L(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_L(), jr_literal(&jls_8482b552ca4c, ("L" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_M(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_M(), jr_literal(&jls_b80cbe287d72, ("M" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_N(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_N(), jr_literal(&jls_f2652ffc723e, ("N" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_O(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_O(), jr_literal(&jls_c2192805e18e, ("O" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_P(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_P(), jr_literal(&jls_81b055a6a749, ("P" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_Q(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_Q(), jr_literal(&jls_1719a4ba33a2, ("Q" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_R(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_R(), jr_literal(&jls_f2a251bf5024, ("R" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_S(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_S(), jr_literal(&jls_6f3ac6aac725, ("S" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_T(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_T(), jr_literal(&jls_d4bd6a2c6f24, ("T" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_U(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_U(), jr_literal(&jls_174381250e4b, ("U" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_V(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_V(), jr_literal(&jls_5a1fb868dd61, ("V" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_W(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_W(), jr_literal(&jls_7c28c5fc537e, ("W" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_X(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_X(), jr_literal(&jls_e9f668a7158b, ("X" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_Y(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_Y(), jr_literal(&jls_2b3a01639b08, ("Y" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_Z(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_Z(), jr_literal(&jls_305804f832ce, ("Z" as ptr<u8>), 1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_COMMA(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_COMMA(), jr_literal(&jls_b59f3292b17b, ("COMMA" as ptr<u8>), 5)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_PERIOD(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_PERIOD(), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_ALT_LEFT(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_ALT_LEFT(), jr_literal(&jls_4e595ceae4f2, ("ALT_LEFT" as ptr<u8>), 8)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_ALT_RIGHT(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_ALT_RIGHT(), jr_literal(&jls_a7c18617fd46, ("ALT_RIGHT" as ptr<u8>), 9)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_SHIFT_LEFT(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_SHIFT_LEFT(), jr_literal(&jls_361ffa7fdc17, ("SHIFT_LEFT" as ptr<u8>), 10)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_SHIFT_RIGHT(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_SHIFT_RIGHT(), jr_literal(&jls_ecfa2ef595ce, ("SHIFT_RIGHT" as ptr<u8>), 11)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_TAB(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_TAB(), jr_literal(&jls_c05c624927bd, ("TAB" as ptr<u8>), 3)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_SPACE(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_SPACE(), jr_literal(&jls_435c6dcc493b, ("SPACE" as ptr<u8>), 5)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_SYM(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_SYM(), jr_literal(&jls_714fb1dc6ac8, ("SYM" as ptr<u8>), 3)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_EXPLORER(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_EXPLORER(), jr_literal(&jls_8c4a2f1fad7d, ("EXPLORER" as ptr<u8>), 8)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_ENVELOPE(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_ENVELOPE(), jr_literal(&jls_7e4656f9d0c5, ("ENVELOPE" as ptr<u8>), 8)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_ENTER(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_ENTER(), jr_literal(&jls_24590b0a011d, ("ENTER" as ptr<u8>), 5)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_DEL(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_DEL(), jr_literal(&jls_91110cc820c9, ("DEL" as ptr<u8>), 3)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_GRAVE(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_GRAVE(), jr_literal(&jls_c34d11cc4ba4, ("GRAVE" as ptr<u8>), 5)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_MINUS(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_MINUS(), jr_literal(&jls_14c832f688c6, ("MINUS" as ptr<u8>), 5)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_EQUALS(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_EQUALS(), jr_literal(&jls_04d103417b38, ("EQUALS" as ptr<u8>), 6)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_LEFT_BRACKET(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_LEFT_BRACKET(), jr_literal(&jls_22747767abf4, ("LEFT_BRACKET" as ptr<u8>), 12)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_RIGHT_BRACKET(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_RIGHT_BRACKET(), jr_literal(&jls_74a9b35db7ed, ("RIGHT_BRACKET" as ptr<u8>), 13)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_BACKSLASH(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BACKSLASH(), jr_literal(&jls_688d18a1e757, ("BACKSLASH" as ptr<u8>), 9)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_SEMICOLON(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_SEMICOLON(), jr_literal(&jls_abb6cc570dfb, ("SEMICOLON" as ptr<u8>), 9)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_APOSTROPHE(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_APOSTROPHE(), jr_literal(&jls_3f6001f9f4a2, ("APOSTROPHE" as ptr<u8>), 10)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_SLASH(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_SLASH(), jr_literal(&jls_ae17e10b1925, ("SLASH" as ptr<u8>), 5)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_AT(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_AT(), jr_literal(&jls_0bac654874d4, ("AT" as ptr<u8>), 2)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_NUM(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_NUM(), jr_literal(&jls_9965ac8ebe98, ("NUM" as ptr<u8>), 3)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_HEADSETHOOK(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_HEADSETHOOK(), jr_literal(&jls_ca2ceea75acf, ("HEADSETHOOK" as ptr<u8>), 11)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_FOCUS(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_FOCUS(), jr_literal(&jls_4ce8b4f7a834, ("FOCUS" as ptr<u8>), 5)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_PLUS(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_PLUS(), jr_literal(&jls_d88b1c040886, ("PLUS" as ptr<u8>), 4)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_MENU(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_MENU(), jr_literal(&jls_84b6cecf0740, ("MENU" as ptr<u8>), 4)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_NOTIFICATION(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_NOTIFICATION(), jr_literal(&jls_880c22e0c88c, ("NOTIFICATION" as ptr<u8>), 12)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AndroidKeyFactory__uset_SEARCH(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_SEARCH(), jr_literal(&jls_2c0a40a9a527, ("SEARCH" as ptr<u8>), 6)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun AndroidKeyFactory__init_0(this: i64) -> i64 {
+    ActivityFractureUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return AndroidKeyFactory__initFields(this);
+    return 0;
+}
+fun AndroidKeyFactory__new_0() -> i64 {
+    AndroidKeyFactory__clinit();
+    var this: i64 = jnew(jcid_AndroidKeyFactory, jsize_AndroidKeyFactory);
+    AndroidKeyFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun AndroidKeyFactory__m_init_0(this: i64) -> i64 {
+    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(AndroidKeyFactory__uget_logUtil(this), jr_literal(&jls_8525c66057e8, ("Start/End" as ptr<u8>), 9), this, jgetf_INIT(l_commonStrings));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun AndroidKeyFactory__m_isSubmission_1__pO(this: i64, p_input: i64) -> i64 {
+    var l_input: i64 = p_input;
+    if (jt(jb((l_input == AndroidKeyFactory__uget_ENTER(this))))) {
+        return 1;
+    } else if (jt(jb((l_input == AndroidKeyFactory__uget_DPAD_CENTER(this))))) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+}
+fun AndroidKeyFactory__m_isDelete_1__pO(this: i64, p_input: i64) -> i64 {
+    var l_input: i64 = p_input;
+    return 0;
+    return 0;
+    return 0;
+}
+fun AndroidKeyFactory__m_isBackSpace_1__pO(this: i64, p_input: i64) -> i64 {
+    var l_input: i64 = p_input;
+    if (jt(jb((l_input == AndroidKeyFactory__uget_DEL(this))))) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+}
+fun AndroidKeyFactory__m_isLeft_1__pO(this: i64, p_input: i64) -> i64 {
+    var l_input: i64 = p_input;
+    if (jt(jb((l_input == AndroidKeyFactory__uget_DPAD_LEFT(this))))) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+}
+fun AndroidKeyFactory__m_isRight_1__pO(this: i64, p_input: i64) -> i64 {
+    var l_input: i64 = p_input;
+    if (jt(jb((l_input == AndroidKeyFactory__uget_DPAD_RIGHT(this))))) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+}
+fun AndroidKeyFactory__m_isUp_1__pO(this: i64, p_input: i64) -> i64 {
+    var l_input: i64 = p_input;
+    if (jt(jb((l_input == AndroidKeyFactory__uget_DPAD_UP(this))))) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+}
+fun AndroidKeyFactory__m_isDown_1__pO(this: i64, p_input: i64) -> i64 {
+    var l_input: i64 = p_input;
+    if (jt(jb((l_input == AndroidKeyFactory__uget_DPAD_DOWN(this))))) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+}
+fun AndroidKeyFactory__m_isEnter_1__pO(this: i64, p_input: i64) -> i64 {
+    var l_input: i64 = p_input;
+    if (jt(jb((l_input == AndroidKeyFactory__uget_DPAD_CENTER(this))))) {
+        return 1;
+    } else if (jt(jb((l_input == AndroidKeyFactory__uget_ENTER(this))))) {
+        return 1;
+    } else if (jt(jb((l_input == AndroidKeyFactory__uget_CALL(this))))) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+}
+static jls_559dee10da9c: i64 = 0;
+static jls_20efc674868e: i64 = 0;
+static jls_57f41d539ff6: i64 = 0;
+static jls_2269900079e1: i64 = 0;
+static jls_7216786f1a34: i64 = 0;
+static jls_a2ba72e56242: i64 = 0;
+static jls_9eb2005570a0: i64 = 0;
+static jls_52409d53b735: i64 = 0;
+static jls_db0c1376b015: i64 = 0;
+static jls_f98d149f443b: i64 = 0;
+static jls_38298b5e0d3e: i64 = 0;
+static jls_9d503f542de7: i64 = 0;
+static jls_b69c50b1037b: i64 = 0;
+static jls_2c4f0a6f1b0a: i64 = 0;
+static jls_254231bf7215: i64 = 0;
+static jls_561a8004eba5: i64 = 0;
+static jls_a49bbaca0fbc: i64 = 0;
+static jls_db4f41239876: i64 = 0;
+static jls_615286faab39: i64 = 0;
+static jls_55f658f3136d: i64 = 0;
+static jls_22bdc58db2d9: i64 = 0;
+static jls_14b4feefcf75: i64 = 0;
+static jls_68615fca130b: i64 = 0;
+static jls_82f0c5762fdc: i64 = 0;
+static jls_ded1d877c38f: i64 = 0;
+static jls_032d1e7b6fd6: i64 = 0;
+static jls_308fc8d04a0c: i64 = 0;
+static jls_70fb35cf24d8: i64 = 0;
+static jls_8482b552ca4c: i64 = 0;
+static jls_b80cbe287d72: i64 = 0;
+static jls_f2652ffc723e: i64 = 0;
+static jls_c2192805e18e: i64 = 0;
+static jls_81b055a6a749: i64 = 0;
+static jls_1719a4ba33a2: i64 = 0;
+static jls_f2a251bf5024: i64 = 0;
+static jls_6f3ac6aac725: i64 = 0;
+static jls_d4bd6a2c6f24: i64 = 0;
+static jls_174381250e4b: i64 = 0;
+static jls_5a1fb868dd61: i64 = 0;
+static jls_7c28c5fc537e: i64 = 0;
+static jls_e9f668a7158b: i64 = 0;
+static jls_2b3a01639b08: i64 = 0;
+static jls_305804f832ce: i64 = 0;
+static jls_b59f3292b17b: i64 = 0;
+static jls_4e595ceae4f2: i64 = 0;
+static jls_a7c18617fd46: i64 = 0;
+static jls_361ffa7fdc17: i64 = 0;
+static jls_ecfa2ef595ce: i64 = 0;
+static jls_c05c624927bd: i64 = 0;
+static jls_435c6dcc493b: i64 = 0;
+static jls_714fb1dc6ac8: i64 = 0;
+static jls_8c4a2f1fad7d: i64 = 0;
+static jls_7e4656f9d0c5: i64 = 0;
+static jls_24590b0a011d: i64 = 0;
+static jls_91110cc820c9: i64 = 0;
+static jls_c34d11cc4ba4: i64 = 0;
+static jls_14c832f688c6: i64 = 0;
+static jls_04d103417b38: i64 = 0;
+static jls_22747767abf4: i64 = 0;
+static jls_74a9b35db7ed: i64 = 0;
+static jls_688d18a1e757: i64 = 0;
+static jls_abb6cc570dfb: i64 = 0;
+static jls_3f6001f9f4a2: i64 = 0;
+static jls_ae17e10b1925: i64 = 0;
+static jls_0bac654874d4: i64 = 0;
+static jls_9965ac8ebe98: i64 = 0;
+static jls_ca2ceea75acf: i64 = 0;
+static jls_4ce8b4f7a834: i64 = 0;
+static jls_d88b1c040886: i64 = 0;
+static jls_84b6cecf0740: i64 = 0;
+static jls_880c22e0c88c: i64 = 0;
+static jls_2c0a40a9a527: i64 = 0;
+static jls_8525c66057e8: i64 = 0;
+

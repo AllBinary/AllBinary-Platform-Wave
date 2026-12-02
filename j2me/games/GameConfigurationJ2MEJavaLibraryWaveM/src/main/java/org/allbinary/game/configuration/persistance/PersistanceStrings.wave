@@ -1,0 +1,125 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.configuration.persistance
+// jclass PersistanceStrings extends Object
+// jfield PersistanceStrings SAVING NUMBER_OF_RECORDS LOADING_ID LOAD_ALL DELETING_WITH_ID CLOSING_RECORDSTORE NOT_SAVING ERROR_LOADING ERROR_LOADING_ID ID GAME_ACTION_INPUT
+static PersistanceStrings__sinit: i64 = 0;
+static PersistanceStrings__sv_instance: i64 = 0;
+fun PersistanceStrings__sget_instance() -> i64 {
+    PersistanceStrings__clinit();
+    return PersistanceStrings__sv_instance;
+    return 0;
+}
+fun PersistanceStrings__sset_instance(v: i64) -> i64 {
+    PersistanceStrings__clinit();
+    PersistanceStrings__sv_instance = v;
+    return v;
+    return 0;
+}
+fun PersistanceStrings__clinit() -> i64 {
+    if ((PersistanceStrings__sinit != 0)) {
+        return 0;
+    }
+    PersistanceStrings__sinit = 1;
+    Object__clinit();
+    PersistanceStrings__sv_instance = PersistanceStrings__new_0();
+    return 0;
+    return 0;
+}
+fun PersistanceStrings__initFields(this: i64) -> i64 {
+    PersistanceStrings__uset_SAVING(this, jr_literal(&jls_230e9c32aa85, ("Saving: " as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_NUMBER_OF_RECORDS(this, jr_literal(&jls_5347327305a3, ("Number of records: " as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_LOADING_ID(this, jr_literal(&jls_1c4b853cdd27, ("Loading data with id: " as ptr<u8>), 22));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_LOAD_ALL(this, jr_literal(&jls_e7111a5431c6, ("loadAll" as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_DELETING_WITH_ID(this, jr_literal(&jls_3039327cf66c, ("Deleting data with id: " as ptr<u8>), 23));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_CLOSING_RECORDSTORE(this, jr_literal(&jls_5e6821082729, ("Closing RecordStore" as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_NOT_SAVING(this, jr_literal(&jls_a0d9a79fc415, ("Not Saving: " as ptr<u8>), 12));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_ERROR_LOADING(this, jr_literal(&jls_daef83ef6e1c, ("Error Loading gameActionInput: " as ptr<u8>), 31));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_ERROR_LOADING_ID(this, jr_literal(&jls_eecc0e5e4a7e, ("Error Loading id: " as ptr<u8>), 18));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_ID(this, jr_literal(&jls_a141f8dd1b44, (" id: " as ptr<u8>), 5));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_GAME_ACTION_INPUT(this, jr_literal(&jls_ce9d6b01d5d4, (" GameActionInput: " as ptr<u8>), 18));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun PersistanceStrings__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return PersistanceStrings__initFields(this);
+    return 0;
+}
+fun PersistanceStrings__new_0() -> i64 {
+    PersistanceStrings__clinit();
+    var this: i64 = jnew(jcid_PersistanceStrings, jsize_PersistanceStrings);
+    PersistanceStrings__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun PersistanceStrings__s_getInstance_0() -> i64 {
+    PersistanceStrings__clinit();
+    return PersistanceStrings__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_230e9c32aa85: i64 = 0;
+static jls_5347327305a3: i64 = 0;
+static jls_1c4b853cdd27: i64 = 0;
+static jls_e7111a5431c6: i64 = 0;
+static jls_3039327cf66c: i64 = 0;
+static jls_5e6821082729: i64 = 0;
+static jls_a0d9a79fc415: i64 = 0;
+static jls_daef83ef6e1c: i64 = 0;
+static jls_eecc0e5e4a7e: i64 = 0;
+static jls_a141f8dd1b44: i64 = 0;
+static jls_ce9d6b01d5d4: i64 = 0;
+

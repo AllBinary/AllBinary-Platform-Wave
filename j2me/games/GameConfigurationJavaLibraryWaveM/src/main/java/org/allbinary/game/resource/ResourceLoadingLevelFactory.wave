@@ -1,0 +1,129 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.resource
+// jclass ResourceLoadingLevelFactory extends Object
+// jfield ResourceLoadingLevelFactory LOAD_EARLY LOAD_TOUCH LOAD_GAME LEVEL MAX_LEVEL LOAD_ALL RESOURCE_LOADING_LEVEL_ARRAY
+static ResourceLoadingLevelFactory__sinit: i64 = 0;
+static ResourceLoadingLevelFactory__sv_instance: i64 = 0;
+fun ResourceLoadingLevelFactory__sget_instance() -> i64 {
+    ResourceLoadingLevelFactory__clinit();
+    return ResourceLoadingLevelFactory__sv_instance;
+    return 0;
+}
+fun ResourceLoadingLevelFactory__sset_instance(v: i64) -> i64 {
+    ResourceLoadingLevelFactory__clinit();
+    ResourceLoadingLevelFactory__sv_instance = v;
+    return v;
+    return 0;
+}
+fun ResourceLoadingLevelFactory__clinit() -> i64 {
+    if ((ResourceLoadingLevelFactory__sinit != 0)) {
+        return 0;
+    }
+    ResourceLoadingLevelFactory__sinit = 1;
+    Object__clinit();
+    ResourceLoadingLevelFactory__sv_instance = ResourceLoadingLevelFactory__new_0();
+    return 0;
+    return 0;
+}
+fun ResourceLoadingLevelFactory__initFields(this: i64) -> i64 {
+    ResourceLoadingLevelFactory__uset_LOAD_EARLY(this, ResourceLoadingLevel__new_2(jr_literal(&jls_6a48ec8849df, ("Load Early" as ptr<u8>), 10), Integer__sget_MAX_VALUE()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ResourceLoadingLevelFactory__uset_LOAD_TOUCH(this, ResourceLoadingLevel__new_2(jr_literal(&jls_f60da9f1552a, ("Load Touch" as ptr<u8>), 10), ji((Integer__sget_MAX_VALUE() - 1))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ResourceLoadingLevelFactory__uset_LOAD_GAME(this, ResourceLoadingLevel__new_2(jr_literal(&jls_ca423b36c434, ("Load Game" as ptr<u8>), 9), ji((Integer__sget_MAX_VALUE() - 2))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ResourceLoadingLevelFactory__uset_LEVEL(this, ResourceLoadingLevel__new_2(jr_literal(&jls_8f1dad50cfa8, ("Level" as ptr<u8>), 5), ji((Integer__sget_MAX_VALUE() - 99))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ResourceLoadingLevelFactory__uset_MAX_LEVEL(this, ResourceLoadingLevel__new_2(jr_literal(&jls_c72919931ccb, ("Max Level" as ptr<u8>), 9), ji((Integer__sget_MAX_VALUE() - 100))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ResourceLoadingLevelFactory__uset_LOAD_ALL(this, ResourceLoadingLevel__new_2(jr_literal(&jls_07bc1567adb6, ("Load All" as ptr<u8>), 8), ((-1))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ResourceLoadingLevelFactory__uset_RESOURCE_LOADING_LEVEL_ARRAY(this, jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(6), 0, ResourceLoadingLevelFactory__uget_LOAD_ALL(this)), 1, ResourceLoadingLevelFactory__uget_MAX_LEVEL(this)), 2, ResourceLoadingLevelFactory__uget_LEVEL(this)), 3, ResourceLoadingLevelFactory__uget_LOAD_GAME(this)), 4, ResourceLoadingLevelFactory__uget_LOAD_TOUCH(this)), 5, ResourceLoadingLevelFactory__uget_LOAD_EARLY(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun ResourceLoadingLevelFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return ResourceLoadingLevelFactory__initFields(this);
+    return 0;
+}
+fun ResourceLoadingLevelFactory__new_0() -> i64 {
+    ResourceLoadingLevelFactory__clinit();
+    var this: i64 = jnew(jcid_ResourceLoadingLevelFactory, jsize_ResourceLoadingLevelFactory);
+    ResourceLoadingLevelFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun ResourceLoadingLevelFactory__s_getInstance_0() -> i64 {
+    ResourceLoadingLevelFactory__clinit();
+    return ResourceLoadingLevelFactory__sget_instance();
+    return 0;
+    return 0;
+}
+fun ResourceLoadingLevelFactory__m_getLevelString_1__pI(this: i64, p_level: i64) -> i64 {
+    var l_level: i64 = p_level;
+    if (true) {
+        var l_index: i64 = 0;
+        var jfirst_N66737: bool = true;
+        while (true) {
+            if ((!jfirst_N66737)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N66737 = false;
+            if ((!jt(jb((l_index < jr_alen(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this))))))) {
+                break;
+            }
+            if (jt(jb((l_level == jm_getLevel_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index)))))) {
+                return jm_getName_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index));
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return jr_strOfLong(l_level);
+    return 0;
+    return 0;
+}
+static jls_6a48ec8849df: i64 = 0;
+static jls_f60da9f1552a: i64 = 0;
+static jls_ca423b36c434: i64 = 0;
+static jls_8f1dad50cfa8: i64 = 0;
+static jls_c72919931ccb: i64 = 0;
+static jls_07bc1567adb6: i64 = 0;
+

@@ -1,0 +1,90 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.motion.button
+// jclass TouchScreenTypesFactory extends Object
+// jfield TouchScreenTypesFactory FINGER NOTOUCH STYLUS UNDEFINED
+static TouchScreenTypesFactory__sinit: i64 = 0;
+static TouchScreenTypesFactory__sv_instance: i64 = 0;
+fun TouchScreenTypesFactory__sget_instance() -> i64 {
+    TouchScreenTypesFactory__clinit();
+    return TouchScreenTypesFactory__sv_instance;
+    return 0;
+}
+fun TouchScreenTypesFactory__sset_instance(v: i64) -> i64 {
+    TouchScreenTypesFactory__clinit();
+    TouchScreenTypesFactory__sv_instance = v;
+    return v;
+    return 0;
+}
+fun TouchScreenTypesFactory__clinit() -> i64 {
+    if ((TouchScreenTypesFactory__sinit != 0)) {
+        return 0;
+    }
+    TouchScreenTypesFactory__sinit = 1;
+    Object__clinit();
+    TouchScreenTypesFactory__sv_instance = TouchScreenTypesFactory__new_0();
+    return 0;
+    return 0;
+}
+fun TouchScreenTypesFactory__initFields(this: i64) -> i64 {
+    TouchScreenTypesFactory__uset_FINGER(this, TouchScreenType__new_1(jr_literal(&jls_8141fee6aec6, ("Finger" as ptr<u8>), 6)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchScreenTypesFactory__uset_NOTOUCH(this, TouchScreenType__new_1(jr_literal(&jls_cdee3ab67ab8, ("No Touch" as ptr<u8>), 8)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchScreenTypesFactory__uset_STYLUS(this, TouchScreenType__new_1(jr_literal(&jls_24817862767e, ("Stylus" as ptr<u8>), 6)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchScreenTypesFactory__uset_UNDEFINED(this, TouchScreenType__new_1(jr_literal(&jls_c89ea8149539, ("Undefined" as ptr<u8>), 9)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun TouchScreenTypesFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return TouchScreenTypesFactory__initFields(this);
+    return 0;
+}
+fun TouchScreenTypesFactory__new_0() -> i64 {
+    TouchScreenTypesFactory__clinit();
+    var this: i64 = jnew(jcid_TouchScreenTypesFactory, jsize_TouchScreenTypesFactory);
+    TouchScreenTypesFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun TouchScreenTypesFactory__s_getInstance_0() -> i64 {
+    TouchScreenTypesFactory__clinit();
+    return TouchScreenTypesFactory__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_8141fee6aec6: i64 = 0;
+static jls_cdee3ab67ab8: i64 = 0;
+static jls_24817862767e: i64 = 0;
+static jls_c89ea8149539: i64 = 0;
+

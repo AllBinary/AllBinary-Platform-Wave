@@ -1,0 +1,115 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage admin.tags
+// jclass ParentInventoryTagHelper extends Object
+static ParentInventoryTagHelper__sinit: i64 = 0;
+static ParentInventoryTagHelper__sv_instance: i64 = 0;
+fun ParentInventoryTagHelper__sget_instance() -> i64 {
+    ParentInventoryTagHelper__clinit();
+    return ParentInventoryTagHelper__sv_instance;
+    return 0;
+}
+fun ParentInventoryTagHelper__sset_instance(v: i64) -> i64 {
+    ParentInventoryTagHelper__clinit();
+    ParentInventoryTagHelper__sv_instance = v;
+    return v;
+    return 0;
+}
+fun ParentInventoryTagHelper__clinit() -> i64 {
+    if ((ParentInventoryTagHelper__sinit != 0)) {
+        return 0;
+    }
+    ParentInventoryTagHelper__sinit = 1;
+    Object__clinit();
+    ParentInventoryTagHelper__sv_instance = ParentInventoryTagHelper__new_0();
+    return 0;
+    return 0;
+}
+fun ParentInventoryTagHelper__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun ParentInventoryTagHelper__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return ParentInventoryTagHelper__initFields(this);
+    return 0;
+}
+fun ParentInventoryTagHelper__new_0() -> i64 {
+    ParentInventoryTagHelper__clinit();
+    var this: i64 = jnew(jcid_ParentInventoryTagHelper, jsize_ParentInventoryTagHelper);
+    ParentInventoryTagHelper__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun ParentInventoryTagHelper__s_getInstance_0() -> i64 {
+    ParentInventoryTagHelper__clinit();
+    return ParentInventoryTagHelper__sget_instance();
+    return 0;
+    return 0;
+}
+fun ParentInventoryTagHelper__m_isValid_2__pOO(this: i64, p_tagClass: i64, p_parentTag: i64) -> i64 {
+    var l_tagClass: i64 = p_tagClass;
+    var l_parentTag: i64 = p_parentTag;
+    if (jt(jb((l_parentTag == 0)))) {
+        jthrow(Exception__new_1(jr_literal(&jls_7ee31d133529, ("Must have parent tag." as ptr<u8>), 21)));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    } else if (jt(jnot((jb(jisa(jclass(l_parentTag), jcid_HelperTag)))))) {
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_af9b1bbfa597, ("Must have at least a " as ptr<u8>), 21));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_b9056d120c3c, ("tags.HelperTag" as ptr<u8>), 14));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_94d40228c1a8, (" as parent" as ptr<u8>), 10));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_26c1f785ded2, ("and not: " as ptr<u8>), 9));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_parentTag));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+}
+static jls_7ee31d133529: i64 = 0;
+static jls_af9b1bbfa597: i64 = 0;
+static jls_b9056d120c3c: i64 = 0;
+static jls_94d40228c1a8: i64 = 0;
+static jls_26c1f785ded2: i64 = 0;
+

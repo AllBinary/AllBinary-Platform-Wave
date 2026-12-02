@@ -1,0 +1,81 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.transform.template
+// jclass XslData extends Object
+// jfield XslData NAME ROOT_IMPORT_URI
+static XslData__sinit: i64 = 0;
+static XslData__sv_instance: i64 = 0;
+fun XslData__sget_instance() -> i64 {
+    XslData__clinit();
+    return XslData__sv_instance;
+    return 0;
+}
+fun XslData__sset_instance(v: i64) -> i64 {
+    XslData__clinit();
+    XslData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun XslData__clinit() -> i64 {
+    if ((XslData__sinit != 0)) {
+        return 0;
+    }
+    XslData__sinit = 1;
+    Object__clinit();
+    XslData__sv_instance = XslData__new_0();
+    return 0;
+    return 0;
+}
+fun XslData__initFields(this: i64) -> i64 {
+    XslData__uset_NAME(this, jr_literal(&jls_6fd64ff87000, ("XSL_NAME" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    XslData__uset_ROOT_IMPORT_URI(this, jr_literal(&jls_adb050a5d0bd, ("ROOT_IMPORT_URI" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun XslData__s_getInstance_0() -> i64 {
+    XslData__clinit();
+    return XslData__sget_instance();
+    return 0;
+    return 0;
+}
+fun XslData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    XslData__initFields(this);
+    return 0;
+    return 0;
+}
+fun XslData__new_0() -> i64 {
+    XslData__clinit();
+    var this: i64 = jnew(jcid_XslData, jsize_XslData);
+    XslData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_6fd64ff87000: i64 = 0;
+static jls_adb050a5d0bd: i64 = 0;
+

@@ -1,0 +1,241 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.installer
+// jclass InitializeCloud extends Object
+// jfield InitializeCloud logUtil
+static InitializeCloud__sinit: i64 = 0;
+static InitializeCloud__sv_CLOUD: i64 = 0;
+fun InitializeCloud__sget_CLOUD() -> i64 {
+    InitializeCloud__clinit();
+    return InitializeCloud__sv_CLOUD;
+    return 0;
+}
+fun InitializeCloud__sset_CLOUD(v: i64) -> i64 {
+    InitializeCloud__clinit();
+    InitializeCloud__sv_CLOUD = v;
+    return v;
+    return 0;
+}
+static InitializeCloud__sv_CLOUD_UPDATE: i64 = 0;
+fun InitializeCloud__sget_CLOUD_UPDATE() -> i64 {
+    InitializeCloud__clinit();
+    return InitializeCloud__sv_CLOUD_UPDATE;
+    return 0;
+}
+fun InitializeCloud__sset_CLOUD_UPDATE(v: i64) -> i64 {
+    InitializeCloud__clinit();
+    InitializeCloud__sv_CLOUD_UPDATE = v;
+    return v;
+    return 0;
+}
+fun InitializeCloud__clinit() -> i64 {
+    if ((InitializeCloud__sinit != 0)) {
+        return 0;
+    }
+    InitializeCloud__sinit = 1;
+    Object__clinit();
+    InitializeCloud__sv_CLOUD = jr_literal(&jls_c8aa95d2afb1, ("cloud/" as ptr<u8>), 6);
+    InitializeCloud__sv_CLOUD_UPDATE = jr_literal(&jls_5114e74175d6, ("cloudupdate/" as ptr<u8>), 12);
+    return 0;
+    return 0;
+}
+fun InitializeCloud__initFields(this: i64) -> i64 {
+    InitializeCloud__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun InitializeCloud__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InitializeCloud__initFields(this);
+    return 0;
+    return 0;
+}
+fun InitializeCloud__new_0() -> i64 {
+    InitializeCloud__clinit();
+    var this: i64 = jnew(jcid_InitializeCloud, jsize_InitializeCloud);
+    InitializeCloud__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun InitializeCloud__m_initialize_5__pSZZII(this: i64, p_cloud: i64, p_overwriteNewer: i64, p_overwriteAll: i64, p_current: i64, p_total: i64) -> i64 {
+    var l_cloud: i64 = p_cloud;
+    var l_overwriteNewer: i64 = p_overwriteNewer;
+    var l_overwriteAll: i64 = p_overwriteAll;
+    var l_current: i64 = p_current;
+    var l_total: i64 = p_total;
+    while (true) {
+        if (jt(jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_literal(&jls_e3b75cb84f0d, ("com.vobject.appengine.java.io" as ptr<u8>), 29)))) {
+            var l_stringBuffer: i64 = StringMaker__new_0();
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, l_cloud);
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jgetf_DATA_PATH(PATH_GLOBALS__s_getInstance_0()));
+            if ((jexc != 0)) {
+                break;
+            }
+            var l_path: i64 = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
+            if ((jexc != 0)) {
+                break;
+            }
+            var l_realPath: i64 = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+            if ((jexc != 0)) {
+                break;
+            }
+            var l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO(l_path);
+            if ((jexc != 0)) {
+                break;
+            }
+            var l_fileBasicArrayList: i64 = jm_search_2__hOZ(Directory__s_getInstance_0(), l_file, 1);
+            if ((jexc != 0)) {
+                break;
+            }
+            var l_size: i64 = jm_size_0(l_fileBasicArrayList);
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_d653aba0e952, ("Searched: " as ptr<u8>), 10));
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_toFileSystemString_0(l_path));
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_32f63f24d50d, (" BasicArrayList: " as ptr<u8>), 17));
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_appendint_1__hI(l_stringBuffer, l_size);
+            if ((jexc != 0)) {
+                break;
+            }
+            var l_portion: i64 = ji((jidiv(l_size, l_total) + 1));
+            var l_start: i64 = ji((l_portion * l_current));
+            var l_end: i64 = ji((l_start + l_portion));
+            if (jt(jb((l_end > l_size)))) {
+                l_end = l_size;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_2d933ea8aec4, (" Section: " as ptr<u8>), 10));
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_appendint_1__hI(l_stringBuffer, l_start);
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_d68f1bc309cb, (" - " as ptr<u8>), 3));
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_appendint_1__hI(l_stringBuffer, l_end);
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_putF_3__hSOS(InitializeCloud__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(&jls_07f75e346630, ("initialize()" as ptr<u8>), 12));
+            if ((jexc != 0)) {
+                break;
+            }
+            var l_nextFile: i64 = 0;
+            if (true) {
+                var l_index: i64 = l_start;
+                var jfirst_N71550: bool = true;
+                while (true) {
+                    if ((!jfirst_N71550)) {
+                        l_index = ji((l_index + 1));
+                    }
+                    jfirst_N71550 = false;
+                    if ((!jt(jb((l_index < l_end))))) {
+                        break;
+                    }
+                    l_nextFile = jm_get_1__hI(l_fileBasicArrayList, l_index);
+                    if ((jexc != 0)) {
+                        break;
+                    }
+                    if (jt(jm_isDirectory_0(l_nextFile))) {
+                    } else {
+                        jm_copyToCloud_6__hOOOSZZ(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll);
+                        if ((jexc != 0)) {
+                            break;
+                        }
+                    }
+                }
+            }
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_putF_3__hSOS(InitializeCloud__uget_logUtil(this), jr_literal(&jls_aa414063ccce, ("Copied Files To Cloud" as ptr<u8>), 21), this, jr_literal(&jls_07f75e346630, ("initialize()" as ptr<u8>), 12));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        return 1;
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(InitializeCloud__uget_logUtil(this), jr_literal(&jls_cf485a0cb452, ("Unable to copy installer files into cloud" as ptr<u8>), 41), this, jr_literal(&jls_07f75e346630, ("initialize()" as ptr<u8>), 12), l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        return 0;
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+static jls_c8aa95d2afb1: i64 = 0;
+static jls_5114e74175d6: i64 = 0;
+static jls_e3b75cb84f0d: i64 = 0;
+static jls_d653aba0e952: i64 = 0;
+static jls_32f63f24d50d: i64 = 0;
+static jls_2d933ea8aec4: i64 = 0;
+static jls_d68f1bc309cb: i64 = 0;
+static jls_07f75e346630: i64 = 0;
+static jls_aa414063ccce: i64 = 0;
+static jls_cf485a0cb452: i64 = 0;
+

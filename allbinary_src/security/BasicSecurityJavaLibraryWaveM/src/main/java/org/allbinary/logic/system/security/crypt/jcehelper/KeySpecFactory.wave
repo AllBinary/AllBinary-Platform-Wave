@@ -1,0 +1,128 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.system.security.crypt.jcehelper
+// jclass KeySpecFactory extends Object
+// jfield KeySpecFactory DES DESEDE BLOWFISH
+static KeySpecFactory__sinit: i64 = 0;
+static KeySpecFactory__sv_instance: i64 = 0;
+fun KeySpecFactory__sget_instance() -> i64 {
+    KeySpecFactory__clinit();
+    return KeySpecFactory__sv_instance;
+    return 0;
+}
+fun KeySpecFactory__sset_instance(v: i64) -> i64 {
+    KeySpecFactory__clinit();
+    KeySpecFactory__sv_instance = v;
+    return v;
+    return 0;
+}
+fun KeySpecFactory__clinit() -> i64 {
+    if ((KeySpecFactory__sinit != 0)) {
+        return 0;
+    }
+    KeySpecFactory__sinit = 1;
+    Object__clinit();
+    KeySpecFactory__sv_instance = KeySpecFactory__new_0();
+    return 0;
+    return 0;
+}
+fun KeySpecFactory__initFields(this: i64) -> i64 {
+    KeySpecFactory__uset_DES(this, jr_literal(&jls_1d9223a08de2, ("DES" as ptr<u8>), 3));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    KeySpecFactory__uset_DESEDE(this, jr_literal(&jls_27e7e3b15a3f, ("DESede" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    KeySpecFactory__uset_BLOWFISH(this, jr_literal(&jls_65cfc30e6d54, ("Blowfish" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun KeySpecFactory__s_getInstance_0() -> i64 {
+    KeySpecFactory__clinit();
+    return KeySpecFactory__sget_instance();
+    return 0;
+    return 0;
+}
+fun KeySpecFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    KeySpecFactory__initFields(this);
+    return 0;
+    return 0;
+}
+fun KeySpecFactory__new_0() -> i64 {
+    KeySpecFactory__clinit();
+    var this: i64 = jnew(jcid_KeySpecFactory, jsize_KeySpecFactory);
+    KeySpecFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun KeySpecFactory__m_getInstance_2__pSA(this: i64, p_algorithm: i64, p_keyData: i64) -> i64 {
+    var l_algorithm: i64 = p_algorithm;
+    var l_keyData: i64 = p_keyData;
+    while (true) {
+        var l_tsUtil: i64 = TsUtil__s_getInstance_0();
+        if ((jexc != 0)) {
+            break;
+        }
+        if (jt(jb((jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DES(this)) == 0)))) {
+            return DESKeySpec__new_1(l_keyData);
+        } else if (jt(jb((jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DESEDE(this)) == 0)))) {
+            return DESedeKeySpec__new_1(l_keyData);
+        } else {
+            jthrow(RuntimeException__new_0());
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            return 0;
+        }
+        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jthrow(RuntimeException__new_0());
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+static jls_1d9223a08de2: i64 = 0;
+static jls_27e7e3b15a3f: i64 = 0;
+static jls_65cfc30e6d54: i64 = 0;
+

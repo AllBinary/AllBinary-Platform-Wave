@@ -1,0 +1,176 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage views.admin.inventory.download
+// jclass EditValidationView extends DownloadableInventoryItemView implements ValidationComponentInterface
+// jfield EditValidationView downloadItemId
+static EditValidationView__sinit: i64 = 0;
+fun EditValidationView__clinit() -> i64 {
+    if ((EditValidationView__sinit != 0)) {
+        return 0;
+    }
+    EditValidationView__sinit = 1;
+    DownloadableInventoryItemView__clinit();
+    return 0;
+    return 0;
+}
+fun EditValidationView__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun EditValidationView__init_1(this: i64, p_transformInfoInterface: i64) -> i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    DownloadableInventoryItemView__init_2(this, l_transformInfoInterface, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    EditValidationView__initFields(this);
+    jm_getFormData_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun EditValidationView__new_1(p_transformInfoInterface: i64) -> i64 {
+    EditValidationView__clinit();
+    var this: i64 = jnew(jcid_EditValidationView, jsize_EditValidationView);
+    EditValidationView__init_1(this, p_transformInfoInterface);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun EditValidationView__m_getFormData_0(this: i64) -> i64 {
+    var l_hashMap: i64 = jm_toHashMap_0(RequestParams__new_1(EditValidationView__uget_request(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if (jt(jb((l_hashMap == 0)))) {
+        jthrow(Exception__new_1(jr_literal(&jls_7b97cd0154d4, ("No Request Params Found" as ptr<u8>), 23)));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    EditValidationView__uset_id(this, jm_get_1__hS(l_hashMap, jgetf_ID(EditValidationView__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    EditValidationView__uset_downloadItemId(this, jm_get_1__hS(l_hashMap, DownloadItemData__sget_ID()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun EditValidationView__m_isValid_0(this: i64) -> i64 {
+    if (jt(jb((jt(jb((EditValidationView__uget_id(this) == 0))) || jt(jnot(jm_isNumber_1__hU(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this)))))))) {
+        return 0;
+    }
+    EditValidationView__uset_itemInterface(this, jm_getItem_1__hU(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if (jt(jb((EditValidationView__uget_itemInterface(this) == 0)))) {
+        return 0;
+    }
+    var l_downloadable: i64 = Integer__s_parseInt_1__hS(jm_getDownloads_0(EditValidationView__uget_itemInterface(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if (jt(jb((l_downloadable != 0)))) {
+        var l_downloadItemsEntity: i64 = jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0());
+        if ((jexc != 0)) {
+            return 0;
+        }
+        var l_vector: i64 = jm_getForItem_2__hUS(l_downloadItemsEntity, EditValidationView__uget_id(this), EditValidationView__uget_downloadItemId(this));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        if (jt(jb((jm_size_0(l_vector) != 1)))) {
+            return 0;
+        }
+        EditValidationView__uset_downloadableItem(this, jm_get_1__hI(l_vector, 0));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    } else {
+        return 0;
+    }
+    return 1;
+    return 0;
+    return 0;
+}
+fun EditValidationView__m_toValidationInfoDoc_0(this: i64) -> i64 {
+    return 0;
+    return 0;
+    return 0;
+}
+fun EditValidationView__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) -> i64 {
+    var l_document: i64 = p_document;
+    return 0;
+    return 0;
+    return 0;
+}
+fun EditValidationView__m_validationInfo_0(this: i64) -> i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if (jt(jb((jt(jb((EditValidationView__uget_id(this) == 0))) || jt(jnot(jm_isNumber_1__hU(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this)))))))) {
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_fab8ad5d8fe1, ("Id is not valid.<br />" as ptr<u8>), 22));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    if (jt(jb((jm_getItem_1__hU(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this)) == 0)))) {
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_f80a49d30d50, ("Item does not exist.<br />" as ptr<u8>), 26));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    var l_downloadable: i64 = Integer__s_parseInt_1__hS(jm_getDownloads_0(EditValidationView__uget_itemInterface(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if (jt(jb((l_downloadable != 0)))) {
+        if (jt(jb((EditValidationView__uget_downloadableItem(this) == 0)))) {
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_5ded9ed94c29, ("DownloadableItem does not exist for item.<br />" as ptr<u8>), 47));
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+    } else {
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_d801f0da8a74, ("Item should not have DownloadableItem.<br />" as ptr<u8>), 44));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+}
+fun EditValidationView__m_getTransformInfoInterface_0(this: i64) -> i64 {
+    return DownloadableInventoryItemView__m_getTransformInfoInterface_0(this);
+    return 0;
+    return 0;
+}
+static jls_7b97cd0154d4: i64 = 0;
+static jls_fab8ad5d8fe1: i64 = 0;
+static jls_f80a49d30d50: i64 = 0;
+static jls_5ded9ed94c29: i64 = 0;
+static jls_d801f0da8a74: i64 = 0;
+

@@ -1,0 +1,85 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game
+// jclass PlayerTypesFactory extends Object
+// jfield PlayerTypesFactory PLAYER_TYPE_ONE PLAYER_TYPE_TWO PLAYER_TYPE_THREE
+static PlayerTypesFactory__sinit: i64 = 0;
+static PlayerTypesFactory__sv_SINGLETON: i64 = 0;
+fun PlayerTypesFactory__sget_SINGLETON() -> i64 {
+    PlayerTypesFactory__clinit();
+    return PlayerTypesFactory__sv_SINGLETON;
+    return 0;
+}
+fun PlayerTypesFactory__sset_SINGLETON(v: i64) -> i64 {
+    PlayerTypesFactory__clinit();
+    PlayerTypesFactory__sv_SINGLETON = v;
+    return v;
+    return 0;
+}
+fun PlayerTypesFactory__clinit() -> i64 {
+    if ((PlayerTypesFactory__sinit != 0)) {
+        return 0;
+    }
+    PlayerTypesFactory__sinit = 1;
+    Object__clinit();
+    PlayerTypesFactory__sv_SINGLETON = PlayerTypesFactory__new_0();
+    return 0;
+    return 0;
+}
+fun PlayerTypesFactory__initFields(this: i64) -> i64 {
+    PlayerTypesFactory__uset_PLAYER_TYPE_ONE(this, PlayerType__new_2(jr_literal(&jls_deeb8c1e0b95, ("Player Type One" as ptr<u8>), 15), 0));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PlayerTypesFactory__uset_PLAYER_TYPE_TWO(this, PlayerType__new_2(jr_literal(&jls_7f249b0dd90f, ("Player Type Two" as ptr<u8>), 15), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PlayerTypesFactory__uset_PLAYER_TYPE_THREE(this, PlayerType__new_2(jr_literal(&jls_828feb68d48d, ("Player Type Three" as ptr<u8>), 17), 2));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun PlayerTypesFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return PlayerTypesFactory__initFields(this);
+    return 0;
+}
+fun PlayerTypesFactory__new_0() -> i64 {
+    PlayerTypesFactory__clinit();
+    var this: i64 = jnew(jcid_PlayerTypesFactory, jsize_PlayerTypesFactory);
+    PlayerTypesFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun PlayerTypesFactory__s_getInstance_0() -> i64 {
+    PlayerTypesFactory__clinit();
+    return PlayerTypesFactory__sget_SINGLETON();
+    return 0;
+    return 0;
+}
+static jls_deeb8c1e0b95: i64 = 0;
+static jls_7f249b0dd90f: i64 = 0;
+static jls_828feb68d48d: i64 = 0;
+

@@ -1,0 +1,521 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.log
+// jclass FileLog extends Object
+static FileLog__sinit: i64 = 0;
+static FileLog__sv_stringUtil: i64 = 0;
+fun FileLog__sget_stringUtil() -> i64 {
+    FileLog__clinit();
+    return FileLog__sv_stringUtil;
+    return 0;
+}
+fun FileLog__sset_stringUtil(v: i64) -> i64 {
+    FileLog__clinit();
+    FileLog__sv_stringUtil = v;
+    return v;
+    return 0;
+}
+static FileLog__sv_logLength: i64 = 0;
+fun FileLog__sget_logLength() -> i64 {
+    FileLog__clinit();
+    return FileLog__sv_logLength;
+    return 0;
+}
+fun FileLog__sset_logLength(v: i64) -> i64 {
+    FileLog__clinit();
+    FileLog__sv_logLength = v;
+    return v;
+    return 0;
+}
+static FileLog__sv_logPath: i64 = 0;
+fun FileLog__sget_logPath() -> i64 {
+    FileLog__clinit();
+    return FileLog__sv_logPath;
+    return 0;
+}
+fun FileLog__sset_logPath(v: i64) -> i64 {
+    FileLog__clinit();
+    FileLog__sv_logPath = v;
+    return v;
+    return 0;
+}
+static FileLog__sv_extension: i64 = 0;
+fun FileLog__sget_extension() -> i64 {
+    FileLog__clinit();
+    return FileLog__sv_extension;
+    return 0;
+}
+fun FileLog__sset_extension(v: i64) -> i64 {
+    FileLog__clinit();
+    FileLog__sv_extension = v;
+    return v;
+    return 0;
+}
+static FileLog__sv_fileName: i64 = 0;
+fun FileLog__sget_fileName() -> i64 {
+    FileLog__clinit();
+    return FileLog__sv_fileName;
+    return 0;
+}
+fun FileLog__sset_fileName(v: i64) -> i64 {
+    FileLog__clinit();
+    FileLog__sv_fileName = v;
+    return v;
+    return 0;
+}
+static FileLog__sv_backupFileName: i64 = 0;
+fun FileLog__sget_backupFileName() -> i64 {
+    FileLog__clinit();
+    return FileLog__sv_backupFileName;
+    return 0;
+}
+fun FileLog__sset_backupFileName(v: i64) -> i64 {
+    FileLog__clinit();
+    FileLog__sv_backupFileName = v;
+    return v;
+    return 0;
+}
+static FileLog__sv_ORG_ALLBINARY: i64 = 0;
+fun FileLog__sget_ORG_ALLBINARY() -> i64 {
+    FileLog__clinit();
+    return FileLog__sv_ORG_ALLBINARY;
+    return 0;
+}
+fun FileLog__sset_ORG_ALLBINARY(v: i64) -> i64 {
+    FileLog__clinit();
+    FileLog__sv_ORG_ALLBINARY = v;
+    return v;
+    return 0;
+}
+static FileLog__sv_firstTime: i64 = 0;
+fun FileLog__sget_firstTime() -> i64 {
+    FileLog__clinit();
+    return FileLog__sv_firstTime;
+    return 0;
+}
+fun FileLog__sset_firstTime(v: i64) -> i64 {
+    FileLog__clinit();
+    FileLog__sv_firstTime = v;
+    return v;
+    return 0;
+}
+static FileLog__sv_logFile: i64 = 0;
+fun FileLog__sget_logFile() -> i64 {
+    FileLog__clinit();
+    return FileLog__sv_logFile;
+    return 0;
+}
+fun FileLog__sset_logFile(v: i64) -> i64 {
+    FileLog__clinit();
+    FileLog__sv_logFile = v;
+    return v;
+    return 0;
+}
+static FileLog__sv_logFileBak: i64 = 0;
+fun FileLog__sget_logFileBak() -> i64 {
+    FileLog__clinit();
+    return FileLog__sv_logFileBak;
+    return 0;
+}
+fun FileLog__sset_logFileBak(v: i64) -> i64 {
+    FileLog__clinit();
+    FileLog__sv_logFileBak = v;
+    return v;
+    return 0;
+}
+static FileLog__sv_fileOut: i64 = 0;
+fun FileLog__sget_fileOut() -> i64 {
+    FileLog__clinit();
+    return FileLog__sv_fileOut;
+    return 0;
+}
+fun FileLog__sset_fileOut(v: i64) -> i64 {
+    FileLog__clinit();
+    FileLog__sv_fileOut = v;
+    return v;
+    return 0;
+}
+static FileLog__sv_backupIndex: i64 = 0;
+fun FileLog__sget_backupIndex() -> i64 {
+    FileLog__clinit();
+    return FileLog__sv_backupIndex;
+    return 0;
+}
+fun FileLog__sset_backupIndex(v: i64) -> i64 {
+    FileLog__clinit();
+    FileLog__sv_backupIndex = v;
+    return v;
+    return 0;
+}
+fun FileLog__clinit() -> i64 {
+    if ((FileLog__sinit != 0)) {
+        return 0;
+    }
+    FileLog__sinit = 1;
+    Object__clinit();
+    FileLog__sv_stringUtil = StringUtil__s_getInstance_0();
+    FileLog__sv_logLength = 33000000;
+    FileLog__sv_logPath = jr_literal(&jls_175238e6ba79, ("g:\\log\\" as ptr<u8>), 7);
+    FileLog__sv_extension = jr_newString1(jr_literal(&jls_16f5a0319709, ("dat" as ptr<u8>), 3));
+    FileLog__sv_fileName = jr_newString1(jr_concat(jr_literal(&jls_c112ede456c7, ("log." as ptr<u8>), 4), FileLog__sget_extension()));
+    FileLog__sv_backupFileName = jm_concat_1__hS(FileLog__sget_fileName(), jr_literal(&jls_d2b9e568505a, (".bak" as ptr<u8>), 4));
+    FileLog__sv_ORG_ALLBINARY = jr_literal(&jls_4a8ff0fe0021, ("org.allbinary: " as ptr<u8>), 15);
+    FileLog__sv_firstTime = 1;
+    FileLog__sv_logFile = File__new_2(FileLog__sget_logPath(), FileLog__sget_fileName());
+    return 0;
+    return 0;
+}
+fun FileLog__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun FileLog__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    FileLog__initFields(this);
+    return 0;
+    return 0;
+}
+fun FileLog__new_0() -> i64 {
+    FileLog__clinit();
+    var this: i64 = jnew(jcid_FileLog, jsize_FileLog);
+    FileLog__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun FileLog__s_createLogFile_0() -> i64 {
+    FileLog__clinit();
+    while (true) {
+        FileLog__sset_logFile(File__new_2(FileLog__uget_logPath(0), FileLog__uget_fileName(0)));
+        if ((jexc != 0)) {
+            break;
+        }
+        if (jt(jnot(FileLog__sget_firstTime()))) {
+            FileLog__sset_fileOut(BufferedWriter__new_1(FileWriter__new_1(FileLog__uget_logFile(0))));
+            if ((jexc != 0)) {
+                break;
+            }
+        } else {
+            FileLog__sset_firstTime(0);
+            var l_raFile: i64 = RandomAccessFile__new_2(FileLog__uget_logFile(0), jr_literal(&jls_70c0afbd2ff9, ("rw" as ptr<u8>), 2));
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_seek_1__hI(l_raFile, jm_length_0(l_raFile));
+            if ((jexc != 0)) {
+                break;
+            }
+            FileLog__sset_fileOut(BufferedWriter__new_1(FileWriter__new_1(jm_getFD_0(l_raFile))));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        var l_canWrite: i64 = jm_canWrite_0(FileLog__sget_logFile());
+        if ((jexc != 0)) {
+            break;
+        }
+        return l_canWrite;
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jr_println(jr_concat(jr_literal(&jls_4c6a879947b6, ("Error Creating Log: " as ptr<u8>), 20), jr_strOf(l_e)));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        return 0;
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun FileLog__s_createLogFileBackup_0() -> i64 {
+    FileLog__clinit();
+    while (true) {
+        var l_stringMaker: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            break;
+        }
+        FileLog__sset_logFileBak(File__new_2(FileLog__uget_logPath(0), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(l_stringMaker, FileLog__uget_backupFileName(0)), jgetf_PERIOD(CommonSeps__s_getInstance_0())), FileLog__uget_backupIndex(0)))));
+        if ((jexc != 0)) {
+            break;
+        }
+        while (jt(jm_isFile_0(FileLog__sget_logFileBak()))) {
+            FileLog__sset_backupIndex(ji((FileLog__sget_backupIndex() + 1)));
+            jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
+            if ((jexc != 0)) {
+                break;
+            }
+            FileLog__sset_logFileBak(File__new_2(FileLog__uget_logPath(0), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(l_stringMaker, FileLog__uget_backupFileName(0)), jgetf_PERIOD(CommonSeps__s_getInstance_0())), FileLog__uget_backupIndex(0)))));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if ((jexc != 0)) {
+            break;
+        }
+        var l_line: i64 = jr_literal(&jls_44b9374880d5, ("" as ptr<u8>), 0);
+        if ((jexc != 0)) {
+            break;
+        }
+        var l_tmpOut: i64 = BufferedWriter__new_1(FileWriter__new_1(FileLog__uget_logFileBak(0)));
+        if ((jexc != 0)) {
+            break;
+        }
+        var l_tmpIn: i64 = BufferedReader__new_1(FileReader__new_1(FileLog__uget_logFile(0)));
+        if ((jexc != 0)) {
+            break;
+        }
+        while (jt(jm_ready_0(l_tmpIn))) {
+            l_line = jm_readLine_0(l_tmpIn);
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_write_3__hSII(l_tmpOut, l_line, 0, jm_length_0(l_line));
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_newLine_0(l_tmpOut);
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if ((jexc != 0)) {
+            break;
+        }
+        jm_flush_0(l_tmpOut);
+        if ((jexc != 0)) {
+            break;
+        }
+        jm_close_0(l_tmpOut);
+        if ((jexc != 0)) {
+            break;
+        }
+        jm_close_0(l_tmpIn);
+        if ((jexc != 0)) {
+            break;
+        }
+        jm_delete_0(FileLog__sget_logFile());
+        if ((jexc != 0)) {
+            break;
+        }
+        return 1;
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jr_println(jr_concat(jr_literal(&jls_c9aa3e3f9dba, ("Error Creating Backup: " as ptr<u8>), 23), jr_strOf(l_e)));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        return 0;
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun FileLog__s_put_3__pSOS(p_specialMessage: i64, p_anyType: i64, p_functionName: i64) -> i64 {
+    FileLog__clinit();
+    var l_specialMessage: i64 = p_specialMessage;
+    var l_anyType: i64 = p_anyType;
+    var l_functionName: i64 = p_functionName;
+    return FileLog__s_put_4__hSOSN(l_specialMessage, l_anyType, l_functionName, 0);
+    return 0;
+    return 0;
+}
+fun FileLog__s_put_4__pSOSO(p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) -> i64 {
+    FileLog__clinit();
+    var l_specialMessage: i64 = p_specialMessage;
+    var l_anyType: i64 = p_anyType;
+    var l_functionName: i64 = p_functionName;
+    var l_exception: i64 = p_exception;
+    while (true) {
+        if (jt(jb((FileLog__sget_firstTime() == 1)))) {
+            FileLog__s_createLogFileBackup_0();
+            if ((jexc != 0)) {
+                break;
+            }
+            if (jt(jb((FileLog__s_createLogFile_0() == 0)))) {
+                return jr_newString1(jr_literal(&jls_e691aba4a12c, ("Log File Creation Error" as ptr<u8>), 23));
+            }
+        }
+        var l_length: i64 = jm_length_0(FileLog__sget_logFile());
+        if ((jexc != 0)) {
+            break;
+        }
+        if (jt(jb((l_length > FileLog__sget_logLength())))) {
+            if (jt(jb((jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb((FileLog__s_createLogFile_0() == 0))))))) {
+                return jr_newString1(jr_literal(&jls_eb316f95ba2d, ("Couldn't Create a Backup file" as ptr<u8>), 29));
+            }
+        }
+        var l_className: i64 = jr_newString1(jgetf_NULL_STRING(FileLog__uget_stringUtil(0)));
+        if ((jexc != 0)) {
+            break;
+        }
+        if (jt(jb((l_functionName == 0)))) {
+            l_functionName = jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil()));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((l_specialMessage == 0)))) {
+            l_specialMessage = jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil()));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jr_classNameOf(l_anyType) != 0)))) {
+            l_className = jr_newString1(jr_classNameOf(l_anyType));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        var l_message: i64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+        if ((jexc != 0)) {
+            break;
+        }
+        jm_write_3__hSII(FileLog__sget_fileOut(), l_message, 0, jm_length_0(l_message));
+        if ((jexc != 0)) {
+            break;
+        }
+        jm_newLine_0(FileLog__sget_fileOut());
+        if ((jexc != 0)) {
+            break;
+        }
+        jm_flush_0(FileLog__sget_fileOut());
+        if ((jexc != 0)) {
+            break;
+        }
+        return jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message));
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        return jr_newString1(jr_concat(jr_literal(&jls_d39a5369e62e, ("Error: " as ptr<u8>), 7), jr_strOf(l_e)));
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun FileLog__s_put_3__pSSS(p_specialMessage: i64, p_className: i64, p_functionName: i64) -> i64 {
+    FileLog__clinit();
+    var l_specialMessage: i64 = p_specialMessage;
+    var l_className: i64 = p_className;
+    var l_functionName: i64 = p_functionName;
+    return FileLog__s_put_4__hSSSN(l_specialMessage, l_className, l_functionName, 0);
+    return 0;
+    return 0;
+}
+fun FileLog__s_put_4__pSSSO(p_specialMessage: i64, p_className: i64, p_functionName: i64, p_exception: i64) -> i64 {
+    FileLog__clinit();
+    var l_specialMessage: i64 = p_specialMessage;
+    var l_className: i64 = p_className;
+    var l_functionName: i64 = p_functionName;
+    var l_exception: i64 = p_exception;
+    while (true) {
+        if (jt(jb((FileLog__sget_firstTime() == 1)))) {
+            FileLog__s_createLogFileBackup_0();
+            if ((jexc != 0)) {
+                break;
+            }
+            if (jt(jb((FileLog__s_createLogFile_0() == 0)))) {
+                return jr_newString1(jr_literal(&jls_e691aba4a12c, ("Log File Creation Error" as ptr<u8>), 23));
+            }
+        }
+        var l_length: i64 = jm_length_0(FileLog__sget_logFile());
+        if ((jexc != 0)) {
+            break;
+        }
+        if (jt(jb((l_length > FileLog__sget_logLength())))) {
+            if (jt(jb((jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb((FileLog__s_createLogFile_0() == 0))))))) {
+                return jr_newString1(jr_literal(&jls_eb316f95ba2d, ("Couldn't Create a Backup file" as ptr<u8>), 29));
+            }
+        }
+        if (jt(jb((l_functionName == 0)))) {
+            l_functionName = jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil()));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((l_specialMessage == 0)))) {
+            l_specialMessage = jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil()));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        var l_message: i64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+        if ((jexc != 0)) {
+            break;
+        }
+        jm_write_3__hSII(FileLog__sget_fileOut(), l_message, 0, jm_length_0(l_message));
+        if ((jexc != 0)) {
+            break;
+        }
+        jm_newLine_0(FileLog__sget_fileOut());
+        if ((jexc != 0)) {
+            break;
+        }
+        jm_flush_0(FileLog__sget_fileOut());
+        if ((jexc != 0)) {
+            break;
+        }
+        return jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message));
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        return jr_newString1(jr_concat(jr_literal(&jls_d39a5369e62e, ("Error: " as ptr<u8>), 7), jr_strOf(l_e)));
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun FileLog__s_getFilePath_0() -> i64 {
+    FileLog__clinit();
+    return jr_concat(FileLog__sget_logPath(), FileLog__sget_fileName());
+    return 0;
+    return 0;
+}
+static jls_175238e6ba79: i64 = 0;
+static jls_16f5a0319709: i64 = 0;
+static jls_c112ede456c7: i64 = 0;
+static jls_d2b9e568505a: i64 = 0;
+static jls_4a8ff0fe0021: i64 = 0;
+static jls_70c0afbd2ff9: i64 = 0;
+static jls_4c6a879947b6: i64 = 0;
+static jls_44b9374880d5: i64 = 0;
+static jls_c9aa3e3f9dba: i64 = 0;
+static jls_e691aba4a12c: i64 = 0;
+static jls_eb316f95ba2d: i64 = 0;
+static jls_d39a5369e62e: i64 = 0;
+

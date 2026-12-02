@@ -1,0 +1,159 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.sql
+// jclass AbSqlTable extends AbSqlBasic
+// jfield AbSqlTable logUtil tableName METHOD_CREATED_TABLE METHOD_DROP_TABLE TABLE_CREATION_SUCCESS DROPPED_SUCCESS
+static AbSqlTable__sinit: i64 = 0;
+fun AbSqlTable__clinit() -> i64 {
+    if ((AbSqlTable__sinit != 0)) {
+        return 0;
+    }
+    AbSqlTable__sinit = 1;
+    AbSqlBasic__clinit();
+    return 0;
+    return 0;
+}
+fun AbSqlTable__initFields(this: i64) -> i64 {
+    AbSqlTable__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AbSqlTable__uset_METHOD_CREATED_TABLE(this, jr_literal(&jls_f1410c64815a, ("createTable()" as ptr<u8>), 13));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AbSqlTable__uset_METHOD_DROP_TABLE(this, jr_literal(&jls_f78e5362ff77, ("dropTable()" as ptr<u8>), 11));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AbSqlTable__uset_TABLE_CREATION_SUCCESS(this, jr_literal(&jls_daf2c74a44e9, ("Table Creation Successful: " as ptr<u8>), 27));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AbSqlTable__uset_DROPPED_SUCCESS(this, jr_literal(&jls_cff10c37316e, (" Dropped Successfully" as ptr<u8>), 21));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun AbSqlTable__init_1(this: i64, p_databaseConnectionInfoInterface: i64) -> i64 {
+    var l_databaseConnectionInfoInterface: i64 = p_databaseConnectionInfoInterface;
+    AbSqlBasic__init_1(this, l_databaseConnectionInfoInterface);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AbSqlTable__initFields(this);
+    return 0;
+    return 0;
+}
+fun AbSqlTable__new_1(p_databaseConnectionInfoInterface: i64) -> i64 {
+    AbSqlTable__clinit();
+    var this: i64 = jnew(jcid_AbSqlTable, jsize_AbSqlTable);
+    AbSqlTable__init_1(this, p_databaseConnectionInfoInterface);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun AbSqlTable__m_setTableName_1__pS(this: i64, p_tableName: i64) -> i64 {
+    var l_tableName: i64 = p_tableName;
+    AbSqlTable__uset_tableName(this, l_tableName);
+    return 0;
+    return 0;
+}
+fun AbSqlTable__m_getTableName_0(this: i64) -> i64 {
+    return AbSqlTable__uget_tableName(this);
+    return 0;
+    return 0;
+}
+fun AbSqlTable__m_createTable_1__pS(this: i64, p_data: i64) -> i64 {
+    var l_data: i64 = p_data;
+    while (true) {
+        jm_executeSQLStatement_1__hS(this, l_data);
+        if ((jexc != 0)) {
+            break;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(AbSqlTable__uget_logUtil(this), jr_concat(jr_concat(jr_concat(AbSqlTable__uget_TABLE_CREATION_SUCCESS(this), AbSqlTable__uget_tableName(this)), jr_literal(&jls_9b669abcadb0, (" with statement: " as ptr<u8>), 17)), l_data), this, AbSqlTable__uget_METHOD_CREATED_TABLE(this));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        return jr_concat(AbSqlTable__uget_tableName(this), jgetf_CREATE_RETURN(AbSqlTable__uget_sqlStrings(this)));
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(AbSqlTable__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_literal(&jls_129fe76a7983, ("Table Creation Failed: " as ptr<u8>), 23), AbSqlTable__uget_tableName(this)), jr_literal(&jls_9b669abcadb0, (" with statement: " as ptr<u8>), 17)), l_data), this, AbSqlTable__uget_METHOD_CREATED_TABLE(this), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+        return jr_concat(jr_concat(jr_literal(&jls_33912e5a4969, ("Failed to Create " as ptr<u8>), 17), AbSqlTable__uget_tableName(this)), jr_literal(&jls_deee5895a94d, (" table." as ptr<u8>), 7));
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun AbSqlTable__m_dropTable_0(this: i64) -> i64 {
+    var l_sqlStatement: i64 = jr_concat(jgetf_DROP_TABLE(AbSqlTable__uget_sqlStrings(this)), AbSqlTable__uget_tableName(this));
+    while (true) {
+        jm_executeSQLStatement_1__hS(this, l_sqlStatement);
+        if ((jexc != 0)) {
+            break;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(AbSqlTable__uget_logUtil(this), jr_concat(jr_strOf(AbSqlTable__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlTable__uget_METHOD_DROP_TABLE(this));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        return jr_concat(AbSqlTable__uget_tableName(this), AbSqlTable__uget_DROPPED_SUCCESS(this));
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(AbSqlTable__uget_logUtil(this), jr_concat(jr_strOf(AbSqlTable__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlTable__uget_METHOD_DROP_TABLE(this), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+        return jr_concat(jr_concat(jr_literal(&jls_a14e72b8750d, ("Failed to Drop " as ptr<u8>), 15), AbSqlTable__uget_tableName(this)), jr_literal(&jls_deee5895a94d, (" table." as ptr<u8>), 7));
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+static jls_f1410c64815a: i64 = 0;
+static jls_f78e5362ff77: i64 = 0;
+static jls_daf2c74a44e9: i64 = 0;
+static jls_cff10c37316e: i64 = 0;
+static jls_9b669abcadb0: i64 = 0;
+static jls_129fe76a7983: i64 = 0;
+static jls_33912e5a4969: i64 = 0;
+static jls_deee5895a94d: i64 = 0;
+static jls_a14e72b8750d: i64 = 0;
+

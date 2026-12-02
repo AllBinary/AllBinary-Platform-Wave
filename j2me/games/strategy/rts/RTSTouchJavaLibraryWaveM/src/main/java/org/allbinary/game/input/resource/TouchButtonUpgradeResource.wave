@@ -1,0 +1,72 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2007 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.input.resource
+// jclass TouchButtonUpgradeResource extends TouchButtonResource
+static TouchButtonUpgradeResource__sinit: i64 = 0;
+static TouchButtonUpgradeResource__sv_instance: i64 = 0;
+fun TouchButtonUpgradeResource__sget_instance() -> i64 {
+    TouchButtonUpgradeResource__clinit();
+    return TouchButtonUpgradeResource__sv_instance;
+    return 0;
+}
+fun TouchButtonUpgradeResource__sset_instance(v: i64) -> i64 {
+    TouchButtonUpgradeResource__clinit();
+    TouchButtonUpgradeResource__sv_instance = v;
+    return v;
+    return 0;
+}
+fun TouchButtonUpgradeResource__clinit() -> i64 {
+    if ((TouchButtonUpgradeResource__sinit != 0)) {
+        return 0;
+    }
+    TouchButtonUpgradeResource__sinit = 1;
+    TouchButtonResource__clinit();
+    TouchButtonUpgradeResource__sv_instance = TouchButtonUpgradeResource__new_0();
+    return 0;
+    return 0;
+}
+fun TouchButtonUpgradeResource__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun TouchButtonUpgradeResource__s_getInstance_0() -> i64 {
+    TouchButtonUpgradeResource__clinit();
+    return TouchButtonUpgradeResource__sget_instance();
+    return 0;
+    return 0;
+}
+fun TouchButtonUpgradeResource__init_0(this: i64) -> i64 {
+    TouchButtonResource__init_2(this, jr_literal(&jls_a24fe58e2fbb, ("/touch_button_upgrade_64_by_64.png" as ptr<u8>), 34), jr_literal(&jls_fd2c3b2ecb27, ("/touch_button_upgrade_hint_64_by_64.png" as ptr<u8>), 39));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchButtonUpgradeResource__initFields(this);
+    return 0;
+    return 0;
+}
+fun TouchButtonUpgradeResource__new_0() -> i64 {
+    TouchButtonUpgradeResource__clinit();
+    var this: i64 = jnew(jcid_TouchButtonUpgradeResource, jsize_TouchButtonUpgradeResource);
+    TouchButtonUpgradeResource__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_a24fe58e2fbb: i64 = 0;
+static jls_fd2c3b2ecb27: i64 = 0;
+

@@ -1,0 +1,190 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.inventory.item.group
+// jclass BasicGroupItemData extends Object
+static BasicGroupItemData__sinit: i64 = 0;
+static BasicGroupItemData__sv_ITEM_ONE: i64 = 0;
+fun BasicGroupItemData__sget_ITEM_ONE() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_ONE;
+    return 0;
+}
+fun BasicGroupItemData__sset_ITEM_ONE(v: i64) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_ONE = v;
+    return v;
+    return 0;
+}
+static BasicGroupItemData__sv_ITEM_TWO: i64 = 0;
+fun BasicGroupItemData__sget_ITEM_TWO() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_TWO;
+    return 0;
+}
+fun BasicGroupItemData__sset_ITEM_TWO(v: i64) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_TWO = v;
+    return v;
+    return 0;
+}
+static BasicGroupItemData__sv_ITEM_THREE: i64 = 0;
+fun BasicGroupItemData__sget_ITEM_THREE() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_THREE;
+    return 0;
+}
+fun BasicGroupItemData__sset_ITEM_THREE(v: i64) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_THREE = v;
+    return v;
+    return 0;
+}
+static BasicGroupItemData__sv_ITEM_FOUR: i64 = 0;
+fun BasicGroupItemData__sget_ITEM_FOUR() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_FOUR;
+    return 0;
+}
+fun BasicGroupItemData__sset_ITEM_FOUR(v: i64) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_FOUR = v;
+    return v;
+    return 0;
+}
+static BasicGroupItemData__sv_ITEM_FIVE: i64 = 0;
+fun BasicGroupItemData__sget_ITEM_FIVE() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_FIVE;
+    return 0;
+}
+fun BasicGroupItemData__sset_ITEM_FIVE(v: i64) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_FIVE = v;
+    return v;
+    return 0;
+}
+static BasicGroupItemData__sv_ITEM_SIX: i64 = 0;
+fun BasicGroupItemData__sget_ITEM_SIX() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_SIX;
+    return 0;
+}
+fun BasicGroupItemData__sset_ITEM_SIX(v: i64) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_SIX = v;
+    return v;
+    return 0;
+}
+static BasicGroupItemData__sv_ITEM_SEVEN: i64 = 0;
+fun BasicGroupItemData__sget_ITEM_SEVEN() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_SEVEN;
+    return 0;
+}
+fun BasicGroupItemData__sset_ITEM_SEVEN(v: i64) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_SEVEN = v;
+    return v;
+    return 0;
+}
+static BasicGroupItemData__sv_ITEM_EIGHT: i64 = 0;
+fun BasicGroupItemData__sget_ITEM_EIGHT() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_EIGHT;
+    return 0;
+}
+fun BasicGroupItemData__sset_ITEM_EIGHT(v: i64) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_EIGHT = v;
+    return v;
+    return 0;
+}
+static BasicGroupItemData__sv_ITEM_NINE: i64 = 0;
+fun BasicGroupItemData__sget_ITEM_NINE() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_NINE;
+    return 0;
+}
+fun BasicGroupItemData__sset_ITEM_NINE(v: i64) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_NINE = v;
+    return v;
+    return 0;
+}
+static BasicGroupItemData__sv_ITEM_TEN: i64 = 0;
+fun BasicGroupItemData__sget_ITEM_TEN() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_TEN;
+    return 0;
+}
+fun BasicGroupItemData__sset_ITEM_TEN(v: i64) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_TEN = v;
+    return v;
+    return 0;
+}
+fun BasicGroupItemData__clinit() -> i64 {
+    if ((BasicGroupItemData__sinit != 0)) {
+        return 0;
+    }
+    BasicGroupItemData__sinit = 1;
+    Object__clinit();
+    BasicGroupItemData__sv_ITEM_ONE = jr_literal(&jls_ba289f49bdcf, ("BASICGROUPITEM_ONE" as ptr<u8>), 18);
+    BasicGroupItemData__sv_ITEM_TWO = jr_literal(&jls_c272f901315d, ("BASICGROUPITEM_TWO" as ptr<u8>), 18);
+    BasicGroupItemData__sv_ITEM_THREE = jr_literal(&jls_5e2f6b25ef28, ("BASICGROUPITEM_THREE" as ptr<u8>), 20);
+    BasicGroupItemData__sv_ITEM_FOUR = jr_literal(&jls_ba2dca966d7f, ("BASICGROUPITEM_FOUR" as ptr<u8>), 19);
+    BasicGroupItemData__sv_ITEM_FIVE = jr_literal(&jls_114bca9cb133, ("BASICGROUPITEM_FIVE" as ptr<u8>), 19);
+    BasicGroupItemData__sv_ITEM_SIX = jr_literal(&jls_f90989814811, ("BASICGROUPITEM_SIX" as ptr<u8>), 18);
+    BasicGroupItemData__sv_ITEM_SEVEN = jr_literal(&jls_c261b2ba80a3, ("BASICGROUPITEM_SEVEN" as ptr<u8>), 20);
+    BasicGroupItemData__sv_ITEM_EIGHT = jr_literal(&jls_79c7a5e10264, ("BASICGROUPITEM_EIGHT" as ptr<u8>), 20);
+    BasicGroupItemData__sv_ITEM_NINE = jr_literal(&jls_83f4a2bb6ae8, ("BASICGROUPITEM_NINE" as ptr<u8>), 19);
+    BasicGroupItemData__sv_ITEM_TEN = jr_literal(&jls_8d60c83dabad, ("BASICGROUPITEM_TEN" as ptr<u8>), 18);
+    return 0;
+    return 0;
+}
+fun BasicGroupItemData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun BasicGroupItemData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return BasicGroupItemData__initFields(this);
+    return 0;
+}
+fun BasicGroupItemData__new_0() -> i64 {
+    BasicGroupItemData__clinit();
+    var this: i64 = jnew(jcid_BasicGroupItemData, jsize_BasicGroupItemData);
+    BasicGroupItemData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_ba289f49bdcf: i64 = 0;
+static jls_c272f901315d: i64 = 0;
+static jls_5e2f6b25ef28: i64 = 0;
+static jls_ba2dca966d7f: i64 = 0;
+static jls_114bca9cb133: i64 = 0;
+static jls_f90989814811: i64 = 0;
+static jls_c261b2ba80a3: i64 = 0;
+static jls_79c7a5e10264: i64 = 0;
+static jls_83f4a2bb6ae8: i64 = 0;
+static jls_8d60c83dabad: i64 = 0;
+

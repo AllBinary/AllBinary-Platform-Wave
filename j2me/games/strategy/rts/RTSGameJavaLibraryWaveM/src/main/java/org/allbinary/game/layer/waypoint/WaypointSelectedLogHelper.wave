@@ -1,0 +1,382 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer.waypoint
+// jclass WaypointSelectedLogHelper extends WaypointLogHelper
+// jfield WaypointSelectedLogHelper logUtil commonSeps stringUtil
+static WaypointSelectedLogHelper__sinit: i64 = 0;
+static WaypointSelectedLogHelper__sv_instanceC: i64 = 0;
+fun WaypointSelectedLogHelper__sget_instanceC() -> i64 {
+    WaypointSelectedLogHelper__clinit();
+    return WaypointSelectedLogHelper__sv_instanceC;
+    return 0;
+}
+fun WaypointSelectedLogHelper__sset_instanceC(v: i64) -> i64 {
+    WaypointSelectedLogHelper__clinit();
+    WaypointSelectedLogHelper__sv_instanceC = v;
+    return v;
+    return 0;
+}
+fun WaypointSelectedLogHelper__clinit() -> i64 {
+    if ((WaypointSelectedLogHelper__sinit != 0)) {
+        return 0;
+    }
+    WaypointSelectedLogHelper__sinit = 1;
+    WaypointLogHelper__clinit();
+    WaypointSelectedLogHelper__sv_instanceC = WaypointSelectedLogHelper__new_0();
+    return 0;
+    return 0;
+}
+fun WaypointSelectedLogHelper__initFields(this: i64) -> i64 {
+    WaypointSelectedLogHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    WaypointSelectedLogHelper__uset_commonSeps(this, CommonSeps__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    WaypointSelectedLogHelper__uset_stringUtil(this, StringUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun WaypointSelectedLogHelper__init_0(this: i64) -> i64 {
+    WaypointLogHelper__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return WaypointSelectedLogHelper__initFields(this);
+    return 0;
+}
+fun WaypointSelectedLogHelper__new_0() -> i64 {
+    WaypointSelectedLogHelper__clinit();
+    var this: i64 = jnew(jcid_WaypointSelectedLogHelper, jsize_WaypointSelectedLogHelper);
+    WaypointSelectedLogHelper__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun WaypointSelectedLogHelper__s_getInstance_0() -> i64 {
+    WaypointSelectedLogHelper__clinit();
+    return WaypointSelectedLogHelper__sget_instanceC();
+    return 0;
+    return 0;
+}
+fun WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_advancedRTSGameLayer: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    var l_advancedRTSGameLayer: i64 = p_advancedRTSGameLayer;
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_08b9ccfdbddd, (" onWaypointEvent: " as ptr<u8>), 18));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_advancedRTSGameLayer));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if (jt(jb((jm_getParentLayer_0(l_advancedRTSGameLayer) != 0)))) {
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_98fc75ea19ff, (" With Parent: " as ptr<u8>), 14));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getParentLayer_0(l_advancedRTSGameLayer)));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(&jls_6341e86883c0, ("onWaypointEvent" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_advancedRTSGameLayer: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    var l_advancedRTSGameLayer: i64 = p_advancedRTSGameLayer;
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_f99a6d87832f, (" Adding Waypoint: " as ptr<u8>), 18));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_advancedRTSGameLayer));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if (jt(jb((jm_getParentLayer_0(l_advancedRTSGameLayer) != 0)))) {
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_98fc75ea19ff, (" With Parent: " as ptr<u8>), 14));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getParentLayer_0(l_advancedRTSGameLayer)));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(&jls_1c94c8e96bd0, ("selected: onWaypointEvent" as ptr<u8>), 25));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_advancedRTSGameLayer: i64, p_list: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    var l_advancedRTSGameLayer: i64 = p_advancedRTSGameLayer;
+    var l_list: i64 = p_list;
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_406c01325b8b, (" Waypoints: " as ptr<u8>), 12));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_list));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(&jls_1c94c8e96bd0, ("selected: onWaypointEvent" as ptr<u8>), 25));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_index: i64, p_rtsLayer: i64, p_waypointName: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    var l_index: i64 = p_index;
+    var l_rtsLayer: i64 = p_rtsLayer;
+    var l_waypointName: i64 = p_waypointName;
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(WaypointSelectedLogHelper__uget_commonSeps(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_waypointName);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_cc6cbf46c293, (" Insert: " as ptr<u8>), 9));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_rtsLayer));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_682588627e71, (" for Waypoint: " as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(&jls_40da2f700eb5, ("selected: insertWaypoint" as ptr<u8>), 24));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_index: i64, p_rtsLayer: i64, p_waypointName: i64, p_list: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    var l_index: i64 = p_index;
+    var l_rtsLayer: i64 = p_rtsLayer;
+    var l_waypointName: i64 = p_waypointName;
+    var l_list: i64 = p_list;
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(WaypointSelectedLogHelper__uget_commonSeps(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_waypointName);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_cc6cbf46c293, (" Insert: " as ptr<u8>), 9));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_rtsLayer));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_406c01325b8b, (" Waypoints: " as ptr<u8>), 12));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_list));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(&jls_40da2f700eb5, ("selected: insertWaypoint" as ptr<u8>), 24));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_pathsList: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    var l_pathsList: i64 = p_pathsList;
+    var l_size: i64 = jm_size_0(l_pathsList);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(WaypointSelectedLogHelper__uget_commonSeps(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_START(CommonLabels__s_getInstance_0()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_size);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_aecd7209d3b7, (" -> " as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_pathsList));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(&jls_35ed523a702d, ("selected: setRandomGeographicMapCellHistory" as ptr<u8>), 43));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_ff35a56c7b94, (" Trying to move away from building" as ptr<u8>), 34))), this, jr_literal(&jls_394b2500f541, ("selected: moveAwayFromBuilding" as ptr<u8>), 30));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun WaypointSelectedLogHelper__m_needToMove_2__pOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_unitWaypointBehavior: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    var l_unitWaypointBehavior: i64 = p_unitWaypointBehavior;
+    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jm_getMovementLogicAsString_0(l_unitWaypointBehavior))), this, jr_literal(&jls_55223658b4fb, ("needToMove" as ptr<u8>), 10));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_01d57d779866, (" pathsList is null" as ptr<u8>), 18))), this, jr_literal(&jls_975e637edd6c, ("setRandomGeographicMapCellHistory" as ptr<u8>), 33));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_existingCurrentPathGeographicMapCellPosition: i64, p_currentPathGeographicMapCellPosition: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    var l_existingCurrentPathGeographicMapCellPosition: i64 = p_existingCurrentPathGeographicMapCellPosition;
+    var l_currentPathGeographicMapCellPosition: i64 = p_currentPathGeographicMapCellPosition;
+    if (jt(jb((l_existingCurrentPathGeographicMapCellPosition == 0)))) {
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_dd4f162f21ca, (" currentPathGeographicMapCellPosition: " as ptr<u8>), 39)), jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_currentPathGeographicMapCellPosition))), this, jr_literal(&jls_11724279470a, ("setCurrentPathGeographicMapCellPosition" as ptr<u8>), 39));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+}
+fun WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_existingNextUnvisitedPathGeographicMapCellPosition: i64, p_nextUnvisitedPathGeographicMapCellPosition: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    var l_existingNextUnvisitedPathGeographicMapCellPosition: i64 = p_existingNextUnvisitedPathGeographicMapCellPosition;
+    var l_nextUnvisitedPathGeographicMapCellPosition: i64 = p_nextUnvisitedPathGeographicMapCellPosition;
+    if (jt(jb((l_existingNextUnvisitedPathGeographicMapCellPosition != l_nextUnvisitedPathGeographicMapCellPosition)))) {
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_bf703327e974, (" nextUnvisitedPathGeographicMapCellPosition: " as ptr<u8>), 45)), jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_nextUnvisitedPathGeographicMapCellPosition))), this, jr_literal(&jls_dfaeaa09034a, ("setNextUnvisitedPathGeographicMapCellPosition" as ptr<u8>), 45));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+}
+static jls_08b9ccfdbddd: i64 = 0;
+static jls_98fc75ea19ff: i64 = 0;
+static jls_6341e86883c0: i64 = 0;
+static jls_f99a6d87832f: i64 = 0;
+static jls_1c94c8e96bd0: i64 = 0;
+static jls_406c01325b8b: i64 = 0;
+static jls_cc6cbf46c293: i64 = 0;
+static jls_682588627e71: i64 = 0;
+static jls_40da2f700eb5: i64 = 0;
+static jls_aecd7209d3b7: i64 = 0;
+static jls_35ed523a702d: i64 = 0;
+static jls_ff35a56c7b94: i64 = 0;
+static jls_394b2500f541: i64 = 0;
+static jls_55223658b4fb: i64 = 0;
+static jls_01d57d779866: i64 = 0;
+static jls_975e637edd6c: i64 = 0;
+static jls_dd4f162f21ca: i64 = 0;
+static jls_11724279470a: i64 = 0;
+static jls_bf703327e974: i64 = 0;
+static jls_dfaeaa09034a: i64 = 0;
+

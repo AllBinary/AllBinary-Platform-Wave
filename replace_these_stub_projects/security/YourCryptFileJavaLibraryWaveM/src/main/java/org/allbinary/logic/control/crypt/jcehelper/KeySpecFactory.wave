@@ -1,0 +1,87 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2002 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.control.crypt.jcehelper
+// jclass KeySpecFactory extends Object
+static KeySpecFactory__sinit: i64 = 0;
+static KeySpecFactory__sv_DES: i64 = 0;
+fun KeySpecFactory__sget_DES() -> i64 {
+    KeySpecFactory__clinit();
+    return KeySpecFactory__sv_DES;
+    return 0;
+}
+fun KeySpecFactory__sset_DES(v: i64) -> i64 {
+    KeySpecFactory__clinit();
+    KeySpecFactory__sv_DES = v;
+    return v;
+    return 0;
+}
+static KeySpecFactory__sv_DESEDE: i64 = 0;
+fun KeySpecFactory__sget_DESEDE() -> i64 {
+    KeySpecFactory__clinit();
+    return KeySpecFactory__sv_DESEDE;
+    return 0;
+}
+fun KeySpecFactory__sset_DESEDE(v: i64) -> i64 {
+    KeySpecFactory__clinit();
+    KeySpecFactory__sv_DESEDE = v;
+    return v;
+    return 0;
+}
+fun KeySpecFactory__clinit() -> i64 {
+    if ((KeySpecFactory__sinit != 0)) {
+        return 0;
+    }
+    KeySpecFactory__sinit = 1;
+    Object__clinit();
+    KeySpecFactory__sv_DES = jr_literal(&jls_1d9223a08de2, ("DES" as ptr<u8>), 3);
+    KeySpecFactory__sv_DESEDE = jr_literal(&jls_27e7e3b15a3f, ("DESede" as ptr<u8>), 6);
+    return 0;
+    return 0;
+}
+fun KeySpecFactory__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun KeySpecFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    KeySpecFactory__initFields(this);
+    return 0;
+    return 0;
+}
+fun KeySpecFactory__new_0() -> i64 {
+    KeySpecFactory__clinit();
+    var this: i64 = jnew(jcid_KeySpecFactory, jsize_KeySpecFactory);
+    KeySpecFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun KeySpecFactory__s_getInstance_2__pSA(p_algorithm: i64, p_keyData: i64) -> i64 {
+    KeySpecFactory__clinit();
+    var l_algorithm: i64 = p_algorithm;
+    var l_keyData: i64 = p_keyData;
+    return 0;
+    return 0;
+    return 0;
+}
+static jls_1d9223a08de2: i64 = 0;
+static jls_27e7e3b15a3f: i64 = 0;
+

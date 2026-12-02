@@ -1,0 +1,130 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.money.payment.gateway
+// jclass PaymentGatewayPrimaryKey extends Object implements Serializable
+// jfield PaymentGatewayPrimaryKey storeName name
+static PaymentGatewayPrimaryKey__sinit: i64 = 0;
+fun PaymentGatewayPrimaryKey__clinit() -> i64 {
+    if ((PaymentGatewayPrimaryKey__sinit != 0)) {
+        return 0;
+    }
+    PaymentGatewayPrimaryKey__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+fun PaymentGatewayPrimaryKey__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun PaymentGatewayPrimaryKey__init_2(this: i64, p_storeName: i64, p_gatewayName: i64) -> i64 {
+    var l_storeName: i64 = p_storeName;
+    var l_gatewayName: i64 = p_gatewayName;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PaymentGatewayPrimaryKey__initFields(this);
+    jm_setStoreName_1__hS(this, l_storeName);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_setName_1__hS(this, l_gatewayName);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun PaymentGatewayPrimaryKey__new_2(p_storeName: i64, p_gatewayName: i64) -> i64 {
+    PaymentGatewayPrimaryKey__clinit();
+    var this: i64 = jnew(jcid_PaymentGatewayPrimaryKey, jsize_PaymentGatewayPrimaryKey);
+    PaymentGatewayPrimaryKey__init_2(this, p_storeName, p_gatewayName);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun PaymentGatewayPrimaryKey__m_getStoreName_0(this: i64) -> i64 {
+    return PaymentGatewayPrimaryKey__uget_storeName(this);
+    return 0;
+    return 0;
+}
+fun PaymentGatewayPrimaryKey__m_setStoreName_1__pS(this: i64, p_storeName: i64) -> i64 {
+    var l_storeName: i64 = p_storeName;
+    PaymentGatewayPrimaryKey__uset_storeName(this, l_storeName);
+    return 0;
+    return 0;
+}
+fun PaymentGatewayPrimaryKey__m_getName_0(this: i64) -> i64 {
+    return PaymentGatewayPrimaryKey__uget_name(this);
+    return 0;
+    return 0;
+}
+fun PaymentGatewayPrimaryKey__m_setName_1__pS(this: i64, p_name: i64) -> i64 {
+    var l_name: i64 = p_name;
+    PaymentGatewayPrimaryKey__uset_name(this, l_name);
+    return 0;
+    return 0;
+}
+fun PaymentGatewayPrimaryKey__m_toString_0(this: i64) -> i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_literal(&jls_611beeef8680, ("PaymentGatewayPrimaryKey" as ptr<u8>), 24)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_literal(&jls_5a6a5f558883, ("StoreFront" as ptr<u8>), 10)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_10797d1f4822, (" =" as ptr<u8>), 2));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getStoreName_0(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_literal(&jls_bd47438b84b9, ("PaymentGateway" as ptr<u8>), 14)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_c23bf00c18d5, ("=" as ptr<u8>), 1));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+}
+static jls_611beeef8680: i64 = 0;
+static jls_5a6a5f558883: i64 = 0;
+static jls_10797d1f4822: i64 = 0;
+static jls_bd47438b84b9: i64 = 0;
+static jls_c23bf00c18d5: i64 = 0;
+

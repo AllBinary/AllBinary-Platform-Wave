@@ -1,0 +1,81 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.media
+// jclass MediaTypeData extends Object
+// jfield MediaTypeData RESIZABLE_MEDIA NOT_RESIZABLE_MEDIA
+static MediaTypeData__sinit: i64 = 0;
+static MediaTypeData__sv_instance: i64 = 0;
+fun MediaTypeData__sget_instance() -> i64 {
+    MediaTypeData__clinit();
+    return MediaTypeData__sv_instance;
+    return 0;
+}
+fun MediaTypeData__sset_instance(v: i64) -> i64 {
+    MediaTypeData__clinit();
+    MediaTypeData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun MediaTypeData__clinit() -> i64 {
+    if ((MediaTypeData__sinit != 0)) {
+        return 0;
+    }
+    MediaTypeData__sinit = 1;
+    Object__clinit();
+    MediaTypeData__sv_instance = MediaTypeData__new_0();
+    return 0;
+    return 0;
+}
+fun MediaTypeData__initFields(this: i64) -> i64 {
+    MediaTypeData__uset_RESIZABLE_MEDIA(this, jr_literal(&jls_f7fdc76508e2, ("RESIZABLE_MEDIA" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    MediaTypeData__uset_NOT_RESIZABLE_MEDIA(this, jr_literal(&jls_611387abaf04, ("NOT_RESIZABLE_MEDIA" as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun MediaTypeData__s_getInstance_0() -> i64 {
+    MediaTypeData__clinit();
+    return MediaTypeData__sget_instance();
+    return 0;
+    return 0;
+}
+fun MediaTypeData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    MediaTypeData__initFields(this);
+    return 0;
+    return 0;
+}
+fun MediaTypeData__new_0() -> i64 {
+    MediaTypeData__clinit();
+    var this: i64 = jnew(jcid_MediaTypeData, jsize_MediaTypeData);
+    MediaTypeData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_f7fdc76508e2: i64 = 0;
+static jls_611387abaf04: i64 = 0;
+

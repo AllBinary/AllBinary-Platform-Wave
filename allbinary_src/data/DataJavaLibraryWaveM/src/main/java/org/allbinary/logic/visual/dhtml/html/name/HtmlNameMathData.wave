@@ -1,0 +1,96 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.dhtml.html.name
+// jclass HtmlNameMathData extends Object
+// jfield HtmlNameMathData EQUALS PLUS MINUS DIVIDE MULTIPLY
+static HtmlNameMathData__sinit: i64 = 0;
+static HtmlNameMathData__sv_instance: i64 = 0;
+fun HtmlNameMathData__sget_instance() -> i64 {
+    HtmlNameMathData__clinit();
+    return HtmlNameMathData__sv_instance;
+    return 0;
+}
+fun HtmlNameMathData__sset_instance(v: i64) -> i64 {
+    HtmlNameMathData__clinit();
+    HtmlNameMathData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun HtmlNameMathData__clinit() -> i64 {
+    if ((HtmlNameMathData__sinit != 0)) {
+        return 0;
+    }
+    HtmlNameMathData__sinit = 1;
+    Object__clinit();
+    HtmlNameMathData__sv_instance = HtmlNameMathData__new_0();
+    return 0;
+    return 0;
+}
+fun HtmlNameMathData__initFields(this: i64) -> i64 {
+    HtmlNameMathData__uset_EQUALS(this, jr_literal(&jls_8eb234d719ef, ("_EQUALS_" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlNameMathData__uset_PLUS(this, jr_literal(&jls_bd0ea343c50a, ("_PLUS_" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlNameMathData__uset_MINUS(this, jr_literal(&jls_25a82b602dec, ("_MINUS_" as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlNameMathData__uset_DIVIDE(this, jr_literal(&jls_079e4f8da457, ("_DIVIDE_" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlNameMathData__uset_MULTIPLY(this, jr_literal(&jls_57434c6d4d78, ("_MULTIPLY_" as ptr<u8>), 10));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun HtmlNameMathData__s_getInstance_0() -> i64 {
+    HtmlNameMathData__clinit();
+    return HtmlNameMathData__sget_instance();
+    return 0;
+    return 0;
+}
+fun HtmlNameMathData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlNameMathData__initFields(this);
+    return 0;
+    return 0;
+}
+fun HtmlNameMathData__new_0() -> i64 {
+    HtmlNameMathData__clinit();
+    var this: i64 = jnew(jcid_HtmlNameMathData, jsize_HtmlNameMathData);
+    HtmlNameMathData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_8eb234d719ef: i64 = 0;
+static jls_bd0ea343c50a: i64 = 0;
+static jls_25a82b602dec: i64 = 0;
+static jls_079e4f8da457: i64 = 0;
+static jls_57434c6d4d78: i64 = 0;
+

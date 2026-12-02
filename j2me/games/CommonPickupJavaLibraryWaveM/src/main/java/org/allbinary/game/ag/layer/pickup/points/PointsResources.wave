@@ -1,0 +1,91 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.ag.layer.pickup.points
+// jclass PointsResources extends Object
+// jfield PointsResources RESOURCE RESOURCE_2 RESOURCE_3 RESOURCE_4
+static PointsResources__sinit: i64 = 0;
+static PointsResources__sv_SINGLETON: i64 = 0;
+fun PointsResources__sget_SINGLETON() -> i64 {
+    PointsResources__clinit();
+    return PointsResources__sv_SINGLETON;
+    return 0;
+}
+fun PointsResources__sset_SINGLETON(v: i64) -> i64 {
+    PointsResources__clinit();
+    PointsResources__sv_SINGLETON = v;
+    return v;
+    return 0;
+}
+fun PointsResources__clinit() -> i64 {
+    if ((PointsResources__sinit != 0)) {
+        return 0;
+    }
+    PointsResources__sinit = 1;
+    Object__clinit();
+    PointsResources__sv_SINGLETON = PointsResources__new_0();
+    return 0;
+    return 0;
+}
+fun PointsResources__initFields(this: i64) -> i64 {
+    PointsResources__uset_RESOURCE(this, jr_literal(&jls_4f5784936c00, ("points_drop_20_by_20.png" as ptr<u8>), 24));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PointsResources__uset_RESOURCE_2(this, jr_literal(&jls_feef41352ca4, ("points_2_drop_20_by_20.png" as ptr<u8>), 26));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PointsResources__uset_RESOURCE_3(this, jr_literal(&jls_056a55b82472, ("points_3_drop_20_by_20.png" as ptr<u8>), 26));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PointsResources__uset_RESOURCE_4(this, jr_literal(&jls_a1f09fc3d77b, ("points_4_drop_20_by_20.png" as ptr<u8>), 26));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun PointsResources__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PointsResources__initFields(this);
+    return 0;
+    return 0;
+}
+fun PointsResources__new_0() -> i64 {
+    PointsResources__clinit();
+    var this: i64 = jnew(jcid_PointsResources, jsize_PointsResources);
+    PointsResources__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun PointsResources__s_getInstance_0() -> i64 {
+    PointsResources__clinit();
+    return PointsResources__sget_SINGLETON();
+    return 0;
+    return 0;
+}
+static jls_4f5784936c00: i64 = 0;
+static jls_feef41352ca4: i64 = 0;
+static jls_056a55b82472: i64 = 0;
+static jls_a1f09fc3d77b: i64 = 0;
+

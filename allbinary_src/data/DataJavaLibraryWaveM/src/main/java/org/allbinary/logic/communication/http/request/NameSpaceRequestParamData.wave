@@ -1,0 +1,135 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.http.request
+// jclass NameSpaceRequestParamData extends Object
+static NameSpaceRequestParamData__sinit: i64 = 0;
+static NameSpaceRequestParamData__sv_NAME: i64 = 0;
+fun NameSpaceRequestParamData__sget_NAME() -> i64 {
+    NameSpaceRequestParamData__clinit();
+    return NameSpaceRequestParamData__sv_NAME;
+    return 0;
+}
+fun NameSpaceRequestParamData__sset_NAME(v: i64) -> i64 {
+    NameSpaceRequestParamData__clinit();
+    NameSpaceRequestParamData__sv_NAME = v;
+    return v;
+    return 0;
+}
+static NameSpaceRequestParamData__sv_VALUE: i64 = 0;
+fun NameSpaceRequestParamData__sget_VALUE() -> i64 {
+    NameSpaceRequestParamData__clinit();
+    return NameSpaceRequestParamData__sv_VALUE;
+    return 0;
+}
+fun NameSpaceRequestParamData__sset_VALUE(v: i64) -> i64 {
+    NameSpaceRequestParamData__clinit();
+    NameSpaceRequestParamData__sv_VALUE = v;
+    return v;
+    return 0;
+}
+static NameSpaceRequestParamData__sv_PROPERTIES: i64 = 0;
+fun NameSpaceRequestParamData__sget_PROPERTIES() -> i64 {
+    NameSpaceRequestParamData__clinit();
+    return NameSpaceRequestParamData__sv_PROPERTIES;
+    return 0;
+}
+fun NameSpaceRequestParamData__sset_PROPERTIES(v: i64) -> i64 {
+    NameSpaceRequestParamData__clinit();
+    NameSpaceRequestParamData__sv_PROPERTIES = v;
+    return v;
+    return 0;
+}
+static NameSpaceRequestParamData__sv_SEP: i64 = 0;
+fun NameSpaceRequestParamData__sget_SEP() -> i64 {
+    NameSpaceRequestParamData__clinit();
+    return NameSpaceRequestParamData__sv_SEP;
+    return 0;
+}
+fun NameSpaceRequestParamData__sset_SEP(v: i64) -> i64 {
+    NameSpaceRequestParamData__clinit();
+    NameSpaceRequestParamData__sv_SEP = v;
+    return v;
+    return 0;
+}
+static NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR: i64 = 0;
+fun NameSpaceRequestParamData__sget_PROPERTIESSEPARATOR() -> i64 {
+    NameSpaceRequestParamData__clinit();
+    return NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR;
+    return 0;
+}
+fun NameSpaceRequestParamData__sset_PROPERTIESSEPARATOR(v: i64) -> i64 {
+    NameSpaceRequestParamData__clinit();
+    NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR = v;
+    return v;
+    return 0;
+}
+static NameSpaceRequestParamData__sv_DOCUMENT: i64 = 0;
+fun NameSpaceRequestParamData__sget_DOCUMENT() -> i64 {
+    NameSpaceRequestParamData__clinit();
+    return NameSpaceRequestParamData__sv_DOCUMENT;
+    return 0;
+}
+fun NameSpaceRequestParamData__sset_DOCUMENT(v: i64) -> i64 {
+    NameSpaceRequestParamData__clinit();
+    NameSpaceRequestParamData__sv_DOCUMENT = v;
+    return v;
+    return 0;
+}
+fun NameSpaceRequestParamData__clinit() -> i64 {
+    if ((NameSpaceRequestParamData__sinit != 0)) {
+        return 0;
+    }
+    NameSpaceRequestParamData__sinit = 1;
+    Object__clinit();
+    NameSpaceRequestParamData__sv_NAME = jr_literal(&jls_16056cde6159, ("NAMESPACE_REQUESTDATA_NAME" as ptr<u8>), 26);
+    NameSpaceRequestParamData__sv_VALUE = jr_literal(&jls_bde5f658d400, ("INPUT_VALUE" as ptr<u8>), 11);
+    NameSpaceRequestParamData__sv_PROPERTIES = jr_literal(&jls_f42bb531de57, ("_PROPERTIES_" as ptr<u8>), 12);
+    NameSpaceRequestParamData__sv_SEP = jr_literal(&jls_6ba4b66892ae, ("_DOT_" as ptr<u8>), 5);
+    NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR = jr_literal(&jls_123a790e2c7a, ("_PROPDOT_" as ptr<u8>), 9);
+    NameSpaceRequestParamData__sv_DOCUMENT = jr_literal(&jls_1570f611acc8, ("NAMESPACE_REQUESTDATA_DOCUMENT" as ptr<u8>), 30);
+    return 0;
+    return 0;
+}
+fun NameSpaceRequestParamData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun NameSpaceRequestParamData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    NameSpaceRequestParamData__initFields(this);
+    return 0;
+    return 0;
+}
+fun NameSpaceRequestParamData__new_0() -> i64 {
+    NameSpaceRequestParamData__clinit();
+    var this: i64 = jnew(jcid_NameSpaceRequestParamData, jsize_NameSpaceRequestParamData);
+    NameSpaceRequestParamData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_16056cde6159: i64 = 0;
+static jls_bde5f658d400: i64 = 0;
+static jls_f42bb531de57: i64 = 0;
+static jls_6ba4b66892ae: i64 = 0;
+static jls_123a790e2c7a: i64 = 0;
+static jls_1570f611acc8: i64 = 0;
+

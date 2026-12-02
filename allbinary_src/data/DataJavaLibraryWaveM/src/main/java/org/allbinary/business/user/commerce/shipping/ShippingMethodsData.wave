@@ -1,0 +1,176 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.shipping
+// jclass ShippingMethodsData extends Object
+static ShippingMethodsData__sinit: i64 = 0;
+static ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES: i64 = 0;
+fun ShippingMethodsData__sget_SHIPPINGMETHODSORDERSUMMARIES() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES;
+    return 0;
+}
+fun ShippingMethodsData__sset_SHIPPINGMETHODSORDERSUMMARIES(v: i64) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES = v;
+    return v;
+    return 0;
+}
+static ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY: i64 = 0;
+fun ShippingMethodsData__sget_SHIPPINGMETHODORDERSUMMARY() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY;
+    return 0;
+}
+fun ShippingMethodsData__sset_SHIPPINGMETHODORDERSUMMARY(v: i64) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY = v;
+    return v;
+    return 0;
+}
+static ShippingMethodsData__sv_SHIPPINGMETHODS: i64 = 0;
+fun ShippingMethodsData__sget_SHIPPINGMETHODS() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_SHIPPINGMETHODS;
+    return 0;
+}
+fun ShippingMethodsData__sset_SHIPPINGMETHODS(v: i64) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_SHIPPINGMETHODS = v;
+    return v;
+    return 0;
+}
+static ShippingMethodsData__sv_NAME: i64 = 0;
+fun ShippingMethodsData__sget_NAME() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_NAME;
+    return 0;
+}
+fun ShippingMethodsData__sset_NAME(v: i64) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_NAME = v;
+    return v;
+    return 0;
+}
+static ShippingMethodsData__sv_SHIPPINGCOST: i64 = 0;
+fun ShippingMethodsData__sget_SHIPPINGCOST() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_SHIPPINGCOST;
+    return 0;
+}
+fun ShippingMethodsData__sset_SHIPPINGCOST(v: i64) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_SHIPPINGCOST = v;
+    return v;
+    return 0;
+}
+static ShippingMethodsData__sv_TAXRATE: i64 = 0;
+fun ShippingMethodsData__sget_TAXRATE() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_TAXRATE;
+    return 0;
+}
+fun ShippingMethodsData__sset_TAXRATE(v: i64) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_TAXRATE = v;
+    return v;
+    return 0;
+}
+static ShippingMethodsData__sv_SUBTOTAL: i64 = 0;
+fun ShippingMethodsData__sget_SUBTOTAL() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_SUBTOTAL;
+    return 0;
+}
+fun ShippingMethodsData__sset_SUBTOTAL(v: i64) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_SUBTOTAL = v;
+    return v;
+    return 0;
+}
+static ShippingMethodsData__sv_TAX: i64 = 0;
+fun ShippingMethodsData__sget_TAX() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_TAX;
+    return 0;
+}
+fun ShippingMethodsData__sset_TAX(v: i64) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_TAX = v;
+    return v;
+    return 0;
+}
+static ShippingMethodsData__sv_TOTAL: i64 = 0;
+fun ShippingMethodsData__sget_TOTAL() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_TOTAL;
+    return 0;
+}
+fun ShippingMethodsData__sset_TOTAL(v: i64) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_TOTAL = v;
+    return v;
+    return 0;
+}
+fun ShippingMethodsData__clinit() -> i64 {
+    if ((ShippingMethodsData__sinit != 0)) {
+        return 0;
+    }
+    ShippingMethodsData__sinit = 1;
+    Object__clinit();
+    ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES = jr_literal(&jls_16386ac2318e, ("SHIPPINGMETHODS_ORDERSUMMARIES" as ptr<u8>), 30);
+    ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY = jr_literal(&jls_3583bebf0908, ("SHIPPINGMETHOD_ORDERSUMMARY" as ptr<u8>), 27);
+    ShippingMethodsData__sv_SHIPPINGMETHODS = jr_literal(&jls_61d8c61f9205, ("SHIPPINGMETHODS" as ptr<u8>), 15);
+    ShippingMethodsData__sv_NAME = jr_literal(&jls_50bfc2391c91, ("SHIPPINGMETHODS_NAME" as ptr<u8>), 20);
+    ShippingMethodsData__sv_SHIPPINGCOST = jr_literal(&jls_0203ad29de80, ("SHIPPINGMETHOD_SHIPPINGCOST" as ptr<u8>), 27);
+    ShippingMethodsData__sv_TAXRATE = jr_literal(&jls_0f224f2f4b10, ("SHIPPINGMETHOD_TAXRATE" as ptr<u8>), 22);
+    ShippingMethodsData__sv_SUBTOTAL = jr_literal(&jls_de67762bfd3d, ("SHIPPINGMETHOD_SUBTOTAL" as ptr<u8>), 23);
+    ShippingMethodsData__sv_TAX = jr_literal(&jls_d02e2e24deb0, ("SHIPPINGMETHOD_TAX" as ptr<u8>), 18);
+    ShippingMethodsData__sv_TOTAL = jr_literal(&jls_5dd7c7180c82, ("SHIPPINGMETHOD_TOTAL" as ptr<u8>), 20);
+    return 0;
+    return 0;
+}
+fun ShippingMethodsData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun ShippingMethodsData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return ShippingMethodsData__initFields(this);
+    return 0;
+}
+fun ShippingMethodsData__new_0() -> i64 {
+    ShippingMethodsData__clinit();
+    var this: i64 = jnew(jcid_ShippingMethodsData, jsize_ShippingMethodsData);
+    ShippingMethodsData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_16386ac2318e: i64 = 0;
+static jls_3583bebf0908: i64 = 0;
+static jls_61d8c61f9205: i64 = 0;
+static jls_50bfc2391c91: i64 = 0;
+static jls_0203ad29de80: i64 = 0;
+static jls_0f224f2f4b10: i64 = 0;
+static jls_de67762bfd3d: i64 = 0;
+static jls_d02e2e24deb0: i64 = 0;
+static jls_5dd7c7180c82: i64 = 0;
+

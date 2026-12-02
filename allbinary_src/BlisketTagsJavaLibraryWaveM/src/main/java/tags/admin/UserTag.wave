@@ -1,0 +1,182 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage tags.admin
+// jclass UserTag extends StoreValidationTransformTag
+// jfield UserTag role
+static UserTag__sinit: i64 = 0;
+fun UserTag__clinit() -> i64 {
+    if ((UserTag__sinit != 0)) {
+        return 0;
+    }
+    UserTag__sinit = 1;
+    StoreValidationTransformTag__clinit();
+    return 0;
+    return 0;
+}
+fun UserTag__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun UserTag__init_0(this: i64) -> i64 {
+    StoreValidationTransformTag__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UserTag__initFields(this);
+    return 0;
+    return 0;
+}
+fun UserTag__new_0() -> i64 {
+    UserTag__clinit();
+    var this: i64 = jnew(jcid_UserTag, jsize_UserTag);
+    UserTag__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun UserTag__m_setRole_1__pS(this: i64, p_value: i64) -> i64 {
+    var l_value: i64 = p_value;
+    UserTag__uset_role(this, l_value);
+    jm_put_2__hSS(jm_getPropertiesHashMap_0(this), UserRoleData__sget_NAME(), UserTag__uget_role(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun UserTag__m_doStartTag_0(this: i64) -> i64 {
+    while (true) {
+        if (jt(jb((jm_getCommand_0(this) != 0)))) {
+            if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_NEW()) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_4f7330581eb3, ("New User View" as ptr<u8>), 13));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_24aee33d93df, ("views.admin.user.NewUserView" as ptr<u8>), 28));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(UserTag__uget_commonStrings(this))) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT_INTO(SqlStrings__s_getInstance_0())) == 0))))))) {
+                jm_setName_1__hS(this, jr_literal(&jls_c793b5c879ac, ("Add Validation User View" as ptr<u8>), 24));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_77ff2dae8a8c, ("views.admin.user.AddValidationUserView" as ptr<u8>), 38));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_abb32248d406, ("Validation User View" as ptr<u8>), 20));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_c45e5706629d, ("views.admin.user.ViewValidationUserView" as ptr<u8>), 39));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_EDIT()) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_abb32248d406, ("Validation User View" as ptr<u8>), 20));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_c9e521b5e4be, ("views.admin.user.EditValidationUserView" as ptr<u8>), 39));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(UserTag__uget_commonStrings(this))) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(SqlStrings__s_getInstance_0())) == 0))))))) {
+                jm_setName_1__hS(this, jr_literal(&jls_0292cc0eddee, ("Update Validation User View" as ptr<u8>), 27));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_e4ab8bbefb6b, ("views.admin.user.UpdateValidationUserView" as ptr<u8>), 41));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(UserTag__uget_commonStrings(this))) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_c0ece0ab3a44, ("Delete Validation User View" as ptr<u8>), 27));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_a8c2f8d61bff, ("views.admin.user.DeleteValidationUserView" as ptr<u8>), 41));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) == 0)))) {
+                jthrow(Exception__new_1(jr_literal(&jls_697e56f0c11a, ("View not implemented" as ptr<u8>), 20)));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) == 0)))) {
+                jthrow(Exception__new_1(jr_literal(&jls_697e56f0c11a, ("View not implemented" as ptr<u8>), 20)));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DROP(UserTag__uget_commonStrings(this))) == 0)))) {
+                jthrow(Exception__new_1(jr_literal(&jls_697e56f0c11a, ("View not implemented" as ptr<u8>), 20)));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_CREATE(UserTag__uget_commonStrings(this))) == 0)))) {
+                jthrow(Exception__new_1(jr_literal(&jls_697e56f0c11a, ("View not implemented" as ptr<u8>), 20)));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else {
+                jthrow(Exception__new_1(jr_concat(jr_literal(&jls_29407329d4ad, ("No Such View Command: " as ptr<u8>), 22), jr_strOf(jm_getCommand_0(this)))));
+                if ((jexc != 0)) {
+                    break;
+                }
+            }
+            return StoreValidationTransformTag__m_doStartTag_0(this);
+        }
+        jthrow(Exception__new_1(jr_literal(&jls_2f9e4af4acb1, ("Command Null" as ptr<u8>), 12)));
+        if ((jexc != 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(UserTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        return UserTag__uget_SKIP_BODY(this);
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+static jls_4f7330581eb3: i64 = 0;
+static jls_24aee33d93df: i64 = 0;
+static jls_c793b5c879ac: i64 = 0;
+static jls_77ff2dae8a8c: i64 = 0;
+static jls_abb32248d406: i64 = 0;
+static jls_c45e5706629d: i64 = 0;
+static jls_c9e521b5e4be: i64 = 0;
+static jls_0292cc0eddee: i64 = 0;
+static jls_e4ab8bbefb6b: i64 = 0;
+static jls_c0ece0ab3a44: i64 = 0;
+static jls_a8c2f8d61bff: i64 = 0;
+static jls_697e56f0c11a: i64 = 0;
+static jls_29407329d4ad: i64 = 0;
+static jls_2f9e4af4acb1: i64 = 0;
+

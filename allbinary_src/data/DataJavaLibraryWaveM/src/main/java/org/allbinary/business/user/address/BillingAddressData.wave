@@ -1,0 +1,286 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.address
+// jclass BillingAddressData extends Object
+static BillingAddressData__sinit: i64 = 0;
+static BillingAddressData__sv_MAX: i64 = 0;
+fun BillingAddressData__sget_MAX() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_MAX;
+    return 0;
+}
+fun BillingAddressData__sset_MAX(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_MAX = v;
+    return v;
+    return 0;
+}
+static BillingAddressData__sv_MIN: i64 = 0;
+fun BillingAddressData__sget_MIN() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_MIN;
+    return 0;
+}
+fun BillingAddressData__sset_MIN(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_MIN = v;
+    return v;
+    return 0;
+}
+static BillingAddressData__sv_MULTIPLE: i64 = 0;
+fun BillingAddressData__sget_MULTIPLE() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_MULTIPLE;
+    return 0;
+}
+fun BillingAddressData__sset_MULTIPLE(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_MULTIPLE = v;
+    return v;
+    return 0;
+}
+static BillingAddressData__sv_STATES: i64 = 0;
+fun BillingAddressData__sget_STATES() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_STATES;
+    return 0;
+}
+fun BillingAddressData__sset_STATES(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_STATES = v;
+    return v;
+    return 0;
+}
+static BillingAddressData__sv_SETTOSHIPPINGADDRESS: i64 = 0;
+fun BillingAddressData__sget_SETTOSHIPPINGADDRESS() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_SETTOSHIPPINGADDRESS;
+    return 0;
+}
+fun BillingAddressData__sset_SETTOSHIPPINGADDRESS(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_SETTOSHIPPINGADDRESS = v;
+    return v;
+    return 0;
+}
+static BillingAddressData__sv_SELECT: i64 = 0;
+fun BillingAddressData__sget_SELECT() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_SELECT;
+    return 0;
+}
+fun BillingAddressData__sset_SELECT(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_SELECT = v;
+    return v;
+    return 0;
+}
+static BillingAddressData__sv_SETTOSHIPPINGADDRESSNAME: i64 = 0;
+fun BillingAddressData__sget_SETTOSHIPPINGADDRESSNAME() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_SETTOSHIPPINGADDRESSNAME;
+    return 0;
+}
+fun BillingAddressData__sset_SETTOSHIPPINGADDRESSNAME(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_SETTOSHIPPINGADDRESSNAME = v;
+    return v;
+    return 0;
+}
+static BillingAddressData__sv_BILLINGADDRESSES: i64 = 0;
+fun BillingAddressData__sget_BILLINGADDRESSES() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_BILLINGADDRESSES;
+    return 0;
+}
+fun BillingAddressData__sset_BILLINGADDRESSES(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_BILLINGADDRESSES = v;
+    return v;
+    return 0;
+}
+static BillingAddressData__sv_BILLINGADDRESS: i64 = 0;
+fun BillingAddressData__sget_BILLINGADDRESS() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_BILLINGADDRESS;
+    return 0;
+}
+fun BillingAddressData__sset_BILLINGADDRESS(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_BILLINGADDRESS = v;
+    return v;
+    return 0;
+}
+static BillingAddressData__sv_ID: i64 = 0;
+fun BillingAddressData__sget_ID() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_ID;
+    return 0;
+}
+fun BillingAddressData__sset_ID(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_ID = v;
+    return v;
+    return 0;
+}
+static BillingAddressData__sv_ADDRESS: i64 = 0;
+fun BillingAddressData__sget_ADDRESS() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_ADDRESS;
+    return 0;
+}
+fun BillingAddressData__sset_ADDRESS(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_ADDRESS = v;
+    return v;
+    return 0;
+}
+static BillingAddressData__sv_NAME: i64 = 0;
+fun BillingAddressData__sget_NAME() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_NAME;
+    return 0;
+}
+fun BillingAddressData__sset_NAME(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_NAME = v;
+    return v;
+    return 0;
+}
+static BillingAddressData__sv_STREET: i64 = 0;
+fun BillingAddressData__sget_STREET() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_STREET;
+    return 0;
+}
+fun BillingAddressData__sset_STREET(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_STREET = v;
+    return v;
+    return 0;
+}
+static BillingAddressData__sv_CITY: i64 = 0;
+fun BillingAddressData__sget_CITY() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_CITY;
+    return 0;
+}
+fun BillingAddressData__sset_CITY(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_CITY = v;
+    return v;
+    return 0;
+}
+static BillingAddressData__sv_STATE: i64 = 0;
+fun BillingAddressData__sget_STATE() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_STATE;
+    return 0;
+}
+fun BillingAddressData__sset_STATE(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_STATE = v;
+    return v;
+    return 0;
+}
+static BillingAddressData__sv_CODE: i64 = 0;
+fun BillingAddressData__sget_CODE() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_CODE;
+    return 0;
+}
+fun BillingAddressData__sset_CODE(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_CODE = v;
+    return v;
+    return 0;
+}
+static BillingAddressData__sv_COUNTRY: i64 = 0;
+fun BillingAddressData__sget_COUNTRY() -> i64 {
+    BillingAddressData__clinit();
+    return BillingAddressData__sv_COUNTRY;
+    return 0;
+}
+fun BillingAddressData__sset_COUNTRY(v: i64) -> i64 {
+    BillingAddressData__clinit();
+    BillingAddressData__sv_COUNTRY = v;
+    return v;
+    return 0;
+}
+fun BillingAddressData__clinit() -> i64 {
+    if ((BillingAddressData__sinit != 0)) {
+        return 0;
+    }
+    BillingAddressData__sinit = 1;
+    Object__clinit();
+    BillingAddressData__sv_MAX = 255;
+    BillingAddressData__sv_MIN = 0;
+    BillingAddressData__sv_MULTIPLE = jr_literal(&jls_034ffdc340e4, ("BILLINGADDRESSES" as ptr<u8>), 16);
+    BillingAddressData__sv_STATES = jr_literal(&jls_2eb02a3ccc7f, ("BILLINGADDRESS_STATES" as ptr<u8>), 21);
+    BillingAddressData__sv_SETTOSHIPPINGADDRESS = jr_literal(&jls_c384d600d46a, ("Set To Shipping Address" as ptr<u8>), 23);
+    BillingAddressData__sv_SELECT = jr_literal(&jls_977d4646528b, ("Select Billing Address" as ptr<u8>), 22);
+    BillingAddressData__sv_SETTOSHIPPINGADDRESSNAME = jr_literal(&jls_cfd643b7a203, ("SETTOSHIPPINGADDRESS" as ptr<u8>), 20);
+    BillingAddressData__sv_BILLINGADDRESSES = jr_literal(&jls_034ffdc340e4, ("BILLINGADDRESSES" as ptr<u8>), 16);
+    BillingAddressData__sv_BILLINGADDRESS = jr_literal(&jls_a62e84e67e8b, ("BILLINGADDRESS" as ptr<u8>), 14);
+    BillingAddressData__sv_ID = jr_literal(&jls_c60161c51e2e, ("BILLINGADDRESS_ID" as ptr<u8>), 17);
+    BillingAddressData__sv_ADDRESS = jr_literal(&jls_993a87826b18, ("BILLINGADDRESS_ADDRESS" as ptr<u8>), 22);
+    BillingAddressData__sv_NAME = jr_literal(&jls_d7b68e81d282, ("BILLINGADDRESS_NAME" as ptr<u8>), 19);
+    BillingAddressData__sv_STREET = jr_literal(&jls_ddd2ccec3e98, ("BILLINGADDRESS_STREET" as ptr<u8>), 21);
+    BillingAddressData__sv_CITY = jr_literal(&jls_9ae0aba3bcdd, ("BILLINGADDRESS_CITY" as ptr<u8>), 19);
+    BillingAddressData__sv_STATE = jr_literal(&jls_fa0fc91d160c, ("BILLINGADDRESS_STATE" as ptr<u8>), 20);
+    BillingAddressData__sv_CODE = jr_literal(&jls_976868331f4e, ("BILLINGADDRESS_CODE" as ptr<u8>), 19);
+    BillingAddressData__sv_COUNTRY = jr_literal(&jls_e4a2d657fef9, ("BILLINGADDRESS_COUNTRY" as ptr<u8>), 22);
+    return 0;
+    return 0;
+}
+fun BillingAddressData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun BillingAddressData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BillingAddressData__initFields(this);
+    return 0;
+    return 0;
+}
+fun BillingAddressData__new_0() -> i64 {
+    BillingAddressData__clinit();
+    var this: i64 = jnew(jcid_BillingAddressData, jsize_BillingAddressData);
+    BillingAddressData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_034ffdc340e4: i64 = 0;
+static jls_2eb02a3ccc7f: i64 = 0;
+static jls_c384d600d46a: i64 = 0;
+static jls_977d4646528b: i64 = 0;
+static jls_cfd643b7a203: i64 = 0;
+static jls_a62e84e67e8b: i64 = 0;
+static jls_c60161c51e2e: i64 = 0;
+static jls_993a87826b18: i64 = 0;
+static jls_d7b68e81d282: i64 = 0;
+static jls_ddd2ccec3e98: i64 = 0;
+static jls_9ae0aba3bcdd: i64 = 0;
+static jls_fa0fc91d160c: i64 = 0;
+static jls_976868331f4e: i64 = 0;
+static jls_e4a2d657fef9: i64 = 0;
+

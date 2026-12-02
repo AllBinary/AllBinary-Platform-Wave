@@ -1,0 +1,127 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.dhtml.html.table
+// jclass HtmlTableData extends Object
+// jfield HtmlTableData LEFT RIGHT NONE TOP BOTTOM TOPBOT SIDES ALL BORDERED BASIC ROWS FRAMES
+static HtmlTableData__sinit: i64 = 0;
+static HtmlTableData__sv_instance: i64 = 0;
+fun HtmlTableData__sget_instance() -> i64 {
+    HtmlTableData__clinit();
+    return HtmlTableData__sv_instance;
+    return 0;
+}
+fun HtmlTableData__sset_instance(v: i64) -> i64 {
+    HtmlTableData__clinit();
+    HtmlTableData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun HtmlTableData__clinit() -> i64 {
+    if ((HtmlTableData__sinit != 0)) {
+        return 0;
+    }
+    HtmlTableData__sinit = 1;
+    Object__clinit();
+    HtmlTableData__sv_instance = HtmlTableData__new_0();
+    return 0;
+    return 0;
+}
+fun HtmlTableData__initFields(this: i64) -> i64 {
+    HtmlTableData__uset_LEFT(this, jgetf_LEFT(CommonStrings__s_getInstance_0()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlTableData__uset_RIGHT(this, jgetf_RIGHT(CommonStrings__s_getInstance_0()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlTableData__uset_NONE(this, jr_literal(&jls_7e4731bc244d, ("none" as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlTableData__uset_TOP(this, jr_literal(&jls_4720535b3ccc, ("top" as ptr<u8>), 3));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlTableData__uset_BOTTOM(this, jr_literal(&jls_d491b7013a35, ("bottom" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlTableData__uset_TOPBOT(this, jr_literal(&jls_d32d4098f43d, ("topbot" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlTableData__uset_SIDES(this, jr_literal(&jls_6ee718585c3f, ("sides" as ptr<u8>), 5));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlTableData__uset_ALL(this, jr_literal(&jls_3a7dc43e293f, ("all" as ptr<u8>), 3));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlTableData__uset_BORDERED(this, jr_literal(&jls_1122fb1d7644, ("border" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlTableData__uset_BASIC(this, jr_literal(&jls_deb0f5042079, ("basic" as ptr<u8>), 5));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlTableData__uset_ROWS(this, jr_literal(&jls_1c1e28fbfd8b, ("rows" as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlTableData__uset_FRAMES(this, jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(7), 0, HtmlTableData__uget_NONE(this)), 1, HtmlTableData__uget_TOP(this)), 2, HtmlTableData__uget_BOTTOM(this)), 3, HtmlTableData__uget_TOPBOT(this)), 4, HtmlTableData__uget_SIDES(this)), 5, HtmlTableData__uget_ALL(this)), 6, HtmlTableData__uget_BORDERED(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun HtmlTableData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return HtmlTableData__initFields(this);
+    return 0;
+}
+fun HtmlTableData__new_0() -> i64 {
+    HtmlTableData__clinit();
+    var this: i64 = jnew(jcid_HtmlTableData, jsize_HtmlTableData);
+    HtmlTableData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun HtmlTableData__s_getInstance_0() -> i64 {
+    HtmlTableData__clinit();
+    return HtmlTableData__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_7e4731bc244d: i64 = 0;
+static jls_4720535b3ccc: i64 = 0;
+static jls_d491b7013a35: i64 = 0;
+static jls_d32d4098f43d: i64 = 0;
+static jls_6ee718585c3f: i64 = 0;
+static jls_3a7dc43e293f: i64 = 0;
+static jls_1122fb1d7644: i64 = 0;
+static jls_deb0f5042079: i64 = 0;
+static jls_1c1e28fbfd8b: i64 = 0;
+

@@ -1,0 +1,192 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.log
+// jclass LogUtil extends Object
+// jfield LogUtil logger logFormatUtil
+static LogUtil__sinit: i64 = 0;
+static LogUtil__sv_instance: i64 = 0;
+fun LogUtil__sget_instance() -> i64 {
+    LogUtil__clinit();
+    return LogUtil__sv_instance;
+    return 0;
+}
+fun LogUtil__sset_instance(v: i64) -> i64 {
+    LogUtil__clinit();
+    LogUtil__sv_instance = v;
+    return v;
+    return 0;
+}
+fun LogUtil__clinit() -> i64 {
+    if ((LogUtil__sinit != 0)) {
+        return 0;
+    }
+    LogUtil__sinit = 1;
+    Object__clinit();
+    LogUtil__sv_instance = LogUtil__new_0();
+    return 0;
+    return 0;
+}
+fun LogUtil__initFields(this: i64) -> i64 {
+    LogUtil__uset_logger(this, Logger__s_getLogger_1__hS(jm_getName_0(jr_literal(&jls_e6e6424d5b8a, ("LogUtil" as ptr<u8>), 7))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogUtil__uset_logFormatUtil(this, LogFormatUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun LogUtil__s_getInstance_0() -> i64 {
+    LogUtil__clinit();
+    return LogUtil__sget_instance();
+    return 0;
+    return 0;
+}
+fun LogUtil__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogUtil__initFields(this);
+    return 0;
+    return 0;
+}
+fun LogUtil__new_0() -> i64 {
+    LogUtil__clinit();
+    var this: i64 = jnew(jcid_LogUtil, jsize_LogUtil);
+    LogUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun LogUtil__m_init_0(this: i64) -> i64 {
+    PreLogUtil__s_put_3__hSOS(jr_literal(&jls_3c5bb16c7cf4, ("Loggin Initialized" as ptr<u8>), 18), this, jr_literal(&jls_f3ddb5b09400, ("init()" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun LogUtil__m_putL_1__pO(this: i64, p_log: i64) -> i64 {
+    var l_log: i64 = p_log;
+    var l_exception: i64 = jm_getThrowable_0(l_log);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    while (true) {
+        if (jt(jb((l_exception != 0)))) {
+            var l_specialMessage: i64 = jm_getSpecialMessage_0(l_log);
+            if ((jexc != 0)) {
+                break;
+            }
+            var l_anyType: i64 = jm_getObject_0(l_log);
+            if ((jexc != 0)) {
+                break;
+            }
+            var l_functionName: i64 = jm_getFunctionName_0(l_log);
+            if ((jexc != 0)) {
+                break;
+            }
+            var l_className: i64 = jgetf_EMPTY(CommonStrings__s_getInstance_0());
+            if ((jexc != 0)) {
+                break;
+            }
+            var l_clazz: i64 = jr_classNameOf(l_anyType);
+            if ((jexc != 0)) {
+                break;
+            }
+            if (jt(jb((jm_getName_0(l_clazz) != 0)))) {
+                l_className = jm_getName_0(l_clazz);
+                if ((jexc != 0)) {
+                    break;
+                }
+            }
+            var l_message: i64 = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_log_2__hUS(LogUtil__uget_logger(this), Level__sget_INFO(), l_message);
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun LogUtil__m_put_4__pSOSO(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) -> i64 {
+    var l_specialMessage: i64 = p_specialMessage;
+    var l_anyType: i64 = p_anyType;
+    var l_functionName: i64 = p_functionName;
+    var l_exception: i64 = p_exception;
+    while (true) {
+        var l_className: i64 = jgetf_EMPTY(CommonStrings__s_getInstance_0());
+        if ((jexc != 0)) {
+            break;
+        }
+        var l_clazz: i64 = jr_classNameOf(l_anyType);
+        if ((jexc != 0)) {
+            break;
+        }
+        if (jt(jb((jm_getName_0(l_clazz) != 0)))) {
+            l_className = jm_getName_0(l_clazz);
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        var l_message: i64 = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage);
+        if ((jexc != 0)) {
+            break;
+        }
+        if (jt(jb((l_exception != 0)))) {
+            jm_log_3__hUSO(LogUtil__uget_logger(this), Level__sget_SEVERE(), l_message, l_exception);
+            if ((jexc != 0)) {
+                break;
+            }
+        } else {
+            jm_log_2__hUS(LogUtil__uget_logger(this), Level__sget_INFO(), l_message);
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+static jls_e6e6424d5b8a: i64 = 0;
+static jls_3c5bb16c7cf4: i64 = 0;
+static jls_f3ddb5b09400: i64 = 0;
+

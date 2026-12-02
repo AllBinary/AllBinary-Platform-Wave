@@ -1,0 +1,78 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.system
+// jclass Memory extends Object
+static Memory__sinit: i64 = 0;
+fun Memory__clinit() -> i64 {
+    if ((Memory__sinit != 0)) {
+        return 0;
+    }
+    Memory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+fun Memory__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun Memory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return Memory__initFields(this);
+    return 0;
+}
+fun Memory__new_0() -> i64 {
+    Memory__clinit();
+    var this: i64 = jnew(jcid_Memory, jsize_Memory);
+    Memory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun Memory__s_getInfo_0() -> i64 {
+    Memory__clinit();
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_f45d3ec1f6bb, ("Memory: Free: " as ptr<u8>), 14));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOfLong(jm_freeMemory_0(Runtime__s_getRuntime_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_702c0ff55cf0, (" Total: " as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOfLong(jm_totalMemory_0(Runtime__s_getRuntime_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+}
+static jls_f45d3ec1f6bb: i64 = 0;
+static jls_702c0ff55cf0: i64 = 0;
+

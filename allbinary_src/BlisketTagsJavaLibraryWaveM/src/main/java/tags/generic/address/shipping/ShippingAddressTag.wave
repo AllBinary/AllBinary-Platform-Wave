@@ -1,0 +1,165 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage tags.generic.address.shipping
+// jclass ShippingAddressTag extends StoreValidationTransformTag
+// jfield ShippingAddressTag value
+static ShippingAddressTag__sinit: i64 = 0;
+fun ShippingAddressTag__clinit() -> i64 {
+    if ((ShippingAddressTag__sinit != 0)) {
+        return 0;
+    }
+    ShippingAddressTag__sinit = 1;
+    StoreValidationTransformTag__clinit();
+    return 0;
+    return 0;
+}
+fun ShippingAddressTag__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun ShippingAddressTag__init_0(this: i64) -> i64 {
+    StoreValidationTransformTag__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ShippingAddressTag__initFields(this);
+    return 0;
+    return 0;
+}
+fun ShippingAddressTag__new_0() -> i64 {
+    ShippingAddressTag__clinit();
+    var this: i64 = jnew(jcid_ShippingAddressTag, jsize_ShippingAddressTag);
+    ShippingAddressTag__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun ShippingAddressTag__m_doStartTag_0(this: i64) -> i64 {
+    while (true) {
+        if (jt(jb((jm_getCommand_0(this) != 0)))) {
+            if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_1442d9b12226, ("Basic Shipping Address View" as ptr<u8>), 27));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_bf73901eb739, ("views.generic.address.shipping.ViewShippingAddressesView" as ptr<u8>), 56));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_EDIT()) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_1442d9b12226, ("Basic Shipping Address View" as ptr<u8>), 27));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_0c46d0788c10, ("views.generic.address.shipping.EditShippingAddressesView" as ptr<u8>), 56));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_NEW()) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_1442d9b12226, ("Basic Shipping Address View" as ptr<u8>), 27));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_ac668f778ad0, ("views.generic.address.shipping.NewShippingAddressesView" as ptr<u8>), 55));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(ShippingAddressTag__uget_commonStrings(this))) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_1442d9b12226, ("Basic Shipping Address View" as ptr<u8>), 27));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_2686ee7b0dad, ("views.generic.address.shipping.AddShippingAddressesView" as ptr<u8>), 55));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(ShippingAddressTag__uget_commonStrings(this))) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_1442d9b12226, ("Basic Shipping Address View" as ptr<u8>), 27));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_002ad8b765ba, ("views.generic.address.shipping.DeleteShippingAddressesView" as ptr<u8>), 58));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), ShippingAddressData__sget_SELECT()) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_1442d9b12226, ("Basic Shipping Address View" as ptr<u8>), 27));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_187b99c053a8, ("views.generic.address.shipping.SelectShippingAddressesView" as ptr<u8>), 58));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), ShippingAddressData__sget_SETTOBILLINGADDRESS()) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_1442d9b12226, ("Basic Shipping Address View" as ptr<u8>), 27));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_62929fd61687, ("views.generic.address.shipping.SetShippingAddressesView" as ptr<u8>), 55));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else {
+                jthrow(Exception__new_1(jr_concat(jr_literal(&jls_29407329d4ad, ("No Such View Command: " as ptr<u8>), 22), jr_strOf(jm_getCommand_0(this)))));
+                if ((jexc != 0)) {
+                    break;
+                }
+            }
+            return StoreValidationTransformTag__m_doStartTag_0(this);
+        }
+        jthrow(Exception__new_1(jr_literal(&jls_2f9e4af4acb1, ("Command Null" as ptr<u8>), 12)));
+        if ((jexc != 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_LicensingException)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(ShippingAddressTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        return ShippingAddressTag__uget_SKIP_BODY(this);
+    } else if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(ShippingAddressTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        return ShippingAddressTag__uget_SKIP_BODY(this);
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+static jls_1442d9b12226: i64 = 0;
+static jls_bf73901eb739: i64 = 0;
+static jls_0c46d0788c10: i64 = 0;
+static jls_ac668f778ad0: i64 = 0;
+static jls_2686ee7b0dad: i64 = 0;
+static jls_002ad8b765ba: i64 = 0;
+static jls_187b99c053a8: i64 = 0;
+static jls_62929fd61687: i64 = 0;
+static jls_29407329d4ad: i64 = 0;
+static jls_2f9e4af4acb1: i64 = 0;
+

@@ -1,0 +1,101 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.java.characters
+// jclass CharacterSetData extends Object
+// jfield CharacterSetData US_ASCII ISO_8859_1 UTF_8 UTF_16 UTF_16BE UTF_16LE
+static CharacterSetData__sinit: i64 = 0;
+static CharacterSetData__sv_instance: i64 = 0;
+fun CharacterSetData__sget_instance() -> i64 {
+    CharacterSetData__clinit();
+    return CharacterSetData__sv_instance;
+    return 0;
+}
+fun CharacterSetData__sset_instance(v: i64) -> i64 {
+    CharacterSetData__clinit();
+    CharacterSetData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun CharacterSetData__clinit() -> i64 {
+    if ((CharacterSetData__sinit != 0)) {
+        return 0;
+    }
+    CharacterSetData__sinit = 1;
+    Object__clinit();
+    CharacterSetData__sv_instance = CharacterSetData__new_0();
+    return 0;
+    return 0;
+}
+fun CharacterSetData__initFields(this: i64) -> i64 {
+    CharacterSetData__uset_US_ASCII(this, jr_literal(&jls_aafae26388d8, ("US-ASCII" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CharacterSetData__uset_ISO_8859_1(this, jr_literal(&jls_a9f76838c6a3, ("ISO-8859-1" as ptr<u8>), 10));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CharacterSetData__uset_UTF_8(this, jr_literal(&jls_e9ce65c2c106, ("UTF-8" as ptr<u8>), 5));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CharacterSetData__uset_UTF_16(this, jr_literal(&jls_3c3145b686de, ("UTF-16" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CharacterSetData__uset_UTF_16BE(this, jr_literal(&jls_43a803eb7791, ("UTF-16BE" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CharacterSetData__uset_UTF_16LE(this, jr_literal(&jls_45f48cce636d, ("UTF-16LE" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun CharacterSetData__s_getInstance_0() -> i64 {
+    CharacterSetData__clinit();
+    return CharacterSetData__sget_instance();
+    return 0;
+    return 0;
+}
+fun CharacterSetData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CharacterSetData__initFields(this);
+    return 0;
+    return 0;
+}
+fun CharacterSetData__new_0() -> i64 {
+    CharacterSetData__clinit();
+    var this: i64 = jnew(jcid_CharacterSetData, jsize_CharacterSetData);
+    CharacterSetData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_aafae26388d8: i64 = 0;
+static jls_a9f76838c6a3: i64 = 0;
+static jls_e9ce65c2c106: i64 = 0;
+static jls_3c3145b686de: i64 = 0;
+static jls_43a803eb7791: i64 = 0;
+static jls_45f48cce636d: i64 = 0;
+

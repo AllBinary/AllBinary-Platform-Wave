@@ -1,0 +1,360 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.inventory.item
+// jclass BasicItemValidation extends Validation
+// jfield BasicItemValidation logUtil MAXWEIGHT MAXPRICE itemInterface
+static BasicItemValidation__sinit: i64 = 0;
+fun BasicItemValidation__clinit() -> i64 {
+    if ((BasicItemValidation__sinit != 0)) {
+        return 0;
+    }
+    BasicItemValidation__sinit = 1;
+    Validation__clinit();
+    return 0;
+    return 0;
+}
+fun BasicItemValidation__initFields(this: i64) -> i64 {
+    BasicItemValidation__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemValidation__uset_MAXWEIGHT(this, 14);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemValidation__uset_MAXPRICE(this, 14);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun BasicItemValidation__init_1(this: i64, p_itemInterface: i64) -> i64 {
+    var l_itemInterface: i64 = p_itemInterface;
+    Validation__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicItemValidation__initFields(this);
+    BasicItemValidation__uset_itemInterface(this, l_itemInterface);
+    return 0;
+    return 0;
+}
+fun BasicItemValidation__new_1(p_itemInterface: i64) -> i64 {
+    BasicItemValidation__clinit();
+    var this: i64 = jnew(jcid_BasicItemValidation, jsize_BasicItemValidation);
+    BasicItemValidation__init_1(this, p_itemInterface);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun BasicItemValidation__m_isValid_0(this: i64) -> i64 {
+    while (true) {
+        if (jt(jb((jt(jb((jt(jb((jm_getId_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            return 0;
+        }
+        var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
+        if ((jexc != 0)) {
+            break;
+        }
+        if (jt(jb((jt(jb((jm_getId_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getId_0(BasicItemValidation__uget_itemInterface(this))))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) > BasicItemValidation__uget_MAXWEIGHT(this)))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getSummary_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getDescription_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXBLOB()))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getCategory_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getType_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jm_getPrice_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jnot(jm_isValid_0(jm_getPrice_0(BasicItemValidation__uget_itemInterface(this))))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getGroups_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getOptions_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            return 0;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            return 0;
+        }
+        return 1;
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(BasicItemValidation__uget_logUtil(this), jr_literal(&jls_7a4316397c2f, ("Failed to validate form" as ptr<u8>), 23), this, jgetf_IS_VALID(BasicItemValidation__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun BasicItemValidation__m_validationInfo_0(this: i64) -> i64 {
+    while (true) {
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            break;
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getId_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_6882d71ac3e3, ("Id is invalid. Must be number < " as ptr<u8>), 32), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_literal(&jls_1005c9d6eec7, (" and > 0 digits.<br />" as ptr<u8>), 22)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
+        if ((jexc != 0)) {
+            break;
+        }
+        if (jt(jb((jt(jb((jm_getId_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getId_0(BasicItemValidation__uget_itemInterface(this))))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_5a43336a863b, ("Id is invalid. Must be > 0.<br />" as ptr<u8>), 33));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_e6a62ca38c8f, ("Number of items is invalid. Must be number < " as ptr<u8>), 45), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_literal(&jls_1005c9d6eec7, (" and > 0 digits.<br />" as ptr<u8>), 22)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_76467f86ad33, ("Number of items value is not a valid number.<br />" as ptr<u8>), 50));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_dfdcc3e272bd, ("Number in baskets is invalid. Must be < " as ptr<u8>), 40), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_literal(&jls_1005c9d6eec7, (" and > 0 digits.<br />" as ptr<u8>), 22)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_00e9fefb5412, ("In Baskets value is not a valid number.<br />" as ptr<u8>), 45));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) > BasicItemValidation__uget_MAXWEIGHT(this)))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_05dc1ce819e5, ("Weight value is invalid. Must be < " as ptr<u8>), 35), jr_strOfLong(BasicItemValidation__uget_MAXWEIGHT(this))), jr_literal(&jls_1005c9d6eec7, (" and > 0 digits.<br />" as ptr<u8>), 22)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_20f9b3d6fabc, ("Weight value is not a valid number.<br />" as ptr<u8>), 41));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_e39d36cb70b8, ("For Sale value is invalid. Must be < " as ptr<u8>), 37), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_literal(&jls_2a4be78163b1, (" and > 0 characters long.<br />" as ptr<u8>), 31)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_cc778189b46c, ("New Or Used value is invalid. Must be < " as ptr<u8>), 40), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_literal(&jls_2a4be78163b1, (" and > 0 characters long.<br />" as ptr<u8>), 31)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getSummary_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_7fb4717cad03, ("Summary value is invalid. Must be < " as ptr<u8>), 36), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_literal(&jls_2a4be78163b1, (" and > 0 characters long.<br />" as ptr<u8>), 31)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getDescription_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXBLOB()))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_2e02f675aa21, ("Description value is invalid. Must be < " as ptr<u8>), 40), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_literal(&jls_2a4be78163b1, (" and > 0 characters long.<br />" as ptr<u8>), 31)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_db43c207ed69, ("Keywords value is invalid. Must be < " as ptr<u8>), 37), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_literal(&jls_2a4be78163b1, (" and > 0 characters long.<br />" as ptr<u8>), 31)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getCategory_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_08b557d65b37, ("Category value is invalid. Must be < " as ptr<u8>), 37), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_literal(&jls_2a4be78163b1, (" and > 0 characters long.<br />" as ptr<u8>), 31)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getType_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_a2d72ccc58c7, ("Type value is invalid. Must be < " as ptr<u8>), 33), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_literal(&jls_2a4be78163b1, (" and > 0 characters long.<br />" as ptr<u8>), 31)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jm_getPrice_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jnot(jm_isValid_0(jm_getPrice_0(BasicItemValidation__uget_itemInterface(this))))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_ad74d5bc7504, ("Price value is invalid. Must be < " as ptr<u8>), 34), jr_strOfLong(BasicItemValidation__uget_MAXPRICE(this))), jr_literal(&jls_3d647982e4a9, (" and > 0 in length.<br />" as ptr<u8>), 25)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_d79fcae0ecc2, ("Custom items value is invalid. Must be number < " as ptr<u8>), 48), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_literal(&jls_1005c9d6eec7, (" and > 0 digits.<br />" as ptr<u8>), 22)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_b21652a4af9e, ("Downloadable item value is invalid. Must be number < " as ptr<u8>), 53), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_literal(&jls_1005c9d6eec7, (" and > 0 digits.<br />" as ptr<u8>), 22)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getGroups_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_743cf0ce8bce, ("Group item value is invalid. Must be number < " as ptr<u8>), 46), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_literal(&jls_1005c9d6eec7, (" and > 0 digits.<br />" as ptr<u8>), 22)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getOptions_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_ae1eada2dfb3, ("Option item value is invalid. Must be number < " as ptr<u8>), 47), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_literal(&jls_1005c9d6eec7, (" and > 0 digits.<br />" as ptr<u8>), 22)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_54e9ec03278a, ("Permission item value is invalid. Must be number < " as ptr<u8>), 51), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_literal(&jls_1005c9d6eec7, (" and > 0 digits.<br />" as ptr<u8>), 22)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        if (jt(jb((jt(jb((jt(jb((jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_6c2420a10f87, ("Special item value is invalid. Must be number < " as ptr<u8>), 48), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_literal(&jls_1005c9d6eec7, (" and > 0 digits.<br />" as ptr<u8>), 22)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(BasicItemValidation__uget_logUtil(this), jr_literal(&jls_fb2323b5b7fe, ("Failed to generate validation error info" as ptr<u8>), 40), this, jr_literal(&jls_24ba068a6e3b, ("validationInfo()" as ptr<u8>), 16), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+        return jr_literal(&jls_ac3d224b09d7, ("Error Validating Form" as ptr<u8>), 21);
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun BasicItemValidation__m_toValidationInfoDoc_0(this: i64) -> i64 {
+    return 0;
+    return 0;
+    return 0;
+}
+fun BasicItemValidation__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) -> i64 {
+    var l_document: i64 = p_document;
+    return 0;
+    return 0;
+    return 0;
+}
+static jls_7a4316397c2f: i64 = 0;
+static jls_6882d71ac3e3: i64 = 0;
+static jls_1005c9d6eec7: i64 = 0;
+static jls_5a43336a863b: i64 = 0;
+static jls_e6a62ca38c8f: i64 = 0;
+static jls_76467f86ad33: i64 = 0;
+static jls_dfdcc3e272bd: i64 = 0;
+static jls_00e9fefb5412: i64 = 0;
+static jls_05dc1ce819e5: i64 = 0;
+static jls_20f9b3d6fabc: i64 = 0;
+static jls_e39d36cb70b8: i64 = 0;
+static jls_2a4be78163b1: i64 = 0;
+static jls_cc778189b46c: i64 = 0;
+static jls_7fb4717cad03: i64 = 0;
+static jls_2e02f675aa21: i64 = 0;
+static jls_db43c207ed69: i64 = 0;
+static jls_08b557d65b37: i64 = 0;
+static jls_a2d72ccc58c7: i64 = 0;
+static jls_ad74d5bc7504: i64 = 0;
+static jls_3d647982e4a9: i64 = 0;
+static jls_d79fcae0ecc2: i64 = 0;
+static jls_b21652a4af9e: i64 = 0;
+static jls_743cf0ce8bce: i64 = 0;
+static jls_ae1eada2dfb3: i64 = 0;
+static jls_54e9ec03278a: i64 = 0;
+static jls_6c2420a10f87: i64 = 0;
+static jls_fb2323b5b7fe: i64 = 0;
+static jls_24ba068a6e3b: i64 = 0;
+static jls_ac3d224b09d7: i64 = 0;
+

@@ -1,0 +1,338 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.automation.actions.script
+// jclass ProfileActionScriptItem extends DefaultMutableTreeNode implements ProfileActionScriptItemInterface ActionListener
+// jfield ProfileActionScriptItem logUtil commonStrings jPopupMenu
+static ProfileActionScriptItem__sinit: i64 = 0;
+static ProfileActionScriptItem__sv_EDIT: i64 = 0;
+fun ProfileActionScriptItem__sget_EDIT() -> i64 {
+    ProfileActionScriptItem__clinit();
+    return ProfileActionScriptItem__sv_EDIT;
+    return 0;
+}
+fun ProfileActionScriptItem__sset_EDIT(v: i64) -> i64 {
+    ProfileActionScriptItem__clinit();
+    ProfileActionScriptItem__sv_EDIT = v;
+    return v;
+    return 0;
+}
+static ProfileActionScriptItem__sv_DELETE: i64 = 0;
+fun ProfileActionScriptItem__sget_DELETE() -> i64 {
+    ProfileActionScriptItem__clinit();
+    return ProfileActionScriptItem__sv_DELETE;
+    return 0;
+}
+fun ProfileActionScriptItem__sset_DELETE(v: i64) -> i64 {
+    ProfileActionScriptItem__clinit();
+    ProfileActionScriptItem__sv_DELETE = v;
+    return v;
+    return 0;
+}
+static ProfileActionScriptItem__sv_NEW_CONDITION: i64 = 0;
+fun ProfileActionScriptItem__sget_NEW_CONDITION() -> i64 {
+    ProfileActionScriptItem__clinit();
+    return ProfileActionScriptItem__sv_NEW_CONDITION;
+    return 0;
+}
+fun ProfileActionScriptItem__sset_NEW_CONDITION(v: i64) -> i64 {
+    ProfileActionScriptItem__clinit();
+    ProfileActionScriptItem__sv_NEW_CONDITION = v;
+    return v;
+    return 0;
+}
+static ProfileActionScriptItem__sv_NEW_INPUT: i64 = 0;
+fun ProfileActionScriptItem__sget_NEW_INPUT() -> i64 {
+    ProfileActionScriptItem__clinit();
+    return ProfileActionScriptItem__sv_NEW_INPUT;
+    return 0;
+}
+fun ProfileActionScriptItem__sset_NEW_INPUT(v: i64) -> i64 {
+    ProfileActionScriptItem__clinit();
+    ProfileActionScriptItem__sv_NEW_INPUT = v;
+    return v;
+    return 0;
+}
+static ProfileActionScriptItem__sv_NEW_OUTPUT: i64 = 0;
+fun ProfileActionScriptItem__sget_NEW_OUTPUT() -> i64 {
+    ProfileActionScriptItem__clinit();
+    return ProfileActionScriptItem__sv_NEW_OUTPUT;
+    return 0;
+}
+fun ProfileActionScriptItem__sset_NEW_OUTPUT(v: i64) -> i64 {
+    ProfileActionScriptItem__clinit();
+    ProfileActionScriptItem__sv_NEW_OUTPUT = v;
+    return v;
+    return 0;
+}
+static ProfileActionScriptItem__sv_NEW_COLOR_AT: i64 = 0;
+fun ProfileActionScriptItem__sget_NEW_COLOR_AT() -> i64 {
+    ProfileActionScriptItem__clinit();
+    return ProfileActionScriptItem__sv_NEW_COLOR_AT;
+    return 0;
+}
+fun ProfileActionScriptItem__sset_NEW_COLOR_AT(v: i64) -> i64 {
+    ProfileActionScriptItem__clinit();
+    ProfileActionScriptItem__sv_NEW_COLOR_AT = v;
+    return v;
+    return 0;
+}
+static ProfileActionScriptItem__sv_NEW_TIME_INTERVAL: i64 = 0;
+fun ProfileActionScriptItem__sget_NEW_TIME_INTERVAL() -> i64 {
+    ProfileActionScriptItem__clinit();
+    return ProfileActionScriptItem__sv_NEW_TIME_INTERVAL;
+    return 0;
+}
+fun ProfileActionScriptItem__sset_NEW_TIME_INTERVAL(v: i64) -> i64 {
+    ProfileActionScriptItem__clinit();
+    ProfileActionScriptItem__sv_NEW_TIME_INTERVAL = v;
+    return v;
+    return 0;
+}
+static ProfileActionScriptItem__sv_NEW_ALWAYS: i64 = 0;
+fun ProfileActionScriptItem__sget_NEW_ALWAYS() -> i64 {
+    ProfileActionScriptItem__clinit();
+    return ProfileActionScriptItem__sv_NEW_ALWAYS;
+    return 0;
+}
+fun ProfileActionScriptItem__sset_NEW_ALWAYS(v: i64) -> i64 {
+    ProfileActionScriptItem__clinit();
+    ProfileActionScriptItem__sv_NEW_ALWAYS = v;
+    return v;
+    return 0;
+}
+static ProfileActionScriptItem__sv_NEW_KEY_INPUT: i64 = 0;
+fun ProfileActionScriptItem__sget_NEW_KEY_INPUT() -> i64 {
+    ProfileActionScriptItem__clinit();
+    return ProfileActionScriptItem__sv_NEW_KEY_INPUT;
+    return 0;
+}
+fun ProfileActionScriptItem__sset_NEW_KEY_INPUT(v: i64) -> i64 {
+    ProfileActionScriptItem__clinit();
+    ProfileActionScriptItem__sv_NEW_KEY_INPUT = v;
+    return v;
+    return 0;
+}
+static ProfileActionScriptItem__sv_NEW_MOUSE_INPUT: i64 = 0;
+fun ProfileActionScriptItem__sget_NEW_MOUSE_INPUT() -> i64 {
+    ProfileActionScriptItem__clinit();
+    return ProfileActionScriptItem__sv_NEW_MOUSE_INPUT;
+    return 0;
+}
+fun ProfileActionScriptItem__sset_NEW_MOUSE_INPUT(v: i64) -> i64 {
+    ProfileActionScriptItem__clinit();
+    ProfileActionScriptItem__sv_NEW_MOUSE_INPUT = v;
+    return v;
+    return 0;
+}
+static ProfileActionScriptItem__sv_NEW_JOYSTICK_INPUT: i64 = 0;
+fun ProfileActionScriptItem__sget_NEW_JOYSTICK_INPUT() -> i64 {
+    ProfileActionScriptItem__clinit();
+    return ProfileActionScriptItem__sv_NEW_JOYSTICK_INPUT;
+    return 0;
+}
+fun ProfileActionScriptItem__sset_NEW_JOYSTICK_INPUT(v: i64) -> i64 {
+    ProfileActionScriptItem__clinit();
+    ProfileActionScriptItem__sv_NEW_JOYSTICK_INPUT = v;
+    return v;
+    return 0;
+}
+static ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT: i64 = 0;
+fun ProfileActionScriptItem__sget_NEW_IMAGE_OUTPUT() -> i64 {
+    ProfileActionScriptItem__clinit();
+    return ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT;
+    return 0;
+}
+fun ProfileActionScriptItem__sset_NEW_IMAGE_OUTPUT(v: i64) -> i64 {
+    ProfileActionScriptItem__clinit();
+    ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT = v;
+    return v;
+    return 0;
+}
+fun ProfileActionScriptItem__clinit() -> i64 {
+    if ((ProfileActionScriptItem__sinit != 0)) {
+        return 0;
+    }
+    ProfileActionScriptItem__sinit = 1;
+    DefaultMutableTreeNode__clinit();
+    ProfileActionScriptItem__sv_EDIT = jr_literal(&jls_00e89564ae6f, ("Edit" as ptr<u8>), 4);
+    ProfileActionScriptItem__sv_DELETE = jr_literal(&jls_b154e6d44c40, ("Delete" as ptr<u8>), 6);
+    ProfileActionScriptItem__sv_NEW_CONDITION = jr_literal(&jls_ff85cd84e2e0, ("New Condition" as ptr<u8>), 13);
+    ProfileActionScriptItem__sv_NEW_INPUT = jr_literal(&jls_37131c03ae8e, ("New Input" as ptr<u8>), 9);
+    ProfileActionScriptItem__sv_NEW_OUTPUT = jr_literal(&jls_9f187cd1e957, ("New Output" as ptr<u8>), 10);
+    ProfileActionScriptItem__sv_NEW_COLOR_AT = jr_literal(&jls_4cb243b1efd5, ("Color At" as ptr<u8>), 8);
+    ProfileActionScriptItem__sv_NEW_TIME_INTERVAL = jr_literal(&jls_44df14ffaa75, ("Time Interval" as ptr<u8>), 13);
+    ProfileActionScriptItem__sv_NEW_ALWAYS = jr_literal(&jls_2e6e9f8091d7, ("Always On/Off" as ptr<u8>), 13);
+    ProfileActionScriptItem__sv_NEW_KEY_INPUT = jr_literal(&jls_2098eba7b711, ("Key" as ptr<u8>), 3);
+    ProfileActionScriptItem__sv_NEW_MOUSE_INPUT = jr_literal(&jls_b41d1f59b468, ("Mouse" as ptr<u8>), 5);
+    ProfileActionScriptItem__sv_NEW_JOYSTICK_INPUT = jr_literal(&jls_aa04c098ca74, ("Joystick" as ptr<u8>), 8);
+    ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT = jr_literal(&jls_eed77631ee8f, ("Image" as ptr<u8>), 5);
+    return 0;
+    return 0;
+}
+fun ProfileActionScriptItem__initFields(this: i64) -> i64 {
+    ProfileActionScriptItem__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ProfileActionScriptItem__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun ProfileActionScriptItem__init_2(this: i64, p_label: i64, p_node: i64) -> i64 {
+    var l_label: i64 = p_label;
+    var l_node: i64 = p_node;
+    DefaultMutableTreeNode__init_1(this, l_label);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ProfileActionScriptItem__initFields(this);
+    jm_init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(ProfileActionScriptItem__uget_logUtil(this), jr_concat(jr_literal(&jls_a1ba19b48a6a, ("Label: " as ptr<u8>), 7), l_label), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun ProfileActionScriptItem__new_2(p_label: i64, p_node: i64) -> i64 {
+    ProfileActionScriptItem__clinit();
+    var this: i64 = jnew(jcid_ProfileActionScriptItem, jsize_ProfileActionScriptItem);
+    ProfileActionScriptItem__init_2(this, p_label, p_node);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun ProfileActionScriptItem__init_1(this: i64, p_label: i64) -> i64 {
+    var l_label: i64 = p_label;
+    DefaultMutableTreeNode__init_1(this, l_label);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ProfileActionScriptItem__initFields(this);
+    jm_init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(ProfileActionScriptItem__uget_logUtil(this), jr_concat(jr_literal(&jls_a1ba19b48a6a, ("Label: " as ptr<u8>), 7), l_label), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun ProfileActionScriptItem__new_1(p_label: i64) -> i64 {
+    ProfileActionScriptItem__clinit();
+    var this: i64 = jnew(jcid_ProfileActionScriptItem, jsize_ProfileActionScriptItem);
+    ProfileActionScriptItem__init_1(this, p_label);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun ProfileActionScriptItem__m_init_0(this: i64) -> i64 {
+    jm_setJPopupMenu_1__hO(this, JPopupMenu__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_jMenuItemEdit: i64 = JMenuItem__new_1(ProfileActionScriptItem__uget_EDIT(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_jMenuItemDelete: i64 = JMenuItem__new_1(ProfileActionScriptItem__uget_DELETE(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_addActionListener_1__hO(l_jMenuItemEdit, this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_addActionListener_1__hO(l_jMenuItemDelete, this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_add_1__hO(jm_getJPopupMenu_0(this), l_jMenuItemEdit);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_add_1__hO(jm_getJPopupMenu_0(this), l_jMenuItemDelete);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun ProfileActionScriptItem__m_process_1__pO(this: i64, p_frame: i64) -> i64 {
+    var l_frame: i64 = p_frame;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun ProfileActionScriptItem__m_getJPopupMenu_0(this: i64) -> i64 {
+    return ProfileActionScriptItem__uget_jPopupMenu(this);
+    return 0;
+    return 0;
+}
+fun ProfileActionScriptItem__m_showDialog_0(this: i64) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun ProfileActionScriptItem__m_actionPerformed_1__pO(this: i64, p_actionEvent: i64) -> i64 {
+    var l_actionEvent: i64 = p_actionEvent;
+    if (jt(jb((jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), ProfileActionScriptItem__sget_EDIT()) == 0)))) {
+        jm_showDialog_0(this);
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+}
+fun ProfileActionScriptItem__m_setJPopupMenu_1__pO(this: i64, p_jPopupMenu: i64) -> i64 {
+    var l_jPopupMenu: i64 = p_jPopupMenu;
+    ProfileActionScriptItem__uset_jPopupMenu(this, l_jPopupMenu);
+    return 0;
+    return 0;
+}
+static jls_00e89564ae6f: i64 = 0;
+static jls_b154e6d44c40: i64 = 0;
+static jls_ff85cd84e2e0: i64 = 0;
+static jls_37131c03ae8e: i64 = 0;
+static jls_9f187cd1e957: i64 = 0;
+static jls_4cb243b1efd5: i64 = 0;
+static jls_44df14ffaa75: i64 = 0;
+static jls_2e6e9f8091d7: i64 = 0;
+static jls_2098eba7b711: i64 = 0;
+static jls_b41d1f59b468: i64 = 0;
+static jls_aa04c098ca74: i64 = 0;
+static jls_eed77631ee8f: i64 = 0;
+static jls_a1ba19b48a6a: i64 = 0;
+

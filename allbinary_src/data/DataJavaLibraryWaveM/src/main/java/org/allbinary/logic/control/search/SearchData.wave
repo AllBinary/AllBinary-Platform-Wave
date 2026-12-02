@@ -1,0 +1,372 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.control.search
+// jclass SearchData extends Object
+static SearchData__sinit: i64 = 0;
+static SearchData__sv_TOTAL_NUMBER_PAGES: i64 = 0;
+fun SearchData__sget_TOTAL_NUMBER_PAGES() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_TOTAL_NUMBER_PAGES;
+    return 0;
+}
+fun SearchData__sset_TOTAL_NUMBER_PAGES(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_TOTAL_NUMBER_PAGES = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE: i64 = 0;
+fun SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE;
+    return 0;
+}
+fun SearchData__sset_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_TOTAL_NUMBER_ITEMS: i64 = 0;
+fun SearchData__sget_TOTAL_NUMBER_ITEMS() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_TOTAL_NUMBER_ITEMS;
+    return 0;
+}
+fun SearchData__sset_TOTAL_NUMBER_ITEMS(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_TOTAL_NUMBER_ITEMS = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_DEFAULT_PAGE_LENGTH: i64 = 0;
+fun SearchData__sget_DEFAULT_PAGE_LENGTH() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_DEFAULT_PAGE_LENGTH;
+    return 0;
+}
+fun SearchData__sset_DEFAULT_PAGE_LENGTH(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_DEFAULT_PAGE_LENGTH = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_GENERATESTATICPAGES: i64 = 0;
+fun SearchData__sget_GENERATESTATICPAGES() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_GENERATESTATICPAGES;
+    return 0;
+}
+fun SearchData__sset_GENERATESTATICPAGES(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_GENERATESTATICPAGES = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_SEARCHBYSUMMARY: i64 = 0;
+fun SearchData__sget_SEARCHBYSUMMARY() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_SEARCHBYSUMMARY;
+    return 0;
+}
+fun SearchData__sset_SEARCHBYSUMMARY(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_SEARCHBYSUMMARY = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_SEARCHBYDESCRIPTION: i64 = 0;
+fun SearchData__sget_SEARCHBYDESCRIPTION() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_SEARCHBYDESCRIPTION;
+    return 0;
+}
+fun SearchData__sset_SEARCHBYDESCRIPTION(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_SEARCHBYDESCRIPTION = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_SEARCHBYCATEGORY: i64 = 0;
+fun SearchData__sget_SEARCHBYCATEGORY() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_SEARCHBYCATEGORY;
+    return 0;
+}
+fun SearchData__sset_SEARCHBYCATEGORY(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_SEARCHBYCATEGORY = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_SEARCHCATEGORIES: i64 = 0;
+fun SearchData__sget_SEARCHCATEGORIES() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_SEARCHCATEGORIES;
+    return 0;
+}
+fun SearchData__sset_SEARCHCATEGORIES(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_SEARCHCATEGORIES = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_FILENAME: i64 = 0;
+fun SearchData__sget_FILENAME() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_FILENAME;
+    return 0;
+}
+fun SearchData__sset_FILENAME(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_FILENAME = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_COLUMNNAME: i64 = 0;
+fun SearchData__sget_COLUMNNAME() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_COLUMNNAME;
+    return 0;
+}
+fun SearchData__sset_COLUMNNAME(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_COLUMNNAME = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_COLUMNVALUE: i64 = 0;
+fun SearchData__sget_COLUMNVALUE() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_COLUMNVALUE;
+    return 0;
+}
+fun SearchData__sset_COLUMNVALUE(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_COLUMNVALUE = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_PARAMS: i64 = 0;
+fun SearchData__sget_PARAMS() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_PARAMS;
+    return 0;
+}
+fun SearchData__sset_PARAMS(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_PARAMS = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_LENGTH: i64 = 0;
+fun SearchData__sget_LENGTH() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_LENGTH;
+    return 0;
+}
+fun SearchData__sset_LENGTH(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_LENGTH = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_ORDER: i64 = 0;
+fun SearchData__sget_ORDER() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_ORDER;
+    return 0;
+}
+fun SearchData__sset_ORDER(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_ORDER = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_PAGE: i64 = 0;
+fun SearchData__sget_PAGE() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_PAGE;
+    return 0;
+}
+fun SearchData__sset_PAGE(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_PAGE = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_FIELDS: i64 = 0;
+fun SearchData__sget_FIELDS() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_FIELDS;
+    return 0;
+}
+fun SearchData__sset_FIELDS(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_FIELDS = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_FIELD: i64 = 0;
+fun SearchData__sget_FIELD() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_FIELD;
+    return 0;
+}
+fun SearchData__sset_FIELD(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_FIELD = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_SORTBY: i64 = 0;
+fun SearchData__sget_SORTBY() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_SORTBY;
+    return 0;
+}
+fun SearchData__sset_SORTBY(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_SORTBY = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_TYPE: i64 = 0;
+fun SearchData__sget_TYPE() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_TYPE;
+    return 0;
+}
+fun SearchData__sset_TYPE(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_TYPE = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_PAGE_INFO: i64 = 0;
+fun SearchData__sget_PAGE_INFO() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_PAGE_INFO;
+    return 0;
+}
+fun SearchData__sset_PAGE_INFO(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_PAGE_INFO = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_SEARCH: i64 = 0;
+fun SearchData__sget_SEARCH() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_SEARCH;
+    return 0;
+}
+fun SearchData__sset_SEARCH(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_SEARCH = v;
+    return v;
+    return 0;
+}
+static SearchData__sv_MAKEPUBLIC: i64 = 0;
+fun SearchData__sget_MAKEPUBLIC() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_MAKEPUBLIC;
+    return 0;
+}
+fun SearchData__sset_MAKEPUBLIC(v: i64) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_MAKEPUBLIC = v;
+    return v;
+    return 0;
+}
+fun SearchData__clinit() -> i64 {
+    if ((SearchData__sinit != 0)) {
+        return 0;
+    }
+    SearchData__sinit = 1;
+    Object__clinit();
+    SearchData__sv_TOTAL_NUMBER_PAGES = jr_literal(&jls_f31b966be58e, ("SEARCHDATA_TOTALNUMBEROFPAGES" as ptr<u8>), 29);
+    SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE = jr_literal(&jls_e9779c98f373, ("SEARCHDATA_TOTALNUMBEROFITEMSONTHISPAGE" as ptr<u8>), 39);
+    SearchData__sv_TOTAL_NUMBER_ITEMS = jr_literal(&jls_38a824b37ca2, ("SEARCHDATA_TOTALNUMBEROFITEMS" as ptr<u8>), 29);
+    SearchData__sv_DEFAULT_PAGE_LENGTH = 10;
+    SearchData__sv_GENERATESTATICPAGES = jr_literal(&jls_740dbfbaad05, ("Generate Static Pages" as ptr<u8>), 21);
+    SearchData__sv_SEARCHBYSUMMARY = jr_literal(&jls_1b0698696b15, ("Search By Summary" as ptr<u8>), 17);
+    SearchData__sv_SEARCHBYDESCRIPTION = jr_literal(&jls_5df6608afc4d, ("Search By Description" as ptr<u8>), 21);
+    SearchData__sv_SEARCHBYCATEGORY = jr_literal(&jls_4d890bd952fa, ("Search By Category" as ptr<u8>), 18);
+    SearchData__sv_SEARCHCATEGORIES = jr_literal(&jls_b3a4cd421bcc, ("Search Categories" as ptr<u8>), 17);
+    SearchData__sv_FILENAME = jr_literal(&jls_37d922d99e3e, ("SEARCHDATA_BASEFILENAME" as ptr<u8>), 23);
+    SearchData__sv_COLUMNNAME = jr_literal(&jls_a991d7a5f02e, ("COLUMN_NAME" as ptr<u8>), 11);
+    SearchData__sv_COLUMNVALUE = jr_literal(&jls_9443d917d25e, ("COLUMN_VALUE" as ptr<u8>), 12);
+    SearchData__sv_PARAMS = jr_literal(&jls_5b29fdc77280, ("SEARCHDATA_PARAMS" as ptr<u8>), 17);
+    SearchData__sv_LENGTH = jr_literal(&jls_d691f84dc1be, ("SEARCHDATA_LENGTH" as ptr<u8>), 17);
+    SearchData__sv_ORDER = jr_literal(&jls_b69f51d8eccc, ("SEARCHDATA_ORDER" as ptr<u8>), 16);
+    SearchData__sv_PAGE = jr_literal(&jls_495781f3bc1c, ("SEARCHDATA_PAGE" as ptr<u8>), 15);
+    SearchData__sv_FIELDS = jr_literal(&jls_85c02e54939e, ("SEARCHDATA_FIELDS" as ptr<u8>), 17);
+    SearchData__sv_FIELD = jr_literal(&jls_18c00038f308, ("SEARCHDATA_FIELD" as ptr<u8>), 16);
+    SearchData__sv_SORTBY = jr_literal(&jls_d46b036b9386, ("SEARCHDATA_SORTBY" as ptr<u8>), 17);
+    SearchData__sv_TYPE = jr_literal(&jls_a2eab1570926, ("SEARCHDATA_TYPE" as ptr<u8>), 15);
+    SearchData__sv_PAGE_INFO = jr_literal(&jls_4c6964433a1d, ("pageInfo" as ptr<u8>), 8);
+    SearchData__sv_SEARCH = jr_literal(&jls_4ad42162ba8f, ("search" as ptr<u8>), 6);
+    SearchData__sv_MAKEPUBLIC = jr_literal(&jls_0e8e271b7a48, ("Make Public" as ptr<u8>), 11);
+    return 0;
+    return 0;
+}
+fun SearchData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun SearchData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    SearchData__initFields(this);
+    return 0;
+    return 0;
+}
+fun SearchData__new_0() -> i64 {
+    SearchData__clinit();
+    var this: i64 = jnew(jcid_SearchData, jsize_SearchData);
+    SearchData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_f31b966be58e: i64 = 0;
+static jls_e9779c98f373: i64 = 0;
+static jls_38a824b37ca2: i64 = 0;
+static jls_740dbfbaad05: i64 = 0;
+static jls_1b0698696b15: i64 = 0;
+static jls_5df6608afc4d: i64 = 0;
+static jls_4d890bd952fa: i64 = 0;
+static jls_b3a4cd421bcc: i64 = 0;
+static jls_37d922d99e3e: i64 = 0;
+static jls_a991d7a5f02e: i64 = 0;
+static jls_9443d917d25e: i64 = 0;
+static jls_5b29fdc77280: i64 = 0;
+static jls_d691f84dc1be: i64 = 0;
+static jls_b69f51d8eccc: i64 = 0;
+static jls_495781f3bc1c: i64 = 0;
+static jls_85c02e54939e: i64 = 0;
+static jls_18c00038f308: i64 = 0;
+static jls_d46b036b9386: i64 = 0;
+static jls_a2eab1570926: i64 = 0;
+static jls_4c6964433a1d: i64 = 0;
+static jls_4ad42162ba8f: i64 = 0;
+static jls_0e8e271b7a48: i64 = 0;
+

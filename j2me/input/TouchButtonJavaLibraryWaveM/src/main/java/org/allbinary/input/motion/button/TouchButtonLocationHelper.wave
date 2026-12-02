@@ -1,0 +1,171 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.motion.button
+// jclass TouchButtonLocationHelper extends Object
+// jfield TouchButtonLocationHelper totalColumns totalRows columnsRemainder rowsRemainder columnsRemainderHalf rowsRemainderHalf
+static TouchButtonLocationHelper__sinit: i64 = 0;
+fun TouchButtonLocationHelper__clinit() -> i64 {
+    if ((TouchButtonLocationHelper__sinit != 0)) {
+        return 0;
+    }
+    TouchButtonLocationHelper__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+fun TouchButtonLocationHelper__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun TouchButtonLocationHelper__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchButtonLocationHelper__initFields(this);
+    var l_buttonSize: i64 = jgetf_STANDARD_BUTTON_SIZE(CommonButtons__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchButtonLocationHelper__uset_totalColumns(this, Math__s_roundFloat_1(jd2f(jd((jf(jd2f(jl2d(jm_getLastWidth_0(l_displayInfo)))) / jf(jd2f(jl2d(l_buttonSize))))))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchButtonLocationHelper__uset_totalRows(this, Math__s_roundFloat_1(jd2f(jd((jf(jd2f(jl2d(jm_getLastHeight_0(l_displayInfo)))) / jf(jd2f(jl2d(l_buttonSize))))))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchButtonLocationHelper__uset_columnsRemainder(this, jirem(jm_getLastWidth_0(l_displayInfo), l_buttonSize));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchButtonLocationHelper__uset_columnsRemainderHalf(this, (jishr(TouchButtonLocationHelper__uget_columnsRemainder(this), 1)));
+    TouchButtonLocationHelper__uset_rowsRemainder(this, jirem(jm_getLastHeight_0(l_displayInfo), l_buttonSize));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchButtonLocationHelper__uset_rowsRemainderHalf(this, (jishr(TouchButtonLocationHelper__uget_rowsRemainder(this), 1)));
+    return 0;
+    return 0;
+}
+fun TouchButtonLocationHelper__new_0() -> i64 {
+    TouchButtonLocationHelper__clinit();
+    var this: i64 = jnew(jcid_TouchButtonLocationHelper, jsize_TouchButtonLocationHelper);
+    TouchButtonLocationHelper__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun TouchButtonLocationHelper__m_getTotalColumns_0(this: i64) -> i64 {
+    return TouchButtonLocationHelper__uget_totalColumns(this);
+    return 0;
+    return 0;
+}
+fun TouchButtonLocationHelper__m_getTotalRows_0(this: i64) -> i64 {
+    return TouchButtonLocationHelper__uget_totalRows(this);
+    return 0;
+    return 0;
+}
+fun TouchButtonLocationHelper__m_getColumnsRemainder_0(this: i64) -> i64 {
+    return TouchButtonLocationHelper__uget_columnsRemainder(this);
+    return 0;
+    return 0;
+}
+fun TouchButtonLocationHelper__m_getRowsRemainder_0(this: i64) -> i64 {
+    return TouchButtonLocationHelper__uget_rowsRemainder(this);
+    return 0;
+    return 0;
+}
+fun TouchButtonLocationHelper__m_getColumnsRemainderHalf_0(this: i64) -> i64 {
+    return TouchButtonLocationHelper__uget_columnsRemainderHalf(this);
+    return 0;
+    return 0;
+}
+fun TouchButtonLocationHelper__m_getRowsRemainderHalf_0(this: i64) -> i64 {
+    return TouchButtonLocationHelper__uget_rowsRemainderHalf(this);
+    return 0;
+    return 0;
+}
+fun TouchButtonLocationHelper__m_toString_0(this: i64) -> i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_9c3af5fb4ea8, ("totalColumns: " as ptr<u8>), 14));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, TouchButtonLocationHelper__uget_totalColumns(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_fbf2bd302d24, (" totalRows: " as ptr<u8>), 12));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, TouchButtonLocationHelper__uget_totalRows(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_b1594c2360f0, (" columnsRemainder: " as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, TouchButtonLocationHelper__uget_columnsRemainder(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_8bb7e9988fcb, (" rowsRemainder: " as ptr<u8>), 16));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, TouchButtonLocationHelper__uget_rowsRemainder(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_bbff7f3b0835, (" columnsRemainderHalf: " as ptr<u8>), 23));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, TouchButtonLocationHelper__uget_columnsRemainderHalf(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_69ec7379a434, (" rowsRemainderHalf: " as ptr<u8>), 20));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, TouchButtonLocationHelper__uget_rowsRemainderHalf(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+}
+static jls_9c3af5fb4ea8: i64 = 0;
+static jls_fbf2bd302d24: i64 = 0;
+static jls_b1594c2360f0: i64 = 0;
+static jls_8bb7e9988fcb: i64 = 0;
+static jls_bbff7f3b0835: i64 = 0;
+static jls_69ec7379a434: i64 = 0;
+

@@ -1,0 +1,125 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2026 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.io.file.directory
+// jclass TrackedStrings extends Object
+// jfield TrackedStrings TARGET_PATH_WINDOWS TARGET_PATH_UNIX HTML_TEMP APPLICATION APP GIT_COMMAND CHANGE_DIRECTORY_OPTION LIST_FILES_COMMAND ERROR_UNMATCH_OPTION PATHSPEC_SEPARATOR SEP_BY_NULL_CHAR_INSTEAD_OF_NEW_LINE
+static TrackedStrings__sinit: i64 = 0;
+static TrackedStrings__sv_instance: i64 = 0;
+fun TrackedStrings__sget_instance() -> i64 {
+    TrackedStrings__clinit();
+    return TrackedStrings__sv_instance;
+    return 0;
+}
+fun TrackedStrings__sset_instance(v: i64) -> i64 {
+    TrackedStrings__clinit();
+    TrackedStrings__sv_instance = v;
+    return v;
+    return 0;
+}
+fun TrackedStrings__clinit() -> i64 {
+    if ((TrackedStrings__sinit != 0)) {
+        return 0;
+    }
+    TrackedStrings__sinit = 1;
+    Object__clinit();
+    TrackedStrings__sv_instance = TrackedStrings__new_0();
+    return 0;
+    return 0;
+}
+fun TrackedStrings__initFields(this: i64) -> i64 {
+    TrackedStrings__uset_TARGET_PATH_WINDOWS(this, jr_literal(&jls_73ff93b4aa8d, ("\\target\\" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TrackedStrings__uset_TARGET_PATH_UNIX(this, jr_literal(&jls_0d0bad4dafe6, ("/target/" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TrackedStrings__uset_HTML_TEMP(this, jr_literal(&jls_2dbae5fd0ad0, ("HTMLTemp" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TrackedStrings__uset_APPLICATION(this, jr_literal(&jls_67bc35b526d6, ("Application" as ptr<u8>), 11));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TrackedStrings__uset_APP(this, jr_literal(&jls_1ffb6d494033, ("\\app" as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TrackedStrings__uset_GIT_COMMAND(this, jr_literal(&jls_f2b0d6d8c944, ("git" as ptr<u8>), 3));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TrackedStrings__uset_CHANGE_DIRECTORY_OPTION(this, jr_literal(&jls_9b346e2a124e, ("-C" as ptr<u8>), 2));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TrackedStrings__uset_LIST_FILES_COMMAND(this, jr_literal(&jls_3185ed1d4eb8, ("ls-files" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TrackedStrings__uset_ERROR_UNMATCH_OPTION(this, jr_literal(&jls_818db5964174, ("--error-unmatch" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TrackedStrings__uset_PATHSPEC_SEPARATOR(this, jr_literal(&jls_735b34401cb9, ("--" as ptr<u8>), 2));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TrackedStrings__uset_SEP_BY_NULL_CHAR_INSTEAD_OF_NEW_LINE(this, jr_literal(&jls_135d8ef4a0e7, ("-z" as ptr<u8>), 2));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun TrackedStrings__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return TrackedStrings__initFields(this);
+    return 0;
+}
+fun TrackedStrings__new_0() -> i64 {
+    TrackedStrings__clinit();
+    var this: i64 = jnew(jcid_TrackedStrings, jsize_TrackedStrings);
+    TrackedStrings__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun TrackedStrings__s_getInstance_0() -> i64 {
+    TrackedStrings__clinit();
+    return TrackedStrings__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_73ff93b4aa8d: i64 = 0;
+static jls_0d0bad4dafe6: i64 = 0;
+static jls_2dbae5fd0ad0: i64 = 0;
+static jls_67bc35b526d6: i64 = 0;
+static jls_1ffb6d494033: i64 = 0;
+static jls_f2b0d6d8c944: i64 = 0;
+static jls_9b346e2a124e: i64 = 0;
+static jls_3185ed1d4eb8: i64 = 0;
+static jls_818db5964174: i64 = 0;
+static jls_735b34401cb9: i64 = 0;
+static jls_135d8ef4a0e7: i64 = 0;
+

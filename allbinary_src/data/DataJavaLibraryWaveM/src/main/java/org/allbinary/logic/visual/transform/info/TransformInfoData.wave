@@ -1,0 +1,151 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.transform.info
+// jclass TransformInfoData extends Object
+// jfield TransformInfoData PARENT MAPPED NAME DESCRIPTION CATEGORY OBJECTFILENAME OBJECT OBJECTCONFIGFILENAME OBJECTCONFIG TEMPLATEFILENAME TEMPLATE DATAFILENAME DATA LABEL OWNER PARTIAL
+static TransformInfoData__sinit: i64 = 0;
+static TransformInfoData__sv_instance: i64 = 0;
+fun TransformInfoData__sget_instance() -> i64 {
+    TransformInfoData__clinit();
+    return TransformInfoData__sv_instance;
+    return 0;
+}
+fun TransformInfoData__sset_instance(v: i64) -> i64 {
+    TransformInfoData__clinit();
+    TransformInfoData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun TransformInfoData__clinit() -> i64 {
+    if ((TransformInfoData__sinit != 0)) {
+        return 0;
+    }
+    TransformInfoData__sinit = 1;
+    Object__clinit();
+    TransformInfoData__sv_instance = TransformInfoData__new_0();
+    return 0;
+    return 0;
+}
+fun TransformInfoData__initFields(this: i64) -> i64 {
+    TransformInfoData__uset_PARENT(this, jr_literal(&jls_a42b2d952a87, ("TRANSFORM_INFO_PARENT" as ptr<u8>), 21));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformInfoData__uset_MAPPED(this, jr_literal(&jls_558afa12d539, ("TRANSFORM_INFO_MAPPED" as ptr<u8>), 21));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformInfoData__uset_NAME(this, jr_literal(&jls_e9c4ce5e889e, ("TRANSFORM_INFO_NAME" as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformInfoData__uset_DESCRIPTION(this, jr_literal(&jls_5b4e1c7ccada, ("TRANSFORM_INFO_DESCRIPTION" as ptr<u8>), 26));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformInfoData__uset_CATEGORY(this, jr_literal(&jls_715d4e4c95e5, ("TRANSFORM_INFO_CATEGORY" as ptr<u8>), 23));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformInfoData__uset_OBJECTFILENAME(this, jr_literal(&jls_6940cf6a725b, ("TRANSFORM_INFO_OBJECTFILENAME" as ptr<u8>), 29));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformInfoData__uset_OBJECT(this, jr_literal(&jls_b4068da49d22, ("TRANSFORM_INFO_OBJECT" as ptr<u8>), 21));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformInfoData__uset_OBJECTCONFIGFILENAME(this, jr_literal(&jls_d216141c1479, ("TRANSFORM_INFO_OBJECTCONFIGFILENAME" as ptr<u8>), 35));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformInfoData__uset_OBJECTCONFIG(this, jr_literal(&jls_5704c25d1cb7, ("TRANSFORM_INFO_OBJECTCONFIG" as ptr<u8>), 27));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformInfoData__uset_TEMPLATEFILENAME(this, jr_literal(&jls_5c2c9733c50e, ("TRANSFORM_INFO_TEMPLATEFILENAME" as ptr<u8>), 31));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformInfoData__uset_TEMPLATE(this, jr_literal(&jls_44ae3d758fd4, ("TRANSFORM_INFO_TEMPLATE" as ptr<u8>), 23));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformInfoData__uset_DATAFILENAME(this, jr_literal(&jls_8c998df4b101, ("TRANSFORM_INFO_DATAFILENAME" as ptr<u8>), 27));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformInfoData__uset_DATA(this, jr_literal(&jls_3b7c3207801a, ("TRANSFORM_INFO_DATA" as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformInfoData__uset_LABEL(this, jr_literal(&jls_03a6c0d8eda8, ("TRANSFORM_INFO_LABEL" as ptr<u8>), 20));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformInfoData__uset_OWNER(this, jr_concat(jr_literal(&jls_7d4fea2dccbe, ("OWNER_" as ptr<u8>), 6), TransformInfoData__uget_NAME(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformInfoData__uset_PARTIAL(this, jr_concat(jr_literal(&jls_4f0ff57121d7, ("PARTIAL_" as ptr<u8>), 8), TransformInfoData__uget_NAME(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun TransformInfoData__s_getInstance_0() -> i64 {
+    TransformInfoData__clinit();
+    return TransformInfoData__sget_instance();
+    return 0;
+    return 0;
+}
+fun TransformInfoData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformInfoData__initFields(this);
+    return 0;
+    return 0;
+}
+fun TransformInfoData__new_0() -> i64 {
+    TransformInfoData__clinit();
+    var this: i64 = jnew(jcid_TransformInfoData, jsize_TransformInfoData);
+    TransformInfoData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_a42b2d952a87: i64 = 0;
+static jls_558afa12d539: i64 = 0;
+static jls_e9c4ce5e889e: i64 = 0;
+static jls_5b4e1c7ccada: i64 = 0;
+static jls_715d4e4c95e5: i64 = 0;
+static jls_6940cf6a725b: i64 = 0;
+static jls_b4068da49d22: i64 = 0;
+static jls_d216141c1479: i64 = 0;
+static jls_5704c25d1cb7: i64 = 0;
+static jls_5c2c9733c50e: i64 = 0;
+static jls_44ae3d758fd4: i64 = 0;
+static jls_8c998df4b101: i64 = 0;
+static jls_3b7c3207801a: i64 = 0;
+static jls_03a6c0d8eda8: i64 = 0;
+static jls_7d4fea2dccbe: i64 = 0;
+static jls_4f0ff57121d7: i64 = 0;
+

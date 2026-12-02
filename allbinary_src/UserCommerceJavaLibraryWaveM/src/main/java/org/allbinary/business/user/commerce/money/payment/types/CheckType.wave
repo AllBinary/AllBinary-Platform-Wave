@@ -1,0 +1,59 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.money.payment.types
+// jclass CheckType extends Object
+// jfield CheckType types
+static CheckType__sinit: i64 = 0;
+fun CheckType__clinit() -> i64 {
+    if ((CheckType__sinit != 0)) {
+        return 0;
+    }
+    CheckType__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+fun CheckType__initFields(this: i64) -> i64 {
+    CheckType__uset_types(this, jr_aput(jr_aput(jr_aput(jr_newArray(3), 0, jr_literal(&jls_cc7c0e211f65, ("Check" as ptr<u8>), 5)), 1, jr_literal(&jls_81e01e39d6df, ("Money Order" as ptr<u8>), 11)), 2, jr_literal(&jls_17827f4d2e1d, ("Cashiers Check" as ptr<u8>), 14)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun CheckType__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CheckType__initFields(this);
+    return 0;
+    return 0;
+}
+fun CheckType__new_0() -> i64 {
+    CheckType__clinit();
+    var this: i64 = jnew(jcid_CheckType, jsize_CheckType);
+    CheckType__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_cc7c0e211f65: i64 = 0;
+static jls_81e01e39d6df: i64 = 0;
+static jls_17827f4d2e1d: i64 = 0;
+

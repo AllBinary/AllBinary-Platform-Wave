@@ -1,0 +1,71 @@
+// Generated Code Do Not Modify
+// jpackage org.bouncycastle.jce.provider
+// jclass BouncyCastleProvider extends Provider
+static BouncyCastleProvider__sinit: i64 = 0;
+static BouncyCastleProvider__sv_info: i64 = 0;
+fun BouncyCastleProvider__sget_info() -> i64 {
+    BouncyCastleProvider__clinit();
+    return BouncyCastleProvider__sv_info;
+    return 0;
+}
+fun BouncyCastleProvider__sset_info(v: i64) -> i64 {
+    BouncyCastleProvider__clinit();
+    BouncyCastleProvider__sv_info = v;
+    return v;
+    return 0;
+}
+static BouncyCastleProvider__sv_PROVIDER_NAME: i64 = 0;
+fun BouncyCastleProvider__sget_PROVIDER_NAME() -> i64 {
+    BouncyCastleProvider__clinit();
+    return BouncyCastleProvider__sv_PROVIDER_NAME;
+    return 0;
+}
+fun BouncyCastleProvider__sset_PROVIDER_NAME(v: i64) -> i64 {
+    BouncyCastleProvider__clinit();
+    BouncyCastleProvider__sv_PROVIDER_NAME = v;
+    return v;
+    return 0;
+}
+fun BouncyCastleProvider__clinit() -> i64 {
+    if ((BouncyCastleProvider__sinit != 0)) {
+        return 0;
+    }
+    BouncyCastleProvider__sinit = 1;
+    Provider__clinit();
+    BouncyCastleProvider__sv_info = jr_literal(&jls_6fcd20a2c7b0, ("BouncyCastle Security Provider v1.41" as ptr<u8>), 36);
+    BouncyCastleProvider__sv_PROVIDER_NAME = jr_literal(&jls_16b7e947e6fe, ("BC" as ptr<u8>), 2);
+    return 0;
+    return 0;
+}
+fun BouncyCastleProvider__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun BouncyCastleProvider__init_0(this: i64) -> i64 {
+    Provider__init_3(this, BouncyCastleProvider__sget_PROVIDER_NAME(), jd(1.41), BouncyCastleProvider__sget_info());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BouncyCastleProvider__initFields(this);
+    return 0;
+    return 0;
+}
+fun BouncyCastleProvider__new_0() -> i64 {
+    BouncyCastleProvider__clinit();
+    var this: i64 = jnew(jcid_BouncyCastleProvider, jsize_BouncyCastleProvider);
+    BouncyCastleProvider__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun BouncyCastleProvider__m_setParameter_2__pSO(this: i64, p_parameterName: i64, p_parameter: i64) -> i64 {
+    var l_parameterName: i64 = p_parameterName;
+    var l_parameter: i64 = p_parameter;
+    return 0;
+    return 0;
+}
+static jls_6fcd20a2c7b0: i64 = 0;
+static jls_16b7e947e6fe: i64 = 0;
+

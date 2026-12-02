@@ -1,0 +1,93 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2007 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.util.cache
+// jclass CacheType extends Object
+// jfield CacheType vendor type
+static CacheType__sinit: i64 = 0;
+fun CacheType__clinit() -> i64 {
+    if ((CacheType__sinit != 0)) {
+        return 0;
+    }
+    CacheType__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+fun CacheType__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun CacheType__init_2(this: i64, p_vendor: i64, p_type: i64) -> i64 {
+    var l_vendor: i64 = p_vendor;
+    var l_type: i64 = p_type;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CacheType__initFields(this);
+    CacheType__uset_vendor(this, l_vendor);
+    CacheType__uset_type(this, l_type);
+    return 0;
+    return 0;
+}
+fun CacheType__new_2(p_vendor: i64, p_type: i64) -> i64 {
+    CacheType__clinit();
+    var this: i64 = jnew(jcid_CacheType, jsize_CacheType);
+    CacheType__init_2(this, p_vendor, p_type);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun CacheType__m_getVendor_0(this: i64) -> i64 {
+    return CacheType__uget_vendor(this);
+    return 0;
+    return 0;
+}
+fun CacheType__m_getType_0(this: i64) -> i64 {
+    return CacheType__uget_type(this);
+    return 0;
+    return 0;
+}
+fun CacheType__m_toString_0(this: i64) -> i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_936ce8807a89, ("CacheType: Vendor: " as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getVendor_0(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_55e983fb09b7, (" Type: " as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getType_0(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+}
+static jls_936ce8807a89: i64 = 0;
+static jls_55e983fb09b7: i64 = 0;
+

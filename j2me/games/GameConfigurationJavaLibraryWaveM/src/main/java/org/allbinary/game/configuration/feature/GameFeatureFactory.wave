@@ -1,0 +1,151 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.configuration.feature
+// jclass GameFeatureFactory extends Object
+// jfield GameFeatureFactory SOUND MUSIC SCREEN_SHAKE POST_IMAGE_LOADING_MODIFICATION HEALTH_BARS DAMAGE_FLOATERS GAME_INPUT_LAYER_PROCESSOR ARTIFICIAL_INTELLEGENCE_PROCESSOR COLLIDABLE_INTERFACE_LAYER_PROCESSOR TICKABLE_LAYER_PROCESSOR CHEATING DROPPED_ITEMS DROPPED_ITEMS_FROM_DEATH TEST_DESTROYED_LAYER_PROCESSOR COLLISIONS_WITH_SOURCE COLLISIONS_FORCED_TWO_DIMENSIONAL
+static GameFeatureFactory__sinit: i64 = 0;
+static GameFeatureFactory__sv_instance: i64 = 0;
+fun GameFeatureFactory__sget_instance() -> i64 {
+    GameFeatureFactory__clinit();
+    return GameFeatureFactory__sv_instance;
+    return 0;
+}
+fun GameFeatureFactory__sset_instance(v: i64) -> i64 {
+    GameFeatureFactory__clinit();
+    GameFeatureFactory__sv_instance = v;
+    return v;
+    return 0;
+}
+fun GameFeatureFactory__clinit() -> i64 {
+    if ((GameFeatureFactory__sinit != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__sinit = 1;
+    Object__clinit();
+    GameFeatureFactory__sv_instance = GameFeatureFactory__new_0();
+    return 0;
+    return 0;
+}
+fun GameFeatureFactory__initFields(this: i64) -> i64 {
+    GameFeatureFactory__uset_SOUND(this, GameFeature__new_1(jr_literal(&jls_e3bbc77bc1e7, ("Sound" as ptr<u8>), 5)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__uset_MUSIC(this, GameFeature__new_1(jr_literal(&jls_47f4343256dc, ("Music" as ptr<u8>), 5)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__uset_SCREEN_SHAKE(this, Feature__new_1(jr_literal(&jls_6a929ccab589, ("Screen Shake" as ptr<u8>), 12)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__uset_POST_IMAGE_LOADING_MODIFICATION(this, Feature__new_1(jr_literal(&jls_5993121f69b2, ("Post Image Loading Modification (Scaling, Rotation, or Other)" as ptr<u8>), 61)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__uset_HEALTH_BARS(this, GameFeature__new_1(jr_literal(&jls_fec1d9c6e877, ("Health Bars" as ptr<u8>), 11)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__uset_DAMAGE_FLOATERS(this, GameFeature__new_1(jr_literal(&jls_b2e34fb39c61, ("Damage Floaters" as ptr<u8>), 15)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__uset_GAME_INPUT_LAYER_PROCESSOR(this, GameFeature__new_1(jr_literal(&jls_51cc317fd05d, ("Game Input Layer Processor" as ptr<u8>), 26)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__uset_ARTIFICIAL_INTELLEGENCE_PROCESSOR(this, GameFeature__new_1(jr_literal(&jls_7de866a16d9f, ("Artificial Intelligence Layer Processor" as ptr<u8>), 39)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__uset_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(this, GameFeature__new_1(jr_literal(&jls_cd646bfbc40b, ("Collidable Interface Layer Processor" as ptr<u8>), 36)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__uset_TICKABLE_LAYER_PROCESSOR(this, GameFeature__new_1(jr_literal(&jls_d27e7dcc4763, ("Tickable Layer Processor" as ptr<u8>), 24)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__uset_CHEATING(this, GameFeature__new_1(jr_literal(&jls_0bceb6360329, ("Cheating" as ptr<u8>), 8)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__uset_DROPPED_ITEMS(this, GameFeature__new_1(jr_literal(&jls_ba324dff11df, ("Drops" as ptr<u8>), 5)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__uset_DROPPED_ITEMS_FROM_DEATH(this, GameFeature__new_1(jr_literal(&jls_5eae69e02081, ("Drops from Dead" as ptr<u8>), 15)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__uset_TEST_DESTROYED_LAYER_PROCESSOR(this, GameFeature__new_1(jr_literal(&jls_1deba4eb4db6, ("Destroyed Layer Processor" as ptr<u8>), 25)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__uset_COLLISIONS_WITH_SOURCE(this, GameFeature__new_1(jr_literal(&jls_5abe6688dbd3, ("Allow Collisions With Source" as ptr<u8>), 28)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__uset_COLLISIONS_FORCED_TWO_DIMENSIONAL(this, GameFeature__new_1(jr_literal(&jls_ab2970574b52, ("Collisions Forced Two Dimensional" as ptr<u8>), 33)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun GameFeatureFactory__s_getInstance_0() -> i64 {
+    GameFeatureFactory__clinit();
+    return GameFeatureFactory__sget_instance();
+    return 0;
+    return 0;
+}
+fun GameFeatureFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameFeatureFactory__initFields(this);
+    return 0;
+    return 0;
+}
+fun GameFeatureFactory__new_0() -> i64 {
+    GameFeatureFactory__clinit();
+    var this: i64 = jnew(jcid_GameFeatureFactory, jsize_GameFeatureFactory);
+    GameFeatureFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_e3bbc77bc1e7: i64 = 0;
+static jls_47f4343256dc: i64 = 0;
+static jls_6a929ccab589: i64 = 0;
+static jls_5993121f69b2: i64 = 0;
+static jls_fec1d9c6e877: i64 = 0;
+static jls_b2e34fb39c61: i64 = 0;
+static jls_51cc317fd05d: i64 = 0;
+static jls_7de866a16d9f: i64 = 0;
+static jls_cd646bfbc40b: i64 = 0;
+static jls_d27e7dcc4763: i64 = 0;
+static jls_0bceb6360329: i64 = 0;
+static jls_ba324dff11df: i64 = 0;
+static jls_5eae69e02081: i64 = 0;
+static jls_1deba4eb4db6: i64 = 0;
+static jls_5abe6688dbd3: i64 = 0;
+static jls_ab2970574b52: i64 = 0;
+

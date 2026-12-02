@@ -1,0 +1,122 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.identification
+// jclass BasicGroupFactory extends Object
+// jfield BasicGroupFactory NAME NO_SUCH_GROUP GOOD ENEMY ENEMY_ON_LEVEL NONE GOOD_ARRAY ENEMY_ARRAY ENEMY_ON_LEVEL_ARRAY NONE_ARRAY
+static BasicGroupFactory__sinit: i64 = 0;
+static BasicGroupFactory__sv_instance: i64 = 0;
+fun BasicGroupFactory__sget_instance() -> i64 {
+    BasicGroupFactory__clinit();
+    return BasicGroupFactory__sv_instance;
+    return 0;
+}
+fun BasicGroupFactory__sset_instance(v: i64) -> i64 {
+    BasicGroupFactory__clinit();
+    BasicGroupFactory__sv_instance = v;
+    return v;
+    return 0;
+}
+fun BasicGroupFactory__clinit() -> i64 {
+    if ((BasicGroupFactory__sinit != 0)) {
+        return 0;
+    }
+    BasicGroupFactory__sinit = 1;
+    Object__clinit();
+    BasicGroupFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+    return 0;
+}
+fun BasicGroupFactory__initFields(this: i64) -> i64 {
+    BasicGroupFactory__uset_NAME(this, jr_literal(&jls_82bc62fdaea4, ("GROUP_NAME" as ptr<u8>), 10));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicGroupFactory__uset_NO_SUCH_GROUP(this, jr_literal(&jls_3bfad3848ffd, ("No Such Group: " as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicGroupFactory__uset_GOOD(this, Group__new_2(jr_literal(&jls_adfb63a6fb0c, ("Good Guys" as ptr<u8>), 9), jr_i16(0)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicGroupFactory__uset_ENEMY(this, Group__new_2(jr_literal(&jls_419b2d9c6dc6, ("Bad Guys" as ptr<u8>), 8), jr_i16(1)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicGroupFactory__uset_ENEMY_ON_LEVEL(this, Group__new_2(jr_literal(&jls_c4b13d892b93, ("Bad Guys on Level" as ptr<u8>), 17), jr_i16(2)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicGroupFactory__uset_NONE(this, Group__new_2(jr_literal(&jls_5d95392330b0, ("Not On A Team" as ptr<u8>), 13), jr_i16(3)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicGroupFactory__uset_GOOD_ARRAY(this, jr_aput(jr_newArray(1), 0, BasicGroupFactory__uget_GOOD(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicGroupFactory__uset_ENEMY_ARRAY(this, jr_aput(jr_newArray(1), 0, BasicGroupFactory__uget_ENEMY(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicGroupFactory__uset_ENEMY_ON_LEVEL_ARRAY(this, jr_aput(jr_aput(jr_newArray(2), 0, BasicGroupFactory__uget_ENEMY(this)), 1, BasicGroupFactory__uget_ENEMY_ON_LEVEL(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicGroupFactory__uset_NONE_ARRAY(this, jr_aput(jr_newArray(1), 0, BasicGroupFactory__uget_NONE(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun BasicGroupFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return BasicGroupFactory__initFields(this);
+    return 0;
+}
+fun BasicGroupFactory__new_0() -> i64 {
+    BasicGroupFactory__clinit();
+    var this: i64 = jnew(jcid_BasicGroupFactory, jsize_BasicGroupFactory);
+    BasicGroupFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun BasicGroupFactory__s_getInstance_0() -> i64 {
+    BasicGroupFactory__clinit();
+    if (jt(jb((BasicGroupFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
+        BasicGroupFactory__sset_instance(BasicGroupFactory__new_0());
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    return BasicGroupFactory__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_82bc62fdaea4: i64 = 0;
+static jls_3bfad3848ffd: i64 = 0;
+static jls_adfb63a6fb0c: i64 = 0;
+static jls_419b2d9c6dc6: i64 = 0;
+static jls_c4b13d892b93: i64 = 0;
+static jls_5d95392330b0: i64 = 0;
+

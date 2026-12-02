@@ -1,0 +1,114 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.dhtml.html.input
+// jclass HtmlInputData extends Object
+// jfield HtmlInputData TEXT RADIO CHECKBOX HIDDEN IMAGE PASSWORD RESET SUBMIT TYPES
+static HtmlInputData__sinit: i64 = 0;
+static HtmlInputData__sv_instance: i64 = 0;
+fun HtmlInputData__sget_instance() -> i64 {
+    HtmlInputData__clinit();
+    return HtmlInputData__sv_instance;
+    return 0;
+}
+fun HtmlInputData__sset_instance(v: i64) -> i64 {
+    HtmlInputData__clinit();
+    HtmlInputData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun HtmlInputData__clinit() -> i64 {
+    if ((HtmlInputData__sinit != 0)) {
+        return 0;
+    }
+    HtmlInputData__sinit = 1;
+    Object__clinit();
+    HtmlInputData__sv_instance = HtmlInputData__new_0();
+    return 0;
+    return 0;
+}
+fun HtmlInputData__initFields(this: i64) -> i64 {
+    HtmlInputData__uset_TEXT(this, jr_literal(&jls_a486e652be6e, ("text" as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlInputData__uset_RADIO(this, jr_literal(&jls_4a22688cbed7, ("radio" as ptr<u8>), 5));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlInputData__uset_CHECKBOX(this, jr_literal(&jls_d90e1b211bfe, ("checkbox" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlInputData__uset_HIDDEN(this, jr_literal(&jls_e5d62d35f565, ("hidden" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlInputData__uset_IMAGE(this, jr_literal(&jls_d6714793bf69, ("image" as ptr<u8>), 5));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlInputData__uset_PASSWORD(this, jr_literal(&jls_fc55adc200b3, ("password" as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlInputData__uset_RESET(this, jr_literal(&jls_3b41b88bbc4c, ("reset" as ptr<u8>), 5));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlInputData__uset_SUBMIT(this, jr_literal(&jls_7dff5d2a53ec, ("submit" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlInputData__uset_TYPES(this, jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(9), 0, HtmlInputData__uget_TEXT(this)), 1, HtmlInputData__uget_RADIO(this)), 2, HtmlInputData__uget_CHECKBOX(this)), 3, HtmlInputData__uget_HIDDEN(this)), 4, HtmlInputData__uget_IMAGE(this)), 5, HtmlInputData__uget_PASSWORD(this)), 6, HtmlInputData__uget_RADIO(this)), 7, HtmlInputData__uget_RESET(this)), 8, HtmlInputData__uget_SUBMIT(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun HtmlInputData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return HtmlInputData__initFields(this);
+    return 0;
+}
+fun HtmlInputData__new_0() -> i64 {
+    HtmlInputData__clinit();
+    var this: i64 = jnew(jcid_HtmlInputData, jsize_HtmlInputData);
+    HtmlInputData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun HtmlInputData__s_getInstance_0() -> i64 {
+    HtmlInputData__clinit();
+    return HtmlInputData__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_a486e652be6e: i64 = 0;
+static jls_4a22688cbed7: i64 = 0;
+static jls_d90e1b211bfe: i64 = 0;
+static jls_e5d62d35f565: i64 = 0;
+static jls_d6714793bf69: i64 = 0;
+static jls_fc55adc200b3: i64 = 0;
+static jls_3b41b88bbc4c: i64 = 0;
+static jls_7dff5d2a53ec: i64 = 0;
+

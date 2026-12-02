@@ -1,0 +1,81 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.dhtml.style.css.property
+// jclass CssPropertyData extends Object
+// jfield CssPropertyData NAME VALUES
+static CssPropertyData__sinit: i64 = 0;
+static CssPropertyData__sv_instance: i64 = 0;
+fun CssPropertyData__sget_instance() -> i64 {
+    CssPropertyData__clinit();
+    return CssPropertyData__sv_instance;
+    return 0;
+}
+fun CssPropertyData__sset_instance(v: i64) -> i64 {
+    CssPropertyData__clinit();
+    CssPropertyData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun CssPropertyData__clinit() -> i64 {
+    if ((CssPropertyData__sinit != 0)) {
+        return 0;
+    }
+    CssPropertyData__sinit = 1;
+    Object__clinit();
+    CssPropertyData__sv_instance = CssPropertyData__new_0();
+    return 0;
+    return 0;
+}
+fun CssPropertyData__initFields(this: i64) -> i64 {
+    CssPropertyData__uset_NAME(this, jr_literal(&jls_5b1d11340a72, ("CSS_PROPERTY_NAME" as ptr<u8>), 17));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CssPropertyData__uset_VALUES(this, jr_literal(&jls_99ffd85bb04e, ("CSS_PROPERTY_VALUES" as ptr<u8>), 19));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun CssPropertyData__s_getInstance_0() -> i64 {
+    CssPropertyData__clinit();
+    return CssPropertyData__sget_instance();
+    return 0;
+    return 0;
+}
+fun CssPropertyData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CssPropertyData__initFields(this);
+    return 0;
+    return 0;
+}
+fun CssPropertyData__new_0() -> i64 {
+    CssPropertyData__clinit();
+    var this: i64 = jnew(jcid_CssPropertyData, jsize_CssPropertyData);
+    CssPropertyData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_5b1d11340a72: i64 = 0;
+static jls_99ffd85bb04e: i64 = 0;
+

@@ -1,0 +1,95 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.opengles.renderer
+// jclass RendererStrings extends Object
+// jfield RendererStrings ON_SURFACE_CREATED ON_SURFACE_CHANGED ON_DRAW_FRAME ON_DRAW_FRAME_THREED ON_DRAW_FRAME_2D
+static RendererStrings__sinit: i64 = 0;
+static RendererStrings__sv_instance: i64 = 0;
+fun RendererStrings__sget_instance() -> i64 {
+    RendererStrings__clinit();
+    return RendererStrings__sv_instance;
+    return 0;
+}
+fun RendererStrings__sset_instance(v: i64) -> i64 {
+    RendererStrings__clinit();
+    RendererStrings__sv_instance = v;
+    return v;
+    return 0;
+}
+fun RendererStrings__clinit() -> i64 {
+    if ((RendererStrings__sinit != 0)) {
+        return 0;
+    }
+    RendererStrings__sinit = 1;
+    Object__clinit();
+    RendererStrings__sv_instance = RendererStrings__new_0();
+    return 0;
+    return 0;
+}
+fun RendererStrings__initFields(this: i64) -> i64 {
+    RendererStrings__uset_ON_SURFACE_CREATED(this, jr_literal(&jls_a7eda0fe346b, ("onSurfaceCreated" as ptr<u8>), 16));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    RendererStrings__uset_ON_SURFACE_CHANGED(this, jr_literal(&jls_449f600f864c, ("onSurfaceChanged" as ptr<u8>), 16));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    RendererStrings__uset_ON_DRAW_FRAME(this, jr_literal(&jls_5c296beba174, ("onDrawFrame" as ptr<u8>), 11));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    RendererStrings__uset_ON_DRAW_FRAME_THREED(this, jr_literal(&jls_ea418cbe642f, ("onDrawFrameThreed" as ptr<u8>), 17));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    RendererStrings__uset_ON_DRAW_FRAME_2D(this, jr_literal(&jls_bd3cbdc74d42, ("onDrawFrame2d" as ptr<u8>), 13));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RendererStrings__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return RendererStrings__initFields(this);
+    return 0;
+}
+fun RendererStrings__new_0() -> i64 {
+    RendererStrings__clinit();
+    var this: i64 = jnew(jcid_RendererStrings, jsize_RendererStrings);
+    RendererStrings__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun RendererStrings__s_getInstance_0() -> i64 {
+    RendererStrings__clinit();
+    return RendererStrings__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_a7eda0fe346b: i64 = 0;
+static jls_449f600f864c: i64 = 0;
+static jls_5c296beba174: i64 = 0;
+static jls_ea418cbe642f: i64 = 0;
+static jls_bd3cbdc74d42: i64 = 0;
+

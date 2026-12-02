@@ -1,0 +1,124 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.io
+// jclass InputOutputTypeData extends Object
+// jfield InputOutputTypeData NAME FILE RESPONSE DB JSP JSP_FRAGMENT PHP ASP PL DEFAULT DEFAULT_FRAGMENT
+static InputOutputTypeData__sinit: i64 = 0;
+static InputOutputTypeData__sv_instance: i64 = 0;
+fun InputOutputTypeData__sget_instance() -> i64 {
+    InputOutputTypeData__clinit();
+    return InputOutputTypeData__sv_instance;
+    return 0;
+}
+fun InputOutputTypeData__sset_instance(v: i64) -> i64 {
+    InputOutputTypeData__clinit();
+    InputOutputTypeData__sv_instance = v;
+    return v;
+    return 0;
+}
+fun InputOutputTypeData__clinit() -> i64 {
+    if ((InputOutputTypeData__sinit != 0)) {
+        return 0;
+    }
+    InputOutputTypeData__sinit = 1;
+    Object__clinit();
+    InputOutputTypeData__sv_instance = InputOutputTypeData__new_0();
+    return 0;
+    return 0;
+}
+fun InputOutputTypeData__initFields(this: i64) -> i64 {
+    InputOutputTypeData__uset_NAME(this, jr_literal(&jls_9c1d52de2b2b, ("INPUT_OUTPUT_TYPE_NAME" as ptr<u8>), 22));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InputOutputTypeData__uset_FILE(this, jr_literal(&jls_762ec9e41323, ("INPUT_OUTPUT_TYPE_FILE" as ptr<u8>), 22));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InputOutputTypeData__uset_RESPONSE(this, jr_literal(&jls_7d28e57bbf6b, ("INPUT_OUTPUT_TYPE_RESPONSE" as ptr<u8>), 26));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InputOutputTypeData__uset_DB(this, jr_literal(&jls_f08aafb19606, ("INPUT_OUTPUT_TYPE_DB" as ptr<u8>), 20));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InputOutputTypeData__uset_JSP(this, jr_literal(&jls_324cac78a834, ("jsp" as ptr<u8>), 3));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InputOutputTypeData__uset_JSP_FRAGMENT(this, jr_literal(&jls_c8aac2f0f6e3, ("jspf" as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InputOutputTypeData__uset_PHP(this, jr_literal(&jls_86aecde7edad, ("php" as ptr<u8>), 3));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InputOutputTypeData__uset_ASP(this, jr_literal(&jls_273e37225c7a, ("asp" as ptr<u8>), 3));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InputOutputTypeData__uset_PL(this, jr_literal(&jls_8bd056edc2ec, ("pl" as ptr<u8>), 2));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InputOutputTypeData__uset_DEFAULT(this, InputOutputTypeData__uget_JSP(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InputOutputTypeData__uset_DEFAULT_FRAGMENT(this, InputOutputTypeData__uget_JSP_FRAGMENT(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun InputOutputTypeData__s_getInstance_0() -> i64 {
+    InputOutputTypeData__clinit();
+    return InputOutputTypeData__sget_instance();
+    return 0;
+    return 0;
+}
+fun InputOutputTypeData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InputOutputTypeData__initFields(this);
+    return 0;
+    return 0;
+}
+fun InputOutputTypeData__new_0() -> i64 {
+    InputOutputTypeData__clinit();
+    var this: i64 = jnew(jcid_InputOutputTypeData, jsize_InputOutputTypeData);
+    InputOutputTypeData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_9c1d52de2b2b: i64 = 0;
+static jls_762ec9e41323: i64 = 0;
+static jls_7d28e57bbf6b: i64 = 0;
+static jls_f08aafb19606: i64 = 0;
+static jls_324cac78a834: i64 = 0;
+static jls_c8aac2f0f6e3: i64 = 0;
+static jls_86aecde7edad: i64 = 0;
+static jls_273e37225c7a: i64 = 0;
+static jls_8bd056edc2ec: i64 = 0;
+

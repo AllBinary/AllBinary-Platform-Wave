@@ -1,0 +1,78 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.automation.module.generic
+// jclass GenericModuleFactory extends AbstractInputAutomationFactory
+static GenericModuleFactory__sinit: i64 = 0;
+static GenericModuleFactory__sv_NAME: i64 = 0;
+fun GenericModuleFactory__sget_NAME() -> i64 {
+    GenericModuleFactory__clinit();
+    return GenericModuleFactory__sv_NAME;
+    return 0;
+}
+fun GenericModuleFactory__sset_NAME(v: i64) -> i64 {
+    GenericModuleFactory__clinit();
+    GenericModuleFactory__sv_NAME = v;
+    return v;
+    return 0;
+}
+fun GenericModuleFactory__clinit() -> i64 {
+    if ((GenericModuleFactory__sinit != 0)) {
+        return 0;
+    }
+    GenericModuleFactory__sinit = 1;
+    AbstractInputAutomationFactory__clinit();
+    GenericModuleFactory__sv_NAME = jr_concat(jr_literal(&jls_24aa955e91f3, ("Generic" as ptr<u8>), 7), InputAutomationModuleData__sget_MODULE_NAME_END());
+    return 0;
+    return 0;
+}
+fun GenericModuleFactory__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun GenericModuleFactory__init_0(this: i64) -> i64 {
+    AbstractInputAutomationFactory__init_2(this, GenericModuleFactory__uget_NAME(this), GenericModuleConfigurationJPanel__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GenericModuleFactory__initFields(this);
+    return 0;
+    return 0;
+}
+fun GenericModuleFactory__new_0() -> i64 {
+    GenericModuleFactory__clinit();
+    var this: i64 = jnew(jcid_GenericModuleFactory, jsize_GenericModuleFactory);
+    GenericModuleFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun GenericModuleFactory__m_getInstance_0(this: i64) -> i64 {
+    var l_genericProfile: i64 = jm_getSelectedGenericProfile_0((jm_getConfigurationJPanel_0(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_inputAutomationActionInterface: i64 = GenericInputAutomationAction__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return GenericInputAutomationWorker__new_4(l_inputAutomationActionInterface, l_genericProfile, NoMotionRectangleConstraints__new_0(), NoImageComparatorConstraints__new_0());
+    return 0;
+    return 0;
+}
+static jls_24aa955e91f3: i64 = 0;
+

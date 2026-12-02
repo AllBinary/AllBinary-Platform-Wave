@@ -1,0 +1,110 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.data.tree.dom
+// jclass URIResolverStrings extends Object
+// jfield URIResolverStrings IMPORT_URL ATTEMPT BASE NEW_PATH NOTE URL_GLOBAL REQUIRED_EXTENSION RESOLVE
+static URIResolverStrings__sinit: i64 = 0;
+static URIResolverStrings__sv_instance: i64 = 0;
+fun URIResolverStrings__sget_instance() -> i64 {
+    URIResolverStrings__clinit();
+    return URIResolverStrings__sv_instance;
+    return 0;
+}
+fun URIResolverStrings__sset_instance(v: i64) -> i64 {
+    URIResolverStrings__clinit();
+    URIResolverStrings__sv_instance = v;
+    return v;
+    return 0;
+}
+fun URIResolverStrings__clinit() -> i64 {
+    if ((URIResolverStrings__sinit != 0)) {
+        return 0;
+    }
+    URIResolverStrings__sinit = 1;
+    Object__clinit();
+    URIResolverStrings__sv_instance = URIResolverStrings__new_0();
+    return 0;
+    return 0;
+}
+fun URIResolverStrings__initFields(this: i64) -> i64 {
+    URIResolverStrings__uset_IMPORT_URL(this, jr_literal(&jls_28fc44889f84, ("/{import url}" as ptr<u8>), 13));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    URIResolverStrings__uset_ATTEMPT(this, jr_literal(&jls_21b1d7090a87, ("attempt to use xsl:import: href=" as ptr<u8>), 32));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    URIResolverStrings__uset_BASE(this, jr_literal(&jls_6ec7b5cd3f24, ("\x0aBase= " as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    URIResolverStrings__uset_NEW_PATH(this, jr_literal(&jls_fcecdb8d58f5, ("\x0aNew path= " as ptr<u8>), 11));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    URIResolverStrings__uset_NOTE(this, jr_literal(&jls_9fd1949f2e52, ("\x0aNote: " as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    URIResolverStrings__uset_URL_GLOBAL(this, jr_literal(&jls_2502f0101c94, (" is a urlglobal" as ptr<u8>), 15));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    URIResolverStrings__uset_REQUIRED_EXTENSION(this, jr_literal(&jls_a2c9ca3a1c09, ("\x0aRequired Extension: " as ptr<u8>), 21));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    URIResolverStrings__uset_RESOLVE(this, jr_literal(&jls_b4a60ed50cf6, ("resolve" as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun URIResolverStrings__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return URIResolverStrings__initFields(this);
+    return 0;
+}
+fun URIResolverStrings__new_0() -> i64 {
+    URIResolverStrings__clinit();
+    var this: i64 = jnew(jcid_URIResolverStrings, jsize_URIResolverStrings);
+    URIResolverStrings__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun URIResolverStrings__s_getInstance_0() -> i64 {
+    URIResolverStrings__clinit();
+    return URIResolverStrings__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_28fc44889f84: i64 = 0;
+static jls_21b1d7090a87: i64 = 0;
+static jls_6ec7b5cd3f24: i64 = 0;
+static jls_fcecdb8d58f5: i64 = 0;
+static jls_9fd1949f2e52: i64 = 0;
+static jls_2502f0101c94: i64 = 0;
+static jls_a2c9ca3a1c09: i64 = 0;
+static jls_b4a60ed50cf6: i64 = 0;
+

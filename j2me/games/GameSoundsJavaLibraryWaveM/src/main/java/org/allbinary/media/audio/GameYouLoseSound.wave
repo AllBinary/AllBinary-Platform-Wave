@@ -1,0 +1,71 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.audio
+// jclass GameYouLoseSound extends CompositeSound
+static GameYouLoseSound__sinit: i64 = 0;
+static GameYouLoseSound__sv_soundInterface: i64 = 0;
+fun GameYouLoseSound__sget_soundInterface() -> i64 {
+    GameYouLoseSound__clinit();
+    return GameYouLoseSound__sv_soundInterface;
+    return 0;
+}
+fun GameYouLoseSound__sset_soundInterface(v: i64) -> i64 {
+    GameYouLoseSound__clinit();
+    GameYouLoseSound__sv_soundInterface = v;
+    return v;
+    return 0;
+}
+fun GameYouLoseSound__clinit() -> i64 {
+    if ((GameYouLoseSound__sinit != 0)) {
+        return 0;
+    }
+    GameYouLoseSound__sinit = 1;
+    CompositeSound__clinit();
+    GameYouLoseSound__sv_soundInterface = GameYouLoseSound__new_0();
+    return 0;
+    return 0;
+}
+fun GameYouLoseSound__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun GameYouLoseSound__init_0(this: i64) -> i64 {
+    CompositeSound__init_1(this, jr_literal(&jls_1930e27aa4e8, ("resource:/wav/youlose.wav" as ptr<u8>), 25));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameYouLoseSound__initFields(this);
+    return 0;
+    return 0;
+}
+fun GameYouLoseSound__new_0() -> i64 {
+    GameYouLoseSound__clinit();
+    var this: i64 = jnew(jcid_GameYouLoseSound, jsize_GameYouLoseSound);
+    GameYouLoseSound__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun GameYouLoseSound__s_getInstance_0() -> i64 {
+    GameYouLoseSound__clinit();
+    return GameYouLoseSound__sget_soundInterface();
+    return 0;
+    return 0;
+}
+static jls_1930e27aa4e8: i64 = 0;
+

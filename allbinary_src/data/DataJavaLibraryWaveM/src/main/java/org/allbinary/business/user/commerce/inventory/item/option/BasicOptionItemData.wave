@@ -1,0 +1,344 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.inventory.item.option
+// jclass BasicOptionItemData extends Object
+static BasicOptionItemData__sinit: i64 = 0;
+static BasicOptionItemData__sv_OPTION_ONE_TITLE: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_TITLE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_TITLE;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_TITLE(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_TITLE = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_DEFAULT_OPTION_ITEM: i64 = 0;
+fun BasicOptionItemData__sget_DEFAULT_OPTION_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_DEFAULT_OPTION_ITEM;
+    return 0;
+}
+fun BasicOptionItemData__sset_DEFAULT_OPTION_ITEM(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_DEFAULT_OPTION_ITEM = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_DEFAULT_OPTION_VALUE: i64 = 0;
+fun BasicOptionItemData__sget_DEFAULT_OPTION_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_DEFAULT_OPTION_VALUE;
+    return 0;
+}
+fun BasicOptionItemData__sset_DEFAULT_OPTION_VALUE(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_DEFAULT_OPTION_VALUE = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_ONE_ITEM: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_ONE_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_ONE_ITEM;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_ONE_ITEM(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_ONE_ITEM = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_ONE_VALUE: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_ONE_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_ONE_VALUE;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_ONE_VALUE(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_ONE_VALUE = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_TWO_ITEM: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_TWO_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_TWO_ITEM;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_TWO_ITEM(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_TWO_ITEM = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_TWO_VALUE: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_TWO_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_TWO_VALUE;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_TWO_VALUE(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_TWO_VALUE = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_THREE_ITEM: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_THREE_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_THREE_ITEM;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_THREE_ITEM(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_THREE_ITEM = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_THREE_VALUE: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_THREE_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_THREE_VALUE;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_THREE_VALUE(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_THREE_VALUE = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_FOUR_ITEM: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_FOUR_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_FOUR_ITEM;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_FOUR_ITEM(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_FOUR_ITEM = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_FOUR_VALUE: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_FOUR_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_FOUR_VALUE;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_FOUR_VALUE(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_FOUR_VALUE = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_FIVE_ITEM: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_FIVE_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_FIVE_ITEM;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_FIVE_ITEM(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_FIVE_ITEM = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_FIVE_VALUE: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_FIVE_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_FIVE_VALUE;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_FIVE_VALUE(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_FIVE_VALUE = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_SIX_ITEM: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_SIX_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_SIX_ITEM;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_SIX_ITEM(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_SIX_ITEM = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_SIX_VALUE: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_SIX_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_SIX_VALUE;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_SIX_VALUE(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_SIX_VALUE = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_SEVEN_ITEM: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_SEVEN_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_SEVEN_ITEM;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_SEVEN_ITEM(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_SEVEN_ITEM = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_SEVEN_VALUE: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_SEVEN_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_SEVEN_VALUE;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_SEVEN_VALUE(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_SEVEN_VALUE = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_EIGHT_ITEM: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_EIGHT_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_EIGHT_ITEM;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_EIGHT_ITEM(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_EIGHT_ITEM = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_EIGHT_VALUE: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_EIGHT_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_EIGHT_VALUE;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_EIGHT_VALUE(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_EIGHT_VALUE = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_NINE_ITEM: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_NINE_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_NINE_ITEM;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_NINE_ITEM(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_NINE_ITEM = v;
+    return v;
+    return 0;
+}
+static BasicOptionItemData__sv_OPTION_ONE_NINE_VALUE: i64 = 0;
+fun BasicOptionItemData__sget_OPTION_ONE_NINE_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_NINE_VALUE;
+    return 0;
+}
+fun BasicOptionItemData__sset_OPTION_ONE_NINE_VALUE(v: i64) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_NINE_VALUE = v;
+    return v;
+    return 0;
+}
+fun BasicOptionItemData__clinit() -> i64 {
+    if ((BasicOptionItemData__sinit != 0)) {
+        return 0;
+    }
+    BasicOptionItemData__sinit = 1;
+    Object__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_TITLE = jr_literal(&jls_af9818db92aa, ("BASICOPTIONITEM_OPTION_ONE_TITLE" as ptr<u8>), 32);
+    BasicOptionItemData__sv_DEFAULT_OPTION_ITEM = jr_literal(&jls_0b973ea2658f, ("BASICOPTIONITEM_DEFAULT_OPTION_ITEM" as ptr<u8>), 35);
+    BasicOptionItemData__sv_DEFAULT_OPTION_VALUE = jr_literal(&jls_29040b88183e, ("BASICOPTIONITEM_DEFAULT_OPTION_VALUE" as ptr<u8>), 36);
+    BasicOptionItemData__sv_OPTION_ONE_ONE_ITEM = jr_literal(&jls_64379d1851b5, ("BASICOPTIONITEM_OPTION_ONE_ONE_ITEM" as ptr<u8>), 35);
+    BasicOptionItemData__sv_OPTION_ONE_ONE_VALUE = jr_literal(&jls_3472af36bff7, ("BASICOPTIONITEM_OPTION_ONE_ONE_VALUE" as ptr<u8>), 36);
+    BasicOptionItemData__sv_OPTION_ONE_TWO_ITEM = jr_literal(&jls_0161de82c3e0, ("BASICOPTIONITEM_OPTION_ONE_TWO_ITEM" as ptr<u8>), 35);
+    BasicOptionItemData__sv_OPTION_ONE_TWO_VALUE = jr_literal(&jls_37fecf144664, ("BASICOPTIONITEM_OPTION_ONE_TWO_VALUE" as ptr<u8>), 36);
+    BasicOptionItemData__sv_OPTION_ONE_THREE_ITEM = jr_literal(&jls_f160620225b6, ("BASICOPTIONITEM_OPTION_ONE_THREE_ITEM" as ptr<u8>), 37);
+    BasicOptionItemData__sv_OPTION_ONE_THREE_VALUE = jr_literal(&jls_eefe8e3c4c75, ("BASICOPTIONITEM_OPTION_ONE_THREE_VALUE" as ptr<u8>), 38);
+    BasicOptionItemData__sv_OPTION_ONE_FOUR_ITEM = jr_literal(&jls_1aed819fd68f, ("BASICOPTIONITEM_OPTION_ONE_FOUR_ITEM" as ptr<u8>), 36);
+    BasicOptionItemData__sv_OPTION_ONE_FOUR_VALUE = jr_literal(&jls_84976e6e05ad, ("BASICOPTIONITEM_OPTION_ONE_FOUR_VALUE" as ptr<u8>), 37);
+    BasicOptionItemData__sv_OPTION_ONE_FIVE_ITEM = jr_literal(&jls_e7f6853af71d, ("BASICOPTIONITEM_OPTION_ONE_FIVE_ITEM" as ptr<u8>), 36);
+    BasicOptionItemData__sv_OPTION_ONE_FIVE_VALUE = jr_literal(&jls_239fa6c383ff, ("BASICOPTIONITEM_OPTION_ONE_FIVE_VALUE" as ptr<u8>), 37);
+    BasicOptionItemData__sv_OPTION_ONE_SIX_ITEM = jr_literal(&jls_cebc616db16d, ("BASICOPTIONITEM_OPTION_ONE_SIX_ITEM" as ptr<u8>), 35);
+    BasicOptionItemData__sv_OPTION_ONE_SIX_VALUE = jr_literal(&jls_e5664838d41f, ("BASICOPTIONITEM_OPTION_ONE_SIX_VALUE" as ptr<u8>), 36);
+    BasicOptionItemData__sv_OPTION_ONE_SEVEN_ITEM = jr_literal(&jls_46344322ec90, ("BASICOPTIONITEM_OPTION_ONE_SEVEN_ITEM" as ptr<u8>), 37);
+    BasicOptionItemData__sv_OPTION_ONE_SEVEN_VALUE = jr_literal(&jls_d2767af591e3, ("BASICOPTIONITEM_OPTION_ONE_SEVEN_VALUE" as ptr<u8>), 38);
+    BasicOptionItemData__sv_OPTION_ONE_EIGHT_ITEM = jr_literal(&jls_d29e89b45584, ("BASICOPTIONITEM_OPTION_ONE_EIGHT_ITEM" as ptr<u8>), 37);
+    BasicOptionItemData__sv_OPTION_ONE_EIGHT_VALUE = jr_literal(&jls_fba919480bd2, ("BASICOPTIONITEM_OPTION_ONE_EIGHT_VALUE" as ptr<u8>), 38);
+    BasicOptionItemData__sv_OPTION_ONE_NINE_ITEM = jr_literal(&jls_d4a277bd37c9, ("BASICOPTIONITEM_OPTION_ONE_NINE_ITEM" as ptr<u8>), 36);
+    BasicOptionItemData__sv_OPTION_ONE_NINE_VALUE = jr_literal(&jls_432549358f50, ("BASICOPTIONITEM_OPTION_ONE_NINE_VALUE" as ptr<u8>), 37);
+    return 0;
+    return 0;
+}
+fun BasicOptionItemData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun BasicOptionItemData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return BasicOptionItemData__initFields(this);
+    return 0;
+}
+fun BasicOptionItemData__new_0() -> i64 {
+    BasicOptionItemData__clinit();
+    var this: i64 = jnew(jcid_BasicOptionItemData, jsize_BasicOptionItemData);
+    BasicOptionItemData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_af9818db92aa: i64 = 0;
+static jls_0b973ea2658f: i64 = 0;
+static jls_29040b88183e: i64 = 0;
+static jls_64379d1851b5: i64 = 0;
+static jls_3472af36bff7: i64 = 0;
+static jls_0161de82c3e0: i64 = 0;
+static jls_37fecf144664: i64 = 0;
+static jls_f160620225b6: i64 = 0;
+static jls_eefe8e3c4c75: i64 = 0;
+static jls_1aed819fd68f: i64 = 0;
+static jls_84976e6e05ad: i64 = 0;
+static jls_e7f6853af71d: i64 = 0;
+static jls_239fa6c383ff: i64 = 0;
+static jls_cebc616db16d: i64 = 0;
+static jls_e5664838d41f: i64 = 0;
+static jls_46344322ec90: i64 = 0;
+static jls_d2767af591e3: i64 = 0;
+static jls_d29e89b45584: i64 = 0;
+static jls_fba919480bd2: i64 = 0;
+static jls_d4a277bd37c9: i64 = 0;
+static jls_432549358f50: i64 = 0;
+

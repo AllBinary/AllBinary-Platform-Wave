@@ -1,0 +1,310 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.system.hardware.components.linux
+// jclass CpuInfo extends Object
+// jfield CpuInfo name
+static CpuInfo__sinit: i64 = 0;
+static CpuInfo__sv_PROCESSOR: i64 = 0;
+fun CpuInfo__sget_PROCESSOR() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_PROCESSOR;
+    return 0;
+}
+fun CpuInfo__sset_PROCESSOR(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_PROCESSOR = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_VENDORID: i64 = 0;
+fun CpuInfo__sget_VENDORID() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_VENDORID;
+    return 0;
+}
+fun CpuInfo__sset_VENDORID(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_VENDORID = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_CPUFAMILY: i64 = 0;
+fun CpuInfo__sget_CPUFAMILY() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_CPUFAMILY;
+    return 0;
+}
+fun CpuInfo__sset_CPUFAMILY(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_CPUFAMILY = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_MODEL: i64 = 0;
+fun CpuInfo__sget_MODEL() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_MODEL;
+    return 0;
+}
+fun CpuInfo__sset_MODEL(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_MODEL = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_MODELNAME: i64 = 0;
+fun CpuInfo__sget_MODELNAME() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_MODELNAME;
+    return 0;
+}
+fun CpuInfo__sset_MODELNAME(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_MODELNAME = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_STEPPING: i64 = 0;
+fun CpuInfo__sget_STEPPING() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_STEPPING;
+    return 0;
+}
+fun CpuInfo__sset_STEPPING(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_STEPPING = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_CPUMHZ: i64 = 0;
+fun CpuInfo__sget_CPUMHZ() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_CPUMHZ;
+    return 0;
+}
+fun CpuInfo__sset_CPUMHZ(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_CPUMHZ = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_CACHESIZE: i64 = 0;
+fun CpuInfo__sget_CACHESIZE() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_CACHESIZE;
+    return 0;
+}
+fun CpuInfo__sset_CACHESIZE(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_CACHESIZE = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_FDIVBUG: i64 = 0;
+fun CpuInfo__sget_FDIVBUG() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_FDIVBUG;
+    return 0;
+}
+fun CpuInfo__sset_FDIVBUG(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_FDIVBUG = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_HLTBUG: i64 = 0;
+fun CpuInfo__sget_HLTBUG() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_HLTBUG;
+    return 0;
+}
+fun CpuInfo__sset_HLTBUG(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_HLTBUG = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_F00FBUG: i64 = 0;
+fun CpuInfo__sget_F00FBUG() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_F00FBUG;
+    return 0;
+}
+fun CpuInfo__sset_F00FBUG(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_F00FBUG = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_COMABUG: i64 = 0;
+fun CpuInfo__sget_COMABUG() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_COMABUG;
+    return 0;
+}
+fun CpuInfo__sset_COMABUG(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_COMABUG = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_FPU: i64 = 0;
+fun CpuInfo__sget_FPU() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_FPU;
+    return 0;
+}
+fun CpuInfo__sset_FPU(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_FPU = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_FPUEXCEPTION: i64 = 0;
+fun CpuInfo__sget_FPUEXCEPTION() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_FPUEXCEPTION;
+    return 0;
+}
+fun CpuInfo__sset_FPUEXCEPTION(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_FPUEXCEPTION = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_CPUIDLEVEL: i64 = 0;
+fun CpuInfo__sget_CPUIDLEVEL() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_CPUIDLEVEL;
+    return 0;
+}
+fun CpuInfo__sset_CPUIDLEVEL(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_CPUIDLEVEL = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_WP: i64 = 0;
+fun CpuInfo__sget_WP() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_WP;
+    return 0;
+}
+fun CpuInfo__sset_WP(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_WP = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_FLAGS: i64 = 0;
+fun CpuInfo__sget_FLAGS() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_FLAGS;
+    return 0;
+}
+fun CpuInfo__sset_FLAGS(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_FLAGS = v;
+    return v;
+    return 0;
+}
+static CpuInfo__sv_BOGOMIPS: i64 = 0;
+fun CpuInfo__sget_BOGOMIPS() -> i64 {
+    CpuInfo__clinit();
+    return CpuInfo__sv_BOGOMIPS;
+    return 0;
+}
+fun CpuInfo__sset_BOGOMIPS(v: i64) -> i64 {
+    CpuInfo__clinit();
+    CpuInfo__sv_BOGOMIPS = v;
+    return v;
+    return 0;
+}
+fun CpuInfo__clinit() -> i64 {
+    if ((CpuInfo__sinit != 0)) {
+        return 0;
+    }
+    CpuInfo__sinit = 1;
+    Object__clinit();
+    CpuInfo__sv_PROCESSOR = CpuInfo__new_1(jr_literal(&jls_e2cbafe22bcc, ("processor" as ptr<u8>), 9));
+    CpuInfo__sv_VENDORID = CpuInfo__new_1(jr_literal(&jls_0b33c9d086d6, ("vendor_id" as ptr<u8>), 9));
+    CpuInfo__sv_CPUFAMILY = CpuInfo__new_1(jr_literal(&jls_3a1a7da10769, ("cpu family" as ptr<u8>), 10));
+    CpuInfo__sv_MODEL = CpuInfo__new_1(jr_literal(&jls_a4b834b52cf3, ("model" as ptr<u8>), 5));
+    CpuInfo__sv_MODELNAME = CpuInfo__new_1(jr_literal(&jls_14643b68907a, ("model name" as ptr<u8>), 10));
+    CpuInfo__sv_STEPPING = CpuInfo__new_1(jr_literal(&jls_bcf8e1aac024, ("stepping" as ptr<u8>), 8));
+    CpuInfo__sv_CPUMHZ = CpuInfo__new_1(jr_literal(&jls_101669db560e, ("cpu MHz" as ptr<u8>), 7));
+    CpuInfo__sv_CACHESIZE = CpuInfo__new_1(jr_literal(&jls_b54c4d6468d4, ("cache size" as ptr<u8>), 10));
+    CpuInfo__sv_FDIVBUG = CpuInfo__new_1(jr_literal(&jls_680e121f1f78, ("fdiv_bug" as ptr<u8>), 8));
+    CpuInfo__sv_HLTBUG = CpuInfo__new_1(jr_literal(&jls_beaaf740e325, ("hlt_bug" as ptr<u8>), 7));
+    CpuInfo__sv_F00FBUG = CpuInfo__new_1(jr_literal(&jls_fad4966f5fb0, ("f00f_bug" as ptr<u8>), 8));
+    CpuInfo__sv_COMABUG = CpuInfo__new_1(jr_literal(&jls_e7b9437469ac, ("coma_bug" as ptr<u8>), 8));
+    CpuInfo__sv_FPU = CpuInfo__new_1(jr_literal(&jls_fdba8c231475, ("fpu" as ptr<u8>), 3));
+    CpuInfo__sv_FPUEXCEPTION = CpuInfo__new_1(jr_literal(&jls_f0bce95160ff, ("fpu_exception" as ptr<u8>), 13));
+    CpuInfo__sv_CPUIDLEVEL = CpuInfo__new_1(jr_literal(&jls_b54c4d6468d4, ("cache size" as ptr<u8>), 10));
+    CpuInfo__sv_WP = CpuInfo__new_1(jr_literal(&jls_d8f0314483dc, ("yes" as ptr<u8>), 3));
+    CpuInfo__sv_FLAGS = CpuInfo__new_1(jr_literal(&jls_0af261c68673, ("flags" as ptr<u8>), 5));
+    CpuInfo__sv_BOGOMIPS = CpuInfo__new_1(jr_literal(&jls_b642da4c328c, ("bogomips" as ptr<u8>), 8));
+    return 0;
+    return 0;
+}
+fun CpuInfo__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun CpuInfo__init_1(this: i64, p_name: i64) -> i64 {
+    var l_name: i64 = p_name;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CpuInfo__initFields(this);
+    CpuInfo__uset_name(this, l_name);
+    return 0;
+    return 0;
+}
+fun CpuInfo__new_1(p_name: i64) -> i64 {
+    CpuInfo__clinit();
+    var this: i64 = jnew(jcid_CpuInfo, jsize_CpuInfo);
+    CpuInfo__init_1(this, p_name);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun CpuInfo__m_toString_0(this: i64) -> i64 {
+    return CpuInfo__uget_name(this);
+    return 0;
+    return 0;
+}
+static jls_e2cbafe22bcc: i64 = 0;
+static jls_0b33c9d086d6: i64 = 0;
+static jls_3a1a7da10769: i64 = 0;
+static jls_a4b834b52cf3: i64 = 0;
+static jls_14643b68907a: i64 = 0;
+static jls_bcf8e1aac024: i64 = 0;
+static jls_101669db560e: i64 = 0;
+static jls_b54c4d6468d4: i64 = 0;
+static jls_680e121f1f78: i64 = 0;
+static jls_beaaf740e325: i64 = 0;
+static jls_fad4966f5fb0: i64 = 0;
+static jls_e7b9437469ac: i64 = 0;
+static jls_fdba8c231475: i64 = 0;
+static jls_f0bce95160ff: i64 = 0;
+static jls_d8f0314483dc: i64 = 0;
+static jls_0af261c68673: i64 = 0;
+static jls_b642da4c328c: i64 = 0;
+

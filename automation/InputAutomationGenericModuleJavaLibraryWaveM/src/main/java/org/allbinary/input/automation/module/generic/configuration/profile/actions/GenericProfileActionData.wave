@@ -1,0 +1,79 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.automation.module.generic.configuration.profile.actions
+// jclass GenericProfileActionData extends Object
+static GenericProfileActionData__sinit: i64 = 0;
+static GenericProfileActionData__sv_NAME: i64 = 0;
+fun GenericProfileActionData__sget_NAME() -> i64 {
+    GenericProfileActionData__clinit();
+    return GenericProfileActionData__sv_NAME;
+    return 0;
+}
+fun GenericProfileActionData__sset_NAME(v: i64) -> i64 {
+    GenericProfileActionData__clinit();
+    GenericProfileActionData__sv_NAME = v;
+    return v;
+    return 0;
+}
+static GenericProfileActionData__sv_SCRIPT: i64 = 0;
+fun GenericProfileActionData__sget_SCRIPT() -> i64 {
+    GenericProfileActionData__clinit();
+    return GenericProfileActionData__sv_SCRIPT;
+    return 0;
+}
+fun GenericProfileActionData__sset_SCRIPT(v: i64) -> i64 {
+    GenericProfileActionData__clinit();
+    GenericProfileActionData__sv_SCRIPT = v;
+    return v;
+    return 0;
+}
+fun GenericProfileActionData__clinit() -> i64 {
+    if ((GenericProfileActionData__sinit != 0)) {
+        return 0;
+    }
+    GenericProfileActionData__sinit = 1;
+    Object__clinit();
+    GenericProfileActionData__sv_NAME = jr_literal(&jls_ec644d104954, ("GENERIC_CONFIGURATION_PROFILE_ACTION_NAME" as ptr<u8>), 41);
+    GenericProfileActionData__sv_SCRIPT = jr_literal(&jls_1735406ff3b2, ("GENERIC_CONFIGURATION_PROFILE_ACTION_SCRIPT" as ptr<u8>), 43);
+    return 0;
+    return 0;
+}
+fun GenericProfileActionData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun GenericProfileActionData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GenericProfileActionData__initFields(this);
+    return 0;
+    return 0;
+}
+fun GenericProfileActionData__new_0() -> i64 {
+    GenericProfileActionData__clinit();
+    var this: i64 = jnew(jcid_GenericProfileActionData, jsize_GenericProfileActionData);
+    GenericProfileActionData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_ec644d104954: i64 = 0;
+static jls_1735406ff3b2: i64 = 0;
+

@@ -1,0 +1,85 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.thread
+// jclass ThreadPoolStrings extends Object
+// jfield ThreadPoolStrings ADD_TASK START_TASK COMPLETE_TASK
+static ThreadPoolStrings__sinit: i64 = 0;
+static ThreadPoolStrings__sv_instance: i64 = 0;
+fun ThreadPoolStrings__sget_instance() -> i64 {
+    ThreadPoolStrings__clinit();
+    return ThreadPoolStrings__sv_instance;
+    return 0;
+}
+fun ThreadPoolStrings__sset_instance(v: i64) -> i64 {
+    ThreadPoolStrings__clinit();
+    ThreadPoolStrings__sv_instance = v;
+    return v;
+    return 0;
+}
+fun ThreadPoolStrings__clinit() -> i64 {
+    if ((ThreadPoolStrings__sinit != 0)) {
+        return 0;
+    }
+    ThreadPoolStrings__sinit = 1;
+    Object__clinit();
+    ThreadPoolStrings__sv_instance = ThreadPoolStrings__new_0();
+    return 0;
+    return 0;
+}
+fun ThreadPoolStrings__initFields(this: i64) -> i64 {
+    ThreadPoolStrings__uset_ADD_TASK(this, jr_literal(&jls_e5cb1a4d902a, ("addTask" as ptr<u8>), 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ThreadPoolStrings__uset_START_TASK(this, jr_literal(&jls_71c7a6114e42, ("Started Task: " as ptr<u8>), 14));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ThreadPoolStrings__uset_COMPLETE_TASK(this, jr_literal(&jls_614c06daa166, ("Completed Task: " as ptr<u8>), 16));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun ThreadPoolStrings__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return ThreadPoolStrings__initFields(this);
+    return 0;
+}
+fun ThreadPoolStrings__new_0() -> i64 {
+    ThreadPoolStrings__clinit();
+    var this: i64 = jnew(jcid_ThreadPoolStrings, jsize_ThreadPoolStrings);
+    ThreadPoolStrings__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun ThreadPoolStrings__s_getInstance_0() -> i64 {
+    ThreadPoolStrings__clinit();
+    return ThreadPoolStrings__sget_instance();
+    return 0;
+    return 0;
+}
+static jls_e5cb1a4d902a: i64 = 0;
+static jls_71c7a6114e42: i64 = 0;
+static jls_614c06daa166: i64 = 0;
+

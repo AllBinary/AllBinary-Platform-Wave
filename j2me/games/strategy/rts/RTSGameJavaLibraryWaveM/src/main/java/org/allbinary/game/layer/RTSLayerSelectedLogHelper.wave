@@ -1,0 +1,423 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer
+// jclass RTSLayerSelectedLogHelper extends RTSLayerLogHelper
+// jfield RTSLayerSelectedLogHelper logUtil commonSeps positionStrings TRACKTO_TURNTO
+static RTSLayerSelectedLogHelper__sinit: i64 = 0;
+static RTSLayerSelectedLogHelper__sv_instanceC: i64 = 0;
+fun RTSLayerSelectedLogHelper__sget_instanceC() -> i64 {
+    RTSLayerSelectedLogHelper__clinit();
+    return RTSLayerSelectedLogHelper__sv_instanceC;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__sset_instanceC(v: i64) -> i64 {
+    RTSLayerSelectedLogHelper__clinit();
+    RTSLayerSelectedLogHelper__sv_instanceC = v;
+    return v;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__clinit() -> i64 {
+    if ((RTSLayerSelectedLogHelper__sinit != 0)) {
+        return 0;
+    }
+    RTSLayerSelectedLogHelper__sinit = 1;
+    RTSLayerLogHelper__clinit();
+    RTSLayerSelectedLogHelper__sv_instanceC = RTSLayerSelectedLogHelper__new_0();
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__initFields(this: i64) -> i64 {
+    RTSLayerSelectedLogHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    RTSLayerSelectedLogHelper__uset_commonSeps(this, CommonSeps__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    RTSLayerSelectedLogHelper__uset_positionStrings(this, PositionStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    RTSLayerSelectedLogHelper__uset_TRACKTO_TURNTO(this, jr_literal(&jls_db8e33e3a2ae, ("trackTo:turnTo" as ptr<u8>), 14));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__init_0(this: i64) -> i64 {
+    RTSLayerLogHelper__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return RTSLayerSelectedLogHelper__initFields(this);
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__new_0() -> i64 {
+    RTSLayerSelectedLogHelper__clinit();
+    var this: i64 = jnew(jcid_RTSLayerSelectedLogHelper, jsize_RTSLayerSelectedLogHelper);
+    RTSLayerSelectedLogHelper__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__s_getInstance_0() -> i64 {
+    RTSLayerSelectedLogHelper__clinit();
+    return RTSLayerSelectedLogHelper__sget_instanceC();
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_pathsList: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    var l_pathsList: i64 = p_pathsList;
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(RTSLayerSelectedLogHelper__uget_commonSeps(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_START(CommonLabels__s_getInstance_0()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_pathsList));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_aecd7209d3b7, (" -> " as ptr<u8>), 4));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_pathsList));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(&jls_da66eccb9670, ("selected: setClosestGeographicMapCellHistory" as ptr<u8>), 44));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_nextUnvisitedPathGeographicMapCellPosition: i64, p_dx: i64, p_dy: i64, p_reason: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    var l_nextUnvisitedPathGeographicMapCellPosition: i64 = p_nextUnvisitedPathGeographicMapCellPosition;
+    var l_dx: i64 = p_dx;
+    var l_dy: i64 = p_dy;
+    var l_reason: i64 = p_reason;
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(RTSLayerSelectedLogHelper__uget_commonSeps(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_nextUnvisitedPathGeographicMapCellPosition));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_DX_LABEL(RTSLayerSelectedLogHelper__uget_positionStrings(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_dx);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(RTSLayerSelectedLogHelper__uget_commonSeps(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_DY_LABEL(RTSLayerSelectedLogHelper__uget_positionStrings(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_dy);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(RTSLayerSelectedLogHelper__uget_commonSeps(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_reason);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(&jls_f6e5b7f91cd8, ("selected: trackTo" as ptr<u8>), 17));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_dx: i64, p_dy: i64, p_angleInfo: i64, p_angle: i64, p_movementAngle: i64, p_evading: i64, p_targetAngle: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    var l_dx: i64 = p_dx;
+    var l_dy: i64 = p_dy;
+    var l_angleInfo: i64 = p_angleInfo;
+    var l_angle: i64 = p_angle;
+    var l_movementAngle: i64 = p_movementAngle;
+    var l_evading: i64 = p_evading;
+    var l_targetAngle: i64 = p_targetAngle;
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_468a6217f721, (" steering - " as ptr<u8>), 12));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_DX_LABEL(RTSLayerSelectedLogHelper__uget_positionStrings(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_dx);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(RTSLayerSelectedLogHelper__uget_commonSeps(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_DY_LABEL(RTSLayerSelectedLogHelper__uget_positionStrings(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_dy);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_c5c829239add, (" angle: " as ptr<u8>), 8));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_angle);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_da6d87685030, (" movementAngle: " as ptr<u8>), 16));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_name(l_movementAngle));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_FORWARD_SLASH(RTSLayerSelectedLogHelper__uget_commonSeps(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_appendshort_1__hI(l_stringBuffer, jm_getValue_0(l_movementAngle));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if (jt(jb((l_angleInfo != 0)))) {
+        var l_angleIncrement: i64 = jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_2b20642adf59, (" angleIncrement: " as ptr<u8>), 17));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_appendshort_1__hI(l_stringBuffer, l_angleIncrement);
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_cfe3c102cd61, (" Evading: " as ptr<u8>), 10));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, l_evading);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__m_doneMoving_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_685cf7d27d33, (" steering - done moving 0,0" as ptr<u8>), 27))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__m_closeEnough_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_0cb08f26b41a, (" steering - close enough" as ptr<u8>), 24))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__m_movingLeft_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_549e7f70e456, (" steering - allow movingLeft" as ptr<u8>), 28))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__m_movingRight_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_0f564bb7f533, (" steering - allow movingRight" as ptr<u8>), 29))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__m_movingUp_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_12fe7809991a, (" steering - allow movingUp" as ptr<u8>), 26))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__m_movingDown_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_8b8b919e9163, (" steering - allow movingDown" as ptr<u8>), 28))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_2098fa30273a, (" steering - correct angle, but movement not needed for current deltas so reseting movement angle" as ptr<u8>), 96))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__m_evade_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_e4c08180e411, (" steering - evade" as ptr<u8>), 17))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__m_rotateLeft_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_5bd94543e2df, (" steering - rotating left" as ptr<u8>), 25))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__m_rotateRight_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_a8477a6731e8, (" steering - rotating right" as ptr<u8>), 26))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__m_handle_2__pOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_movementAngle: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    var l_movementAngle: i64 = p_movementAngle;
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_appendshort_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_54e7d10f8a2e, (" steering - movementAngle: " as ptr<u8>), 27)), jgetf_name(l_movementAngle)), jgetf_FORWARD_SLASH(RTSLayerSelectedLogHelper__uget_commonSeps(this))), jm_getValue_0(l_movementAngle))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__m_noRotation_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_f3e1c31894b0, (" steering - Do not rotate" as ptr<u8>), 25))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_geographicMapCellHistory: i64, p_currentGeographicMapCellPosition: i64, p_pathList: i64) -> i64 {
+    var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
+    var l_geographicMapCellHistory: i64 = p_geographicMapCellHistory;
+    var l_currentGeographicMapCellPosition: i64 = p_currentGeographicMapCellPosition;
+    var l_pathList: i64 = p_pathList;
+    var l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getTotalVisited_0(l_geographicMapCellHistory)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_toString_1__hO(l_stringUtil, l_currentGeographicMapCellPosition)), jr_literal(&jls_648ef301a56e, (" - trying to move but not on path: " as ptr<u8>), 35)), jm_toString_1__hO(l_stringUtil, l_pathList))), this, jr_literal(&jls_54c626eb434a, ("turnTo" as ptr<u8>), 6));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+static jls_db8e33e3a2ae: i64 = 0;
+static jls_aecd7209d3b7: i64 = 0;
+static jls_da66eccb9670: i64 = 0;
+static jls_f6e5b7f91cd8: i64 = 0;
+static jls_468a6217f721: i64 = 0;
+static jls_c5c829239add: i64 = 0;
+static jls_da6d87685030: i64 = 0;
+static jls_2b20642adf59: i64 = 0;
+static jls_cfe3c102cd61: i64 = 0;
+static jls_685cf7d27d33: i64 = 0;
+static jls_0cb08f26b41a: i64 = 0;
+static jls_549e7f70e456: i64 = 0;
+static jls_0f564bb7f533: i64 = 0;
+static jls_12fe7809991a: i64 = 0;
+static jls_8b8b919e9163: i64 = 0;
+static jls_2098fa30273a: i64 = 0;
+static jls_e4c08180e411: i64 = 0;
+static jls_5bd94543e2df: i64 = 0;
+static jls_a8477a6731e8: i64 = 0;
+static jls_54e7d10f8a2e: i64 = 0;
+static jls_f3e1c31894b0: i64 = 0;
+static jls_648ef301a56e: i64 = 0;
+static jls_54c626eb434a: i64 = 0;
+

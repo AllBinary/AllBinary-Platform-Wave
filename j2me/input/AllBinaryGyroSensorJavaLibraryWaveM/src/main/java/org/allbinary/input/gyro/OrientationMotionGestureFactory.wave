@@ -1,0 +1,111 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.gyro
+// jclass OrientationMotionGestureFactory extends Object
+// jfield OrientationMotionGestureFactory LEFT RIGHT UP DOWN ROLL_LEFT ROLL_RIGHT
+static OrientationMotionGestureFactory__sinit: i64 = 0;
+static OrientationMotionGestureFactory__sv_instance: i64 = 0;
+fun OrientationMotionGestureFactory__sget_instance() -> i64 {
+    OrientationMotionGestureFactory__clinit();
+    return OrientationMotionGestureFactory__sv_instance;
+    return 0;
+}
+fun OrientationMotionGestureFactory__sset_instance(v: i64) -> i64 {
+    OrientationMotionGestureFactory__clinit();
+    OrientationMotionGestureFactory__sv_instance = v;
+    return v;
+    return 0;
+}
+fun OrientationMotionGestureFactory__clinit() -> i64 {
+    if ((OrientationMotionGestureFactory__sinit != 0)) {
+        return 0;
+    }
+    OrientationMotionGestureFactory__sinit = 1;
+    Object__clinit();
+    OrientationMotionGestureFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+    return 0;
+}
+fun OrientationMotionGestureFactory__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun OrientationMotionGestureFactory__s_getInstance_0() -> i64 {
+    OrientationMotionGestureFactory__clinit();
+    if (jt(jb((OrientationMotionGestureFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
+        OrientationMotionGestureFactory__sset_instance(OrientationMotionGestureFactory__new_0());
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    return OrientationMotionGestureFactory__sget_instance();
+    return 0;
+    return 0;
+}
+fun OrientationMotionGestureFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    OrientationMotionGestureFactory__initFields(this);
+    var l_MAX: i64 = jgetf_MAX(InputFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    OrientationMotionGestureFactory__uset_LEFT(this, MotionGestureInput__new_2(ji((l_MAX - 20)), jr_literal(&jls_d1a7c34b0128, ("Left Orient" as ptr<u8>), 11)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    OrientationMotionGestureFactory__uset_RIGHT(this, MotionGestureInput__new_2(ji((l_MAX - 21)), jr_literal(&jls_d1331bb78dbf, ("Right Orient" as ptr<u8>), 12)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    OrientationMotionGestureFactory__uset_UP(this, MotionGestureInput__new_2(ji((l_MAX - 22)), jr_literal(&jls_393ccfc4bb11, ("Up Orient" as ptr<u8>), 9)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    OrientationMotionGestureFactory__uset_DOWN(this, MotionGestureInput__new_2(ji((l_MAX - 23)), jr_literal(&jls_6bd707cae9eb, ("Down Orient" as ptr<u8>), 11)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    OrientationMotionGestureFactory__uset_ROLL_LEFT(this, MotionGestureInput__new_2(ji((l_MAX - 24)), jr_literal(&jls_2c221f8583b6, ("Roll Left" as ptr<u8>), 9)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    OrientationMotionGestureFactory__uset_ROLL_RIGHT(this, MotionGestureInput__new_2(ji((l_MAX - 25)), jr_literal(&jls_de3223a734f2, ("Roll Right" as ptr<u8>), 10)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun OrientationMotionGestureFactory__new_0() -> i64 {
+    OrientationMotionGestureFactory__clinit();
+    var this: i64 = jnew(jcid_OrientationMotionGestureFactory, jsize_OrientationMotionGestureFactory);
+    OrientationMotionGestureFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_d1a7c34b0128: i64 = 0;
+static jls_d1331bb78dbf: i64 = 0;
+static jls_393ccfc4bb11: i64 = 0;
+static jls_6bd707cae9eb: i64 = 0;
+static jls_2c221f8583b6: i64 = 0;
+static jls_de3223a734f2: i64 = 0;
+

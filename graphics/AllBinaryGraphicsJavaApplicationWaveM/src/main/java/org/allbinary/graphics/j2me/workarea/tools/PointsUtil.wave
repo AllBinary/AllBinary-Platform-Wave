@@ -1,0 +1,77 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.j2me.workarea.tools
+// jclass PointsUtil extends Object
+static PointsUtil__sinit: i64 = 0;
+static PointsUtil__sv_instance: i64 = 0;
+fun PointsUtil__sget_instance() -> i64 {
+    PointsUtil__clinit();
+    return PointsUtil__sv_instance;
+    return 0;
+}
+fun PointsUtil__sset_instance(v: i64) -> i64 {
+    PointsUtil__clinit();
+    PointsUtil__sv_instance = v;
+    return v;
+    return 0;
+}
+fun PointsUtil__clinit() -> i64 {
+    if ((PointsUtil__sinit != 0)) {
+        return 0;
+    }
+    PointsUtil__sinit = 1;
+    Object__clinit();
+    PointsUtil__sv_instance = PointsUtil__new_0();
+    return 0;
+    return 0;
+}
+fun PointsUtil__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun PointsUtil__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return PointsUtil__initFields(this);
+    return 0;
+}
+fun PointsUtil__new_0() -> i64 {
+    PointsUtil__clinit();
+    var this: i64 = jnew(jcid_PointsUtil, jsize_PointsUtil);
+    PointsUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun PointsUtil__s_getInstance_0() -> i64 {
+    PointsUtil__clinit();
+    return PointsUtil__sget_instance();
+    return 0;
+    return 0;
+}
+fun PointsUtil__m_doTransforms_3__pOOO(this: i64, p_pointVector: i64, p_angle: i64, p_fulcrumPoint: i64) -> i64 {
+    var l_pointVector: i64 = p_pointVector;
+    var l_angle: i64 = p_angle;
+    var l_fulcrumPoint: i64 = p_fulcrumPoint;
+    return jm_getListAtAngle_4__hIIOU(VectorRotationGenerator__s_getInstance_0(), jm_getX_0(l_fulcrumPoint), jm_getY_0(l_fulcrumPoint), l_pointVector, jm_getAt_1__hI(AngleFactory__s_getInstance_0(), jm_intValue_0(l_angle)));
+    return 0;
+    return 0;
+}
+

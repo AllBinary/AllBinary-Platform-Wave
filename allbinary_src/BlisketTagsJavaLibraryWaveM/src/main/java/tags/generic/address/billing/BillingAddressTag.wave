@@ -1,0 +1,164 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage tags.generic.address.billing
+// jclass BillingAddressTag extends StoreValidationTransformTag
+static BillingAddressTag__sinit: i64 = 0;
+fun BillingAddressTag__clinit() -> i64 {
+    if ((BillingAddressTag__sinit != 0)) {
+        return 0;
+    }
+    BillingAddressTag__sinit = 1;
+    StoreValidationTransformTag__clinit();
+    return 0;
+    return 0;
+}
+fun BillingAddressTag__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun BillingAddressTag__init_0(this: i64) -> i64 {
+    StoreValidationTransformTag__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BillingAddressTag__initFields(this);
+    return 0;
+    return 0;
+}
+fun BillingAddressTag__new_0() -> i64 {
+    BillingAddressTag__clinit();
+    var this: i64 = jnew(jcid_BillingAddressTag, jsize_BillingAddressTag);
+    BillingAddressTag__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun BillingAddressTag__m_doStartTag_0(this: i64) -> i64 {
+    while (true) {
+        if (jt(jb((jm_getCommand_0(this) != 0)))) {
+            if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_2ff29180c1d2, ("Basic Billing Address View" as ptr<u8>), 26));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_b6f189786cc7, ("views.generic.address.billing.ValidationView" as ptr<u8>), 44));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_EDIT()) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_2ff29180c1d2, ("Basic Billing Address View" as ptr<u8>), 26));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_1316996d37df, ("views.generic.address.billing.EditValidationView" as ptr<u8>), 48));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_NEW()) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_2ff29180c1d2, ("Basic Billing Address View" as ptr<u8>), 26));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_6d20243ffe8c, ("views.generic.address.billing.NewValidationView" as ptr<u8>), 47));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(BillingAddressTag__uget_commonStrings(this))) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_2ff29180c1d2, ("Basic Billing Address View" as ptr<u8>), 26));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_02572a2bad48, ("views.generic.address.billing.AddValidationView" as ptr<u8>), 47));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(BillingAddressTag__uget_commonStrings(this))) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_2ff29180c1d2, ("Basic Billing Address View" as ptr<u8>), 26));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_d60c4c7112f2, ("views.generic.address.billing.DeleteValidationView" as ptr<u8>), 50));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), BillingAddressData__sget_SELECT()) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_2ff29180c1d2, ("Basic Billing Address View" as ptr<u8>), 26));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_4ac2fa722a6a, ("views.generic.address.billing.SelectValidationView" as ptr<u8>), 50));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), BillingAddressData__sget_SETTOSHIPPINGADDRESS()) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(&jls_2ff29180c1d2, ("Basic Billing Address View" as ptr<u8>), 26));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_89df7878296a, ("views.generic.address.billing.SetValidationView" as ptr<u8>), 47));
+                if ((jexc != 0)) {
+                    break;
+                }
+            } else {
+                jthrow(Exception__new_1(jr_concat(jr_literal(&jls_29407329d4ad, ("No Such View Command: " as ptr<u8>), 22), jr_strOf(jm_getCommand_0(this)))));
+                if ((jexc != 0)) {
+                    break;
+                }
+            }
+            return StoreValidationTransformTag__m_doStartTag_0(this);
+        }
+        jthrow(Exception__new_1(jr_literal(&jls_2f9e4af4acb1, ("Command Null" as ptr<u8>), 12)));
+        if ((jexc != 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_LicensingException)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(BillingAddressTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        return BillingAddressTag__uget_SKIP_BODY(this);
+    } else if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(BillingAddressTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        return BillingAddressTag__uget_SKIP_BODY(this);
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+static jls_2ff29180c1d2: i64 = 0;
+static jls_b6f189786cc7: i64 = 0;
+static jls_1316996d37df: i64 = 0;
+static jls_6d20243ffe8c: i64 = 0;
+static jls_02572a2bad48: i64 = 0;
+static jls_d60c4c7112f2: i64 = 0;
+static jls_4ac2fa722a6a: i64 = 0;
+static jls_89df7878296a: i64 = 0;
+static jls_29407329d4ad: i64 = 0;
+static jls_2f9e4af4acb1: i64 = 0;
+

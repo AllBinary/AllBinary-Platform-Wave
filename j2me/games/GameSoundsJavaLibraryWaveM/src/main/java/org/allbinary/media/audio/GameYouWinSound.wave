@@ -1,0 +1,71 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.audio
+// jclass GameYouWinSound extends CompositeSound
+static GameYouWinSound__sinit: i64 = 0;
+static GameYouWinSound__sv_soundInterface: i64 = 0;
+fun GameYouWinSound__sget_soundInterface() -> i64 {
+    GameYouWinSound__clinit();
+    return GameYouWinSound__sv_soundInterface;
+    return 0;
+}
+fun GameYouWinSound__sset_soundInterface(v: i64) -> i64 {
+    GameYouWinSound__clinit();
+    GameYouWinSound__sv_soundInterface = v;
+    return v;
+    return 0;
+}
+fun GameYouWinSound__clinit() -> i64 {
+    if ((GameYouWinSound__sinit != 0)) {
+        return 0;
+    }
+    GameYouWinSound__sinit = 1;
+    CompositeSound__clinit();
+    GameYouWinSound__sv_soundInterface = GameYouWinSound__new_0();
+    return 0;
+    return 0;
+}
+fun GameYouWinSound__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun GameYouWinSound__init_0(this: i64) -> i64 {
+    CompositeSound__init_1(this, jr_literal(&jls_f2114d44b49c, ("resource:/wav/youwin.wav" as ptr<u8>), 24));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameYouWinSound__initFields(this);
+    return 0;
+    return 0;
+}
+fun GameYouWinSound__new_0() -> i64 {
+    GameYouWinSound__clinit();
+    var this: i64 = jnew(jcid_GameYouWinSound, jsize_GameYouWinSound);
+    GameYouWinSound__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun GameYouWinSound__s_getInstance_0() -> i64 {
+    GameYouWinSound__clinit();
+    return GameYouWinSound__sget_soundInterface();
+    return 0;
+    return 0;
+}
+static jls_f2114d44b49c: i64 = 0;
+

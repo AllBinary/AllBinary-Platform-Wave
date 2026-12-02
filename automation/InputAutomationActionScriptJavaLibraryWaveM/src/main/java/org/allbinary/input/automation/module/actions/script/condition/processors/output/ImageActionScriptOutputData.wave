@@ -1,0 +1,121 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.automation.module.actions.script.condition.processors.output
+// jclass ImageActionScriptOutputData extends Object
+static ImageActionScriptOutputData__sinit: i64 = 0;
+static ImageActionScriptOutputData__sv_NAME: i64 = 0;
+fun ImageActionScriptOutputData__sget_NAME() -> i64 {
+    ImageActionScriptOutputData__clinit();
+    return ImageActionScriptOutputData__sv_NAME;
+    return 0;
+}
+fun ImageActionScriptOutputData__sset_NAME(v: i64) -> i64 {
+    ImageActionScriptOutputData__clinit();
+    ImageActionScriptOutputData__sv_NAME = v;
+    return v;
+    return 0;
+}
+static ImageActionScriptOutputData__sv_SAVE: i64 = 0;
+fun ImageActionScriptOutputData__sget_SAVE() -> i64 {
+    ImageActionScriptOutputData__clinit();
+    return ImageActionScriptOutputData__sv_SAVE;
+    return 0;
+}
+fun ImageActionScriptOutputData__sset_SAVE(v: i64) -> i64 {
+    ImageActionScriptOutputData__clinit();
+    ImageActionScriptOutputData__sv_SAVE = v;
+    return v;
+    return 0;
+}
+static ImageActionScriptOutputData__sv_DISPLAY: i64 = 0;
+fun ImageActionScriptOutputData__sget_DISPLAY() -> i64 {
+    ImageActionScriptOutputData__clinit();
+    return ImageActionScriptOutputData__sv_DISPLAY;
+    return 0;
+}
+fun ImageActionScriptOutputData__sset_DISPLAY(v: i64) -> i64 {
+    ImageActionScriptOutputData__clinit();
+    ImageActionScriptOutputData__sv_DISPLAY = v;
+    return v;
+    return 0;
+}
+static ImageActionScriptOutputData__sv_TYPE: i64 = 0;
+fun ImageActionScriptOutputData__sget_TYPE() -> i64 {
+    ImageActionScriptOutputData__clinit();
+    return ImageActionScriptOutputData__sv_TYPE;
+    return 0;
+}
+fun ImageActionScriptOutputData__sset_TYPE(v: i64) -> i64 {
+    ImageActionScriptOutputData__clinit();
+    ImageActionScriptOutputData__sv_TYPE = v;
+    return v;
+    return 0;
+}
+static ImageActionScriptOutputData__sv_TYPES: i64 = 0;
+fun ImageActionScriptOutputData__sget_TYPES() -> i64 {
+    ImageActionScriptOutputData__clinit();
+    return ImageActionScriptOutputData__sv_TYPES;
+    return 0;
+}
+fun ImageActionScriptOutputData__sset_TYPES(v: i64) -> i64 {
+    ImageActionScriptOutputData__clinit();
+    ImageActionScriptOutputData__sv_TYPES = v;
+    return v;
+    return 0;
+}
+fun ImageActionScriptOutputData__clinit() -> i64 {
+    if ((ImageActionScriptOutputData__sinit != 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputData__sinit = 1;
+    Object__clinit();
+    ImageActionScriptOutputData__sv_NAME = jr_literal(&jls_8dcf05e80493, ("IMAGE_ACTION_OUTPUT_NAME" as ptr<u8>), 24);
+    ImageActionScriptOutputData__sv_SAVE = jr_literal(&jls_4542fcb5d35e, ("SAVE_IMAGE_ACTION_OUTPUT_NAME" as ptr<u8>), 29);
+    ImageActionScriptOutputData__sv_DISPLAY = jr_literal(&jls_d2b3f4733013, ("DISPLAY_IMAGE_ACTION_OUTPUT_NAME" as ptr<u8>), 32);
+    ImageActionScriptOutputData__sv_TYPE = jr_literal(&jls_8038f3e8e84c, ("TYPE_IMAGE_ACTION_OUTPUT_NAME" as ptr<u8>), 29);
+    ImageActionScriptOutputData__sv_TYPES = jr_literal(&jls_b5b971cb1e06, ("TYPES_IMAGE_ACTION_OUTPUT_NAME" as ptr<u8>), 30);
+    return 0;
+    return 0;
+}
+fun ImageActionScriptOutputData__initFields(this: i64) -> i64 {
+    return 0;
+    return 0;
+}
+fun ImageActionScriptOutputData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputData__initFields(this);
+    return 0;
+    return 0;
+}
+fun ImageActionScriptOutputData__new_0() -> i64 {
+    ImageActionScriptOutputData__clinit();
+    var this: i64 = jnew(jcid_ImageActionScriptOutputData, jsize_ImageActionScriptOutputData);
+    ImageActionScriptOutputData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+static jls_8dcf05e80493: i64 = 0;
+static jls_4542fcb5d35e: i64 = 0;
+static jls_d2b3f4733013: i64 = 0;
+static jls_8038f3e8e84c: i64 = 0;
+static jls_b5b971cb1e06: i64 = 0;
+
