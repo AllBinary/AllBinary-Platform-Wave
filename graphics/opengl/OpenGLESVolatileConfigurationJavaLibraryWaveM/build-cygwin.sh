@@ -12,11 +12,13 @@
 # static initializer leaves is printed and reset, as GNU Awk and C3, since Java throws there too).
 # Scope (Tier 3, 2026-12-01): wavec 0.2.1 takes time growing faster than the square of the program (its lexer is
 # quadratic in the text, its checker in the function count; 7500 functions took 28 minutes, root modules reach 23000), so
-# (1) a program of more than 4500 defined functions keeps only this project's own functions, main and the static
-# initializers of its own classes, and every function they reach (the dependencies were checked whole in their own
-# builds, as Tier 0-2 languages compile a module's own sources against built dependencies; base and microemu programs
-# are smaller, so they are checked whole), and (2) wavec reads WaveProgramMinifier's copy jprogram_min.wave (no comments
-# or indentation, short names; same lines, names in jprogram.names), and an error is shown with its jprogram.wave line.
+# (1) a program of more than 4500 defined functions keeps every function of this project's own files (reached or not),
+# main with the static initializers of its own classes, and every function they reach, with rapid type analysis of the
+# virtual calls: a method dispatcher case is kept only for classes the kept code instantiates (jnew/jr_throwNew; the own
+# classes always count; the runtime has no reflection). The dependencies were checked in their own builds, as Tier 0-2
+# languages compile a module's own sources against built dependencies; base and microemu programs are smaller, so they
+# are checked whole. (2) wavec reads WaveProgramMinifier's copy jprogram_min.wave (no comments or indentation, short
+# names; same lines, names in jprogram.names), and an error is shown with its jprogram.wave line.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # flags: wavec global options of the build (-O0). WAVEC_EXE in the environment overrides the compiler (wavec.exe can move).
