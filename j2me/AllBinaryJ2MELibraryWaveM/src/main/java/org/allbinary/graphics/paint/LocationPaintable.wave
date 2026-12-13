@@ -1,19 +1,18 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *   
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//   
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.paint
+
 // jclass LocationPaintable extends Object implements LocationPaintableInterface
 static LocationPaintable__sinit: i64 = 0;
 static LocationPaintable__sv_instance: i64 = 0;
@@ -29,7 +28,7 @@ fun LocationPaintable__sset_instance(v: i64) -> i64 {
     return 0;
 }
 fun LocationPaintable__clinit() -> i64 {
-    if ((LocationPaintable__sinit != 0)) {
+    if (LocationPaintable__sinit != 0) {
         return 0;
     }
     LocationPaintable__sinit = 1;
@@ -44,7 +43,7 @@ fun LocationPaintable__initFields(this: i64) -> i64 {
 }
 fun LocationPaintable__init_0(this: i64) -> i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return LocationPaintable__initFields(this);
@@ -54,7 +53,7 @@ fun LocationPaintable__new_0() -> i64 {
     LocationPaintable__clinit();
     var this: i64 = jnew(jcid_LocationPaintable, jsize_LocationPaintable);
     LocationPaintable__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return this;
@@ -62,7 +61,7 @@ fun LocationPaintable__new_0() -> i64 {
 }
 fun LocationPaintable__s_getInstance_0() -> i64 {
     LocationPaintable__clinit();
-    return LocationPaintable__sget_instance();
+        return LocationPaintable__sget_instance();
     return 0;
     return 0;
 }

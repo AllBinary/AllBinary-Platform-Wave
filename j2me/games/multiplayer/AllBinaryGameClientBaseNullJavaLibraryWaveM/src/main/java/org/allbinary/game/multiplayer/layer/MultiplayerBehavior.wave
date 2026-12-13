@@ -1,19 +1,18 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.multiplayer.layer
+
 // jclass MultiplayerBehavior extends Object
 static MultiplayerBehavior__sinit: i64 = 0;
 static MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR: i64 = 0;
@@ -29,7 +28,7 @@ fun MultiplayerBehavior__sset_NULL_MULTIPLAYER_BEHAVIOR(v: i64) -> i64 {
     return 0;
 }
 fun MultiplayerBehavior__clinit() -> i64 {
-    if ((MultiplayerBehavior__sinit != 0)) {
+    if (MultiplayerBehavior__sinit != 0) {
         return 0;
     }
     MultiplayerBehavior__sinit = 1;
@@ -45,7 +44,7 @@ fun MultiplayerBehavior__initFields(this: i64) -> i64 {
 fun MultiplayerBehavior__init_1(this: i64, p_username: i64) -> i64 {
     var l_username: i64 = p_username;
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     MultiplayerBehavior__initFields(this);
@@ -56,7 +55,7 @@ fun MultiplayerBehavior__new_1(p_username: i64) -> i64 {
     MultiplayerBehavior__clinit();
     var this: i64 = jnew(jcid_MultiplayerBehavior, jsize_MultiplayerBehavior);
     MultiplayerBehavior__init_1(this, p_username);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return this;
@@ -71,7 +70,7 @@ fun MultiplayerBehavior__m_endTick_0(this: i64) -> i64 {
     return 0;
 }
 fun MultiplayerBehavior__m_getApproximateElapsed_0(this: i64) -> i64 {
-    return 0;
+        return 0;
     return 0;
     return 0;
 }

@@ -1,19 +1,18 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation
+
 // jclass NullSpecialAnimationFactory extends Object implements AnimationInterfaceFactoryInterface ProceduralAnimationInterfaceFactoryInterface
 static NullSpecialAnimationFactory__sinit: i64 = 0;
 static NullSpecialAnimationFactory__sv_NULL_SPECIAL_ANIMATION_FACTORY: i64 = 0;
@@ -29,7 +28,7 @@ fun NullSpecialAnimationFactory__sset_NULL_SPECIAL_ANIMATION_FACTORY(v: i64) -> 
     return 0;
 }
 fun NullSpecialAnimationFactory__clinit() -> i64 {
-    if ((NullSpecialAnimationFactory__sinit != 0)) {
+    if (NullSpecialAnimationFactory__sinit != 0) {
         return 0;
     }
     NullSpecialAnimationFactory__sinit = 1;
@@ -44,7 +43,7 @@ fun NullSpecialAnimationFactory__initFields(this: i64) -> i64 {
 }
 fun NullSpecialAnimationFactory__init_0(this: i64) -> i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     NullSpecialAnimationFactory__initFields(this);
@@ -55,7 +54,7 @@ fun NullSpecialAnimationFactory__new_0() -> i64 {
     NullSpecialAnimationFactory__clinit();
     var this: i64 = jnew(jcid_NullSpecialAnimationFactory, jsize_NullSpecialAnimationFactory);
     NullSpecialAnimationFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return this;
@@ -63,19 +62,19 @@ fun NullSpecialAnimationFactory__new_0() -> i64 {
 }
 fun NullSpecialAnimationFactory__s_getFactoryInstance_0() -> i64 {
     NullSpecialAnimationFactory__clinit();
-    return NullSpecialAnimationFactory__sget_NULL_SPECIAL_ANIMATION_FACTORY();
+        return NullSpecialAnimationFactory__sget_NULL_SPECIAL_ANIMATION_FACTORY();
     return 0;
     return 0;
 }
 fun NullSpecialAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
     var l_instanceId: i64 = p_instanceId;
-    return SpecialAnimation__s_getInstance_0();
+        return SpecialAnimation__s_getInstance_0();
     return 0;
     return 0;
 }
 fun NullSpecialAnimationFactory__m_getInstanceAnimation_1__pO(this: i64, p_animationInterface: i64) -> i64 {
     var l_animationInterface: i64 = p_animationInterface;
-    return SpecialAnimation__s_getInstance_0();
+        return SpecialAnimation__s_getInstance_0();
     return 0;
     return 0;
 }

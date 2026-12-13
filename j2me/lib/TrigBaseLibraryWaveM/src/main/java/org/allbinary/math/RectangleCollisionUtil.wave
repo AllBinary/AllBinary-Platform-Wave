@@ -1,19 +1,18 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.math
+
 // jclass RectangleCollisionUtil extends Object
 static RectangleCollisionUtil__sinit: i64 = 0;
 static RectangleCollisionUtil__sv_instance: i64 = 0;
@@ -29,7 +28,7 @@ fun RectangleCollisionUtil__sset_instance(v: i64) -> i64 {
     return 0;
 }
 fun RectangleCollisionUtil__clinit() -> i64 {
-    if ((RectangleCollisionUtil__sinit != 0)) {
+    if (RectangleCollisionUtil__sinit != 0) {
         return 0;
     }
     RectangleCollisionUtil__sinit = 1;
@@ -44,13 +43,13 @@ fun RectangleCollisionUtil__initFields(this: i64) -> i64 {
 }
 fun RectangleCollisionUtil__s_getInstance_0() -> i64 {
     RectangleCollisionUtil__clinit();
-    return RectangleCollisionUtil__sget_instance();
+        return RectangleCollisionUtil__sget_instance();
     return 0;
     return 0;
 }
 fun RectangleCollisionUtil__init_0(this: i64) -> i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     RectangleCollisionUtil__initFields(this);
@@ -61,7 +60,7 @@ fun RectangleCollisionUtil__new_0() -> i64 {
     RectangleCollisionUtil__clinit();
     var this: i64 = jnew(jcid_RectangleCollisionUtil, jsize_RectangleCollisionUtil);
     RectangleCollisionUtil__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return this;
@@ -76,11 +75,11 @@ fun RectangleCollisionUtil__m_isCollision_8__pIIIIIIII(this: i64, p_rectX1: i64,
     var l_rect2Y1: i64 = p_rect2Y1;
     var l_rect2X2: i64 = p_rect2X2;
     var l_rect2Y2: i64 = p_rect2Y2;
-    if (jt(jb((jt(jb((jt(jb((jt(jb((l_rect2X1 >= l_rectX2))) || jt(jb((l_rect2Y1 >= l_rectY2)))))) || jt(jb((l_rect2X2 <= l_rectX1)))))) || jt(jb((l_rect2Y2 <= l_rectY1))))))) {
-        return 0;
-    } else {
-        return 1;
-    }
+        if (jt(jb(jt(jb(jt(jb(jt(jb(l_rect2X1 >= l_rectX2)) || jt(jb(l_rect2Y1 >= l_rectY2)))) || jt(jb(l_rect2X2 <= l_rectX1)))) || jt(jb(l_rect2Y2 <= l_rectY1))))) {
+            return 0;
+        } else {
+            return 1;
+        }
     return 0;
     return 0;
 }
@@ -91,11 +90,11 @@ fun RectangleCollisionUtil__m_isInside_6__pIIIIII(this: i64, p_rectX1: i64, p_re
     var l_rectY2: i64 = p_rectY2;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-    if (jt(jb((jt(jb((jt(jb((jt(jb((l_x >= l_rectX2))) || jt(jb((l_y >= l_rectY2)))))) || jt(jb((l_x <= l_rectX1)))))) || jt(jb((l_y <= l_rectY1))))))) {
-        return 0;
-    } else {
-        return 1;
-    }
+        if (jt(jb(jt(jb(jt(jb(jt(jb(l_x >= l_rectX2)) || jt(jb(l_y >= l_rectY2)))) || jt(jb(l_x <= l_rectX1)))) || jt(jb(l_y <= l_rectY1))))) {
+            return 0;
+        } else {
+            return 1;
+        }
     return 0;
     return 0;
 }

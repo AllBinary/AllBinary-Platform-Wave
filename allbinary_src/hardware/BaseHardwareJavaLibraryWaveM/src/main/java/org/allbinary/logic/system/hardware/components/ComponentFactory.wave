@@ -1,19 +1,18 @@
-//
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2011 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
 // 
+// AllBinary Open License Version 1 
+// Copyright (c) 2011 AllBinary 
+//  
+// By agreeing to this license you and any business entity you represent are 
+// legally bound to the AllBinary Open License Version 1 legal agreement. 
+//  
+// You may obtain the AllBinary Open License Version 1 legal agreement from 
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+//  
+// Created By: Travis Berthelot 
+//   
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.system.hardware.components
+
 // jclass ComponentFactory extends Object
 // jfield ComponentFactory VGA IDE SCSI BRIDGE ETHERNET USB MULTIMEDIA PCI RAID SMBUS PIC Class UNKNOWN
 static ComponentFactory__sinit: i64 = 0;
@@ -30,7 +29,7 @@ fun ComponentFactory__sset_instance(v: i64) -> i64 {
     return 0;
 }
 fun ComponentFactory__clinit() -> i64 {
-    if ((ComponentFactory__sinit != 0)) {
+    if (ComponentFactory__sinit != 0) {
         return 0;
     }
     ComponentFactory__sinit = 1;
@@ -41,55 +40,55 @@ fun ComponentFactory__clinit() -> i64 {
 }
 fun ComponentFactory__initFields(this: i64) -> i64 {
     ComponentFactory__uset_VGA(this, Component__new_1(jr_literal(&jls_a15b9449713b, ("VGA" as ptr<u8>), 3)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     ComponentFactory__uset_IDE(this, Component__new_1(jr_literal(&jls_051ecbfe7d42, ("IDE" as ptr<u8>), 3)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     ComponentFactory__uset_SCSI(this, Component__new_1(jr_literal(&jls_9993dbc0649b, ("SCSI" as ptr<u8>), 4)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     ComponentFactory__uset_BRIDGE(this, Component__new_1(jr_literal(&jls_e8e79960345d, ("bridge" as ptr<u8>), 6)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     ComponentFactory__uset_ETHERNET(this, Component__new_1(jr_literal(&jls_97af22b75b9f, ("Ethernet" as ptr<u8>), 8)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     ComponentFactory__uset_USB(this, Component__new_1(jr_literal(&jls_961a1156a631, ("USB" as ptr<u8>), 3)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     ComponentFactory__uset_MULTIMEDIA(this, Component__new_1(jr_literal(&jls_8536e7a4f427, ("Multimedia" as ptr<u8>), 10)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     ComponentFactory__uset_PCI(this, Component__new_1(jr_literal(&jls_dfaf13fca2a8, ("PCI" as ptr<u8>), 3)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     ComponentFactory__uset_RAID(this, Component__new_1(jr_literal(&jls_79ba9b7552b2, ("RAID" as ptr<u8>), 4)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     ComponentFactory__uset_SMBUS(this, Component__new_1(jr_literal(&jls_f7bb93abbf06, ("SMBus" as ptr<u8>), 5)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     ComponentFactory__uset_PIC(this, Component__new_1(jr_literal(&jls_478bcc4d909e, ("PIC" as ptr<u8>), 3)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     ComponentFactory__uset_Class(this, Component__new_1(jr_literal(&jls_e3042c4d953a, ("Class" as ptr<u8>), 5)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     ComponentFactory__uset_UNKNOWN(this, Component__new_1(jgetf_UNKNOWN(CommonStrings__s_getInstance_0())));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return 0;
@@ -97,7 +96,7 @@ fun ComponentFactory__initFields(this: i64) -> i64 {
 }
 fun ComponentFactory__init_0(this: i64) -> i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return ComponentFactory__initFields(this);
@@ -107,7 +106,7 @@ fun ComponentFactory__new_0() -> i64 {
     ComponentFactory__clinit();
     var this: i64 = jnew(jcid_ComponentFactory, jsize_ComponentFactory);
     ComponentFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return this;
@@ -115,7 +114,7 @@ fun ComponentFactory__new_0() -> i64 {
 }
 fun ComponentFactory__s_getInstance_0() -> i64 {
     ComponentFactory__clinit();
-    return ComponentFactory__sget_instance();
+        return ComponentFactory__sget_instance();
     return 0;
     return 0;
 }

@@ -1,24 +1,23 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.form
+
 // jclass ScrollSelectionFormHorizontalPaintable extends ItemIndexPaintable
 // jfield ScrollSelectionFormHorizontalPaintable scrollSelectionForm
 static ScrollSelectionFormHorizontalPaintable__sinit: i64 = 0;
 fun ScrollSelectionFormHorizontalPaintable__clinit() -> i64 {
-    if ((ScrollSelectionFormHorizontalPaintable__sinit != 0)) {
+    if (ScrollSelectionFormHorizontalPaintable__sinit != 0) {
         return 0;
     }
     ScrollSelectionFormHorizontalPaintable__sinit = 1;
@@ -33,11 +32,11 @@ fun ScrollSelectionFormHorizontalPaintable__initFields(this: i64) -> i64 {
 fun ScrollSelectionFormHorizontalPaintable__init_1(this: i64, p_scrollSelectionForm: i64) -> i64 {
     var l_scrollSelectionForm: i64 = p_scrollSelectionForm;
     ItemIndexPaintable__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     ScrollSelectionFormHorizontalPaintable__initFields(this);
-    ScrollSelectionFormHorizontalPaintable__uset_scrollSelectionForm(this, l_scrollSelectionForm);
+        ScrollSelectionFormHorizontalPaintable__uset_scrollSelectionForm(this, l_scrollSelectionForm);
     return 0;
     return 0;
 }
@@ -45,7 +44,7 @@ fun ScrollSelectionFormHorizontalPaintable__new_1(p_scrollSelectionForm: i64) ->
     ScrollSelectionFormHorizontalPaintable__clinit();
     var this: i64 = jnew(jcid_ScrollSelectionFormHorizontalPaintable, jsize_ScrollSelectionFormHorizontalPaintable);
     ScrollSelectionFormHorizontalPaintable__init_1(this, p_scrollSelectionForm);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return this;
@@ -57,7 +56,7 @@ fun ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII(this: i64, p_graph
     var l_item: i64 = p_item;
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
-    return jm_paintItemHorizontal_5__hOIOII(ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy);
+        return jm_paintItemHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy);
     return 0;
     return 0;
 }

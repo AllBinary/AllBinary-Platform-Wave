@@ -1,19 +1,18 @@
-//
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
 // 
+// AllBinary Open License Version 1 
+// Copyright (c) 2022 AllBinary 
+//  
+// By agreeing to this license you and any business entity you represent are 
+// legally bound to the AllBinary Open License Version 1 legal agreement. 
+//  
+// You may obtain the AllBinary Open License Version 1 legal agreement from 
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+//  
+// Created By: Travis Berthelot 
+//   
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
+
 // jclass DemoGameBehavior extends Object
 // jfield DemoGameBehavior logUtil
 static DemoGameBehavior__sinit: i64 = 0;
@@ -30,7 +29,7 @@ fun DemoGameBehavior__sset_instance(v: i64) -> i64 {
     return 0;
 }
 fun DemoGameBehavior__clinit() -> i64 {
-    if ((DemoGameBehavior__sinit != 0)) {
+    if (DemoGameBehavior__sinit != 0) {
         return 0;
     }
     DemoGameBehavior__sinit = 1;
@@ -41,7 +40,7 @@ fun DemoGameBehavior__clinit() -> i64 {
 }
 fun DemoGameBehavior__initFields(this: i64) -> i64 {
     DemoGameBehavior__uset_logUtil(this, LogUtil__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return 0;
@@ -49,7 +48,7 @@ fun DemoGameBehavior__initFields(this: i64) -> i64 {
 }
 fun DemoGameBehavior__init_0(this: i64) -> i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return DemoGameBehavior__initFields(this);
@@ -59,7 +58,7 @@ fun DemoGameBehavior__new_0() -> i64 {
     DemoGameBehavior__clinit();
     var this: i64 = jnew(jcid_DemoGameBehavior, jsize_DemoGameBehavior);
     DemoGameBehavior__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return this;
@@ -67,7 +66,7 @@ fun DemoGameBehavior__new_0() -> i64 {
 }
 fun DemoGameBehavior__s_getInstance_0() -> i64 {
     DemoGameBehavior__clinit();
-    return DemoGameBehavior__sget_instance();
+        return DemoGameBehavior__sget_instance();
     return 0;
     return 0;
 }
@@ -92,9 +91,9 @@ fun DemoGameBehavior__m_updateTouch_1__pO(this: i64, p_allBinaryGameCanvas: i64)
 }
 fun DemoGameBehavior__m_updateScreenButtonPaintable_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
-    jm_setTouchPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0());
-    if ((jexc != 0)) {
-        return 0;
+        jm_setTouchPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0());
+        if (jexc != 0) {
+    return 0;
     }
     return 0;
     return 0;
@@ -121,13 +120,13 @@ fun DemoGameBehavior__m_buildGame_1__pO(this: i64, p_allBinaryGameCanvas: i64) -
 }
 fun DemoGameBehavior__m_run_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
-    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
-    if ((jexc != 0)) {
-        return 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0) {
+    return 0;
     }
-    jm_putF_3__hSOS(DemoGameBehavior__uget_logUtil(this), jm_toString_0(jgetf_BOT(GameTypeFactory__s_getInstance_0())), this, jgetf_RUN(l_commonStrings));
-    if ((jexc != 0)) {
-        return 0;
+        jm_putF_3__hSOS(DemoGameBehavior__uget_logUtil(this), jm_toString_0(jgetf_BOT(GameTypeFactory__s_getInstance_0())), this, jgetf_RUN(l_commonStrings));
+        if (jexc != 0) {
+    return 0;
     }
     return 0;
     return 0;

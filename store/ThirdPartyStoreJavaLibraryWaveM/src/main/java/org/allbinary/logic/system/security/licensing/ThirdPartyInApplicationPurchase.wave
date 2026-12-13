@@ -1,23 +1,22 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.system.security.licensing
+
 // jclass ThirdPartyInApplicationPurchase extends Object implements ThirdPartyInApplicationPurchaseInterface
 static ThirdPartyInApplicationPurchase__sinit: i64 = 0;
 fun ThirdPartyInApplicationPurchase__clinit() -> i64 {
-    if ((ThirdPartyInApplicationPurchase__sinit != 0)) {
+    if (ThirdPartyInApplicationPurchase__sinit != 0) {
         return 0;
     }
     ThirdPartyInApplicationPurchase__sinit = 1;
@@ -31,7 +30,7 @@ fun ThirdPartyInApplicationPurchase__initFields(this: i64) -> i64 {
 }
 fun ThirdPartyInApplicationPurchase__init_0(this: i64) -> i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return ThirdPartyInApplicationPurchase__initFields(this);
@@ -41,7 +40,7 @@ fun ThirdPartyInApplicationPurchase__new_0() -> i64 {
     ThirdPartyInApplicationPurchase__clinit();
     var this: i64 = jnew(jcid_ThirdPartyInApplicationPurchase, jsize_ThirdPartyInApplicationPurchase);
     ThirdPartyInApplicationPurchase__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return this;
@@ -49,7 +48,7 @@ fun ThirdPartyInApplicationPurchase__new_0() -> i64 {
 }
 fun ThirdPartyInApplicationPurchase__m_isPurchased_1__pO(this: i64, p_lockableFeature: i64) -> i64 {
     var l_lockableFeature: i64 = p_lockableFeature;
-    return 0;
+        return 0;
     return 0;
     return 0;
 }
@@ -98,12 +97,12 @@ fun ThirdPartyInApplicationPurchase__m_add_1__pO(this: i64, p_lockableFeature: i
     return 0;
 }
 fun ThirdPartyInApplicationPurchase__m_getUserName_0(this: i64) -> i64 {
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     return 0;
     return 0;
 }
 fun ThirdPartyInApplicationPurchase__m_isEnabled_0(this: i64) -> i64 {
-    return 0;
+        return 0;
     return 0;
     return 0;
 }

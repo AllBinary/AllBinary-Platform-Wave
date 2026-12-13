@@ -1,19 +1,18 @@
-//
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
 // 
+// AllBinary Open License Version 1 
+// Copyright (c) 2022 AllBinary 
+//  
+// By agreeing to this license you and any business entity you represent are 
+// legally bound to the AllBinary Open License Version 1 legal agreement. 
+//  
+// You may obtain the AllBinary Open License Version 1 legal agreement from 
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+//  
+// Created By: Travis Berthelot 
+//   
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
+
 // jclass SWTUtil extends Object
 static SWTUtil__sinit: i64 = 0;
 static SWTUtil__sv_isSWT: i64 = 0;
@@ -41,7 +40,7 @@ fun SWTUtil__sset_SWT(v: i64) -> i64 {
     return 0;
 }
 fun SWTUtil__clinit() -> i64 {
-    if ((SWTUtil__sinit != 0)) {
+    if (SWTUtil__sinit != 0) {
         return 0;
     }
     SWTUtil__sinit = 1;
@@ -57,7 +56,7 @@ fun SWTUtil__initFields(this: i64) -> i64 {
 }
 fun SWTUtil__init_0(this: i64) -> i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return SWTUtil__initFields(this);
@@ -67,7 +66,7 @@ fun SWTUtil__new_0() -> i64 {
     SWTUtil__clinit();
     var this: i64 = jnew(jcid_SWTUtil, jsize_SWTUtil);
     SWTUtil__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return this;

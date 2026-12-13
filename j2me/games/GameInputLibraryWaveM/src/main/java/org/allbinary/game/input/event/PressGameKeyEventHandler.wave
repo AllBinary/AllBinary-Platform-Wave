@@ -1,19 +1,18 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input.event
+
 // jclass PressGameKeyEventHandler extends BasicEventHandler
 // jfield PressGameKeyEventHandler list
 static PressGameKeyEventHandler__sinit: i64 = 0;
@@ -30,7 +29,7 @@ fun PressGameKeyEventHandler__sset_instance(v: i64) -> i64 {
     return 0;
 }
 fun PressGameKeyEventHandler__clinit() -> i64 {
-    if ((PressGameKeyEventHandler__sinit != 0)) {
+    if (PressGameKeyEventHandler__sinit != 0) {
         return 0;
     }
     PressGameKeyEventHandler__sinit = 1;
@@ -41,7 +40,7 @@ fun PressGameKeyEventHandler__clinit() -> i64 {
 }
 fun PressGameKeyEventHandler__initFields(this: i64) -> i64 {
     PressGameKeyEventHandler__uset_list(this, BasicArrayListD__new_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return 0;
@@ -49,13 +48,13 @@ fun PressGameKeyEventHandler__initFields(this: i64) -> i64 {
 }
 fun PressGameKeyEventHandler__s_getInstance_0() -> i64 {
     PressGameKeyEventHandler__clinit();
-    return PressGameKeyEventHandler__sget_instance();
+        return PressGameKeyEventHandler__sget_instance();
     return 0;
     return 0;
 }
 fun PressGameKeyEventHandler__init_0(this: i64) -> i64 {
     BasicEventHandler__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     PressGameKeyEventHandler__initFields(this);
@@ -66,7 +65,7 @@ fun PressGameKeyEventHandler__new_0() -> i64 {
     PressGameKeyEventHandler__clinit();
     var this: i64 = jnew(jcid_PressGameKeyEventHandler, jsize_PressGameKeyEventHandler);
     PressGameKeyEventHandler__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return this;
@@ -74,80 +73,80 @@ fun PressGameKeyEventHandler__new_0() -> i64 {
 }
 fun PressGameKeyEventHandler__m_addListener_1__pO(this: i64, p_playerGameInput: i64) -> i64 {
     var l_playerGameInput: i64 = p_playerGameInput;
-    if (jt(jnot(jm_contains_1__hO(PressGameKeyEventHandler__uget_list(this), l_playerGameInput)))) {
-        jm_add_1__hO(PressGameKeyEventHandler__uget_list(this), l_playerGameInput);
-        if ((jexc != 0)) {
-            return 0;
-        }
+        if (jt(jnot(jm_contains_1__hO__xPlayerGameInput(PressGameKeyEventHandler__uget_list(this), l_playerGameInput)))) {
+            jm_add_1__hO__xPlayerGameInput(PressGameKeyEventHandler__uget_list(this), l_playerGameInput);
+            if (jexc != 0) {
+    return 0;
     }
+        }
     return 0;
     return 0;
 }
 fun PressGameKeyEventHandler__m_removeAllListeners_0(this: i64) -> i64 {
-    jm_clear_0(PressGameKeyEventHandler__uget_list(this));
-    if ((jexc != 0)) {
-        return 0;
+        jm_clear_0(PressGameKeyEventHandler__uget_list(this));
+        if (jexc != 0) {
+    return 0;
     }
-    BasicEventHandler__m_removeAllListeners_0(this);
-    if ((jexc != 0)) {
-        return 0;
+        BasicEventHandler__m_removeAllListeners_0(this);
+        if (jexc != 0) {
+    return 0;
     }
     return 0;
     return 0;
 }
 fun PressGameKeyEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-    jm_remove_1__hO(PressGameKeyEventHandler__uget_list(this), l_eventListenerInterface);
-    if ((jexc != 0)) {
-        return 0;
+        jm_remove_1__hO__xEventListenerInterface(PressGameKeyEventHandler__uget_list(this), l_eventListenerInterface);
+        if (jexc != 0) {
+    return 0;
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
-    if ((jexc != 0)) {
-        return 0;
+        BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
+        if (jexc != 0) {
+    return 0;
     }
     return 0;
     return 0;
 }
 fun PressGameKeyEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
-    if (true) {
-        var l_index: i64 = jm_size_0(PressGameKeyEventHandler__uget_list(this));
-        var jfirst_N68945: bool = true;
-        while (true) {
-            jfirst_N68945 = false;
-            if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
-                break;
-            }
+        if (true) {
+            var l_index: i64 = jm_size_0(PressGameKeyEventHandler__uget_list(this));
+            var jfirst_N68945: bool = true;
+            while (true) {
+                jfirst_N68945 = false;
+                if (!jt(jb(jr_predec(&l_index) >= 0))) {
+                    break;
+                }
             while (true) {
                 var l_playerGameInput: i64 = jr_aget(jgetf_objectArray(PressGameKeyEventHandler__uget_list(this)), l_index);
-                if ((jexc != 0)) {
-                    break;
-                }
-                jm_onPressGameKeyEvent_1__hO(l_playerGameInput, l_eventObject);
-                if ((jexc != 0)) {
-                    break;
-                }
+                if (jexc != 0) {
+    break;
+    }
+                jm_onPressGameKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject);
+                if (jexc != 0) {
+    break;
+    }
                 break;
             }
-            if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+            if (jexc != 0 && (jr_catch(jcid_Exception))) {
                 var l_e: i64 = jexc;
                 jexc = 0;
                 jm_put_4__hSOSU(PressGameKeyEventHandler__uget_logUtil(this), jgetf_EXCEPTION(PressGameKeyEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
-                if ((jexc != 0)) {
-                    break;
-                }
+                if (jexc != 0) {
+    break;
+    }
             }
-            if ((jexc != 0)) {
-                break;
+            if (jexc != 0) {
+    break;
+    }
             }
         }
+        if (jexc != 0) {
+    return 0;
     }
-    if ((jexc != 0)) {
-        return 0;
-    }
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
-    if ((jexc != 0)) {
-        return 0;
+        BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
+        if (jexc != 0) {
+    return 0;
     }
     return 0;
     return 0;
@@ -155,10 +154,10 @@ fun PressGameKeyEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) -
 fun PressGameKeyEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-    var l_pressGameKeyEventListenerInterface: i64 = (l_eventListenerInterface);
-    jm_onPressGameKeyEvent_1__hO(l_pressGameKeyEventListenerInterface, l_eventObject);
-    if ((jexc != 0)) {
-        return 0;
+        var l_pressGameKeyEventListenerInterface: i64 = (l_eventListenerInterface);
+        jm_onPressGameKeyEvent_1__hO__xGameKeyEvent(l_pressGameKeyEventListenerInterface, l_eventObject);
+        if (jexc != 0) {
+    return 0;
     }
     return 0;
     return 0;

@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
-# Checks, builds and runs the Wave files the Wave converter generated. The Wave files are the Goose converter's output
+# Own converter and runtime (2026-12): the Wave files now come from the Wave converter's own XSL (converter/wave),
+# not from the Goose output translated as said below, and the runtime class files in workwave J2SEForWaveLibraryWaveM are
+# Wave source (the Goose route that first made them is retired: planned_language_build/wave/retired_goose_route).
+# Checks, builds and runs the Wave files the Wave converter generated. The Wave files were once the Goose converter's output
 # translated to Wave, so a project is one program like Goose: the hand written runtime, the Wave sources of the
 # dependencies (META-INF/wave/src of their jars) and this project are copied to one tree and WaveProgramGenerator writes
 # jprogram.wave (the runtime, class ids, String literal statics, every file, method dispatchers, field accessors, and a
@@ -19,6 +22,15 @@
 # languages compile a module's own sources against built dependencies; base and microemu programs are smaller, so they
 # are checked whole. (2) wavec reads WaveProgramMinifier's copy jprogram_min.wave (no comments or indentation, short
 # names; same lines, names in jprogram.names), and an error is shown with its jprogram.wave line.
+# Wave integration s1 (2026-12-12, C3/Teal/Mach/ASM/Solod check standard): the generator prints "Wave static
+# initializers to run: N" and "Wave static initializers key: R" (R random per generation); the run's output (CR dropped)
+# must END with exactly the line "Wave static initializers key: R" and then "Wave static initializers run: N (K left an
+# exception)" with the generator's N and K = the number of "Wave static initializer X left exception ..." reports it
+# printed (a Java throwable an initializer leaves is reported and the run goes on, as Java run without a device). A
+# generator failure, a generator finding, a wavec check or build error, a crash (trap), a nonzero exit, a timeout
+# (WAVE_RUN_TIMEOUT, default 120 s), System.exit in an initializer (no key/count line) or a missing or fake count line
+# fails the project; there are no retries. A pruned program runs the static initializers of every class of the module's
+# own files (N counts them); every dependency module ran its own in its own build.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # flags: wavec global options of the build (-O0). WAVEC_EXE in the environment overrides the compiler (wavec.exe can move).
@@ -116,11 +128,25 @@ trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
 minifier="$(dirname "$generator")/WaveProgramMinifier.java"
-generated="$(java "$generator" . jprogram.wave -clinits "-own=$(cygpath -m "$source_dir")")" || { echo "$generated"; exit 1; }
-echo "$generated" | grep -v -E '^Wave program: (same name interface|a class of another package)' | head -60
+# WAVE_WHOLE_PROGRAM=1 (the runtime check part, not set by the poms): no -own, so the program is never pruned and every
+# function of the tree (the whole runtime) is checked and built and every static initializer runs
+own_option="-own=$(cygpath -m "$source_dir")"
+[ "${WAVE_WHOLE_PROGRAM:-0}" = "1" ] && own_option="-whole"
+generated="$(java "$generator" . jprogram.wave -clinits "$own_option" 2>&1)"
+generator_status=$?
+generated="$(echo "$generated" | tr -d '\r')"
+if [ "$generator_status" != "0" ] || [ ! -f jprogram.wave ]; then
+    echo "$generated" | tail -60
+    echo "Wave generator failed: exit $generator_status"
+    echo "Wave build failed: $artifact" >&2
+    exit 1
+fi
+echo "$generated" | grep -v -E '^Wave program: (same name interface|a class of another package)|^Wave static initializers key: ' | head -60
+to_run="$(echo "$generated" | grep -E '^Wave static initializers to run: [0-9]+$' | grep -o -E '[0-9]+$')"
+key_line="$(echo "$generated" | grep -E '^Wave static initializers key: [0-9a-f]+$')"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^// j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.wave' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
-java "$minifier" jprogram.wave jprogram_min.wave jprogram.names || exit 1
+grep -h -o -E "^// j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.wave' . | grep -o -E '[A-Za-z0-9_$]+$' | sort -u > "$object_dir/defined.txt"
+java "$minifier" jprogram.wave jprogram_min.wave jprogram.names || { echo "Wave minifier failed"; echo "Wave build failed: $artifact" >&2; exit 1; }
 cp jprogram.wave jprogram_min.wave jprogram.names "$object_dir/"
 
 # A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime does
@@ -129,28 +155,84 @@ cp jprogram.wave jprogram_min.wave jprogram.names "$object_dir/"
 errors="$(echo "$generated" | grep -c -E '^Wave (missing class|unresolved|duplicate function):')"
 run_status=0
 status=0
+# Wave integration s1: a split program (more than 9000 kept functions, WaveProgramGenerator SPLIT_ABOVE): jprogram.wave is
+# the run program (main and what it reaches) and jpart_1..P.wave the check parts, which together hold every own and
+# generated function with bodies (the functions they call declared extern). Every part must pass wavec check.
+parts="$(echo "$generated" | grep -o -E '^Wave check parts: [0-9]+' | grep -o -E '[0-9]+$')"
+if [ "$errors" = "0" ] && [ -n "$parts" ]; then
+    found="$(ls jpart_*.wave 2>/dev/null | grep -c -E '^jpart_[0-9]+\.wave$')"
+    if [ "$found" != "$parts" ]; then
+        echo "Wave the generator announced $parts check parts but wrote $found"
+        errors=$((errors + 1))
+    fi
+    part=1
+    while [ "$errors" = "0" ] && [ "$part" -le "$parts" ]; do
+        java "$minifier" "jpart_$part.wave" "jpart_${part}_min.wave" "jpart_$part.names" > /dev/null || { echo "Wave minifier failed: check part $part"; errors=$((errors + 1)); break; }
+        timeout 3600 "$compiler" check "jpart_${part}_min.wave" < /dev/null > "wavec_part_$part.txt" 2>&1
+        part_status=$?
+        part_output="$(perl -pe 's/\x1b\[[0-9;]*m//g; s/\r//g' "wavec_part_$part.txt")"
+        part_diagnostics="$(echo "$part_output" | grep -c -E '^error')"
+        echo "Wave check part $part/$parts: exit $part_status, $part_diagnostics error diagnostics (wavec check)"
+        if [ "$part_status" != "0" ] || [ "$part_diagnostics" != "0" ]; then
+            echo "$part_output" | grep -A8 -E '^error' | head -60 | while IFS= read -r line; do
+                echo "$line"
+                number="$(echo "$line" | grep -o -E "^ *--> jpart_${part}_min\.wave:[0-9]+" | grep -o -E '[0-9]+$')"
+                [ -n "$number" ] && echo "  jpart_$part.wave line $number: $(head -n "$number" "jpart_$part.wave" | tail -1 | head -c 400)"
+            done
+            echo "$part_output" | grep -v -E '^[[:space:]]*$' | tail -5
+            echo "Wave build failed: check part $part exit $part_status"
+            errors=$((errors + 1))
+        fi
+        part=$((part + 1))
+    done
+fi
 if [ "$errors" = "0" ]; then
     # wavec build: the full check of the program (any error fails the project), then the build (a distinctive executable
     # name in the temporary tree) and a run: it sets up the runtime and runs the static initializers
     exe="allbinary_wave_${artifact}_clinits"
-    output="$(timeout 3600 "$compiler" "${compiler_flags[@]}" build jprogram_min.wave -o "$exe.exe" < /dev/null 2>&1 | sed 's/\x1b\[[0-9;]*m//g')"
-    status=${PIPESTATUS[0]}
+    # (Wave integration s1: the compiler's own exit status, not the one of a pipe stage; ANSI colors and CR dropped)
+    timeout 3600 "$compiler" "${compiler_flags[@]}" build jprogram_min.wave -o "$exe.exe" < /dev/null > wavec_output.txt 2>&1
+    status=$?
+    output="$(perl -pe 's/\x1b\[[0-9;]*m//g; s/\r//g' wavec_output.txt)"
     # An error names a jprogram_min.wave line: the same line of jprogram.wave is shown with it
     echo "$output" | grep -A8 -E '^error' | head -120 | while IFS= read -r line; do
         echo "$line"
-        number="$(echo "$line" | sed -n 's/^ *--> jprogram_min\.wave:\([0-9]*\):.*/\1/p')"
-        [ -n "$number" ] && echo "  jprogram.wave line $number: $(sed -n "${number}p" jprogram.wave | cut -c1-400)"
+        number="$(echo "$line" | grep -o -E '^ *--> jprogram_min\.wave:[0-9]+' | grep -o -E '[0-9]+$')"
+        [ -n "$number" ] && echo "  jprogram.wave line $number: $(head -n "$number" jprogram.wave | tail -1 | head -c 400)"
     done
     diagnostics="$(echo "$output" | grep -c -E '^error')"
     echo "Wave check: exit $status, $diagnostics error diagnostics (wavec build)"
     if [ "$status" != "0" ] || [ "$diagnostics" != "0" ] || [ ! -f "$exe.exe" ]; then
         errors=$((errors + 1))
+        echo "$output" | grep -v -E '^[[:space:]]*$' | tail -15
         echo "Wave build failed: exit $status"
     else
-        run="$(timeout 120 "./$exe.exe" < /dev/null 2>&1)"
+        run_timeout="${WAVE_RUN_TIMEOUT:-120}"
+        run_output="$(timeout "$run_timeout" "./$exe.exe" < /dev/null 2>&1)"
         run_status=$?
-        echo "$run" | tail -5
-        [ "$run_status" != "0" ] && echo "Wave run failed: exit $run_status"
+        run_output="$(echo "$run_output" | tr -d '\r')"
+        reports="$(echo "$run_output" | grep -E '^Wave static initializer .* left exception ')"
+        echo "$reports" | grep -v '^$'
+        report_count="$(echo "$reports" | grep -c -v '^$')"
+        last_line="$(echo "$run_output" | grep -v -E '^[[:space:]]*$' | tail -1)"
+        before_last="$(echo "$run_output" | grep -v -E '^[[:space:]]*$' | tail -2 | head -1)"
+        run_problem=""
+        if [ "$run_status" != "0" ]; then
+            run_problem="Wave run failed: exit $run_status$([ "$run_status" = "124" ] && echo " (timeout $run_timeout s)")"
+        elif [ -z "$to_run" ] || [ -z "$key_line" ]; then
+            run_problem="Wave generator printed no 'Wave static initializers to run: N' or key line"
+        elif [ "$last_line" != "Wave static initializers run: $to_run ($report_count left an exception)" ]; then
+            run_problem="Wave the last run line is not 'Wave static initializers run: $to_run ($report_count left an exception)'"
+        elif [ "$before_last" != "$key_line" ]; then
+            run_problem="Wave the line before the count line is not this build's key line"
+        fi
+        if [ -n "$run_problem" ]; then
+            echo "$run_output" | grep -v -E '^Wave static initializer .* left exception |^Wave static initializers key: ' | tail -20
+            echo "$run_problem"
+            run_status=1
+        else
+            echo "$last_line"
+        fi
     fi
 fi
 if [ "$errors" = "0" ] && [ "$run_status" = "0" ]; then

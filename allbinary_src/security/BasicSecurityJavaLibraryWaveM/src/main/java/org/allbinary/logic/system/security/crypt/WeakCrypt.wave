@@ -1,19 +1,18 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.system.security.crypt
+
 // jclass WeakCrypt extends Object
 // jfield WeakCrypt tsUtil abCrypt
 static WeakCrypt__sinit: i64 = 0;
@@ -42,7 +41,7 @@ fun WeakCrypt__sset_KEYMAX(v: i64) -> i64 {
     return 0;
 }
 fun WeakCrypt__clinit() -> i64 {
-    if ((WeakCrypt__sinit != 0)) {
+    if (WeakCrypt__sinit != 0) {
         return 0;
     }
     WeakCrypt__sinit = 1;
@@ -54,11 +53,11 @@ fun WeakCrypt__clinit() -> i64 {
 }
 fun WeakCrypt__initFields(this: i64) -> i64 {
     WeakCrypt__uset_tsUtil(this, TsUtil__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     WeakCrypt__uset_abCrypt(this, AbCrypt__new_1(jgetf_DES(KeySpecFactory__s_getInstance_0())));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return 0;
@@ -67,31 +66,31 @@ fun WeakCrypt__initFields(this: i64) -> i64 {
 fun WeakCrypt__init_1(this: i64, p_key: i64) -> i64 {
     var l_key: i64 = p_key;
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     WeakCrypt__initFields(this);
-    while (true) {
-        jm_init_1__hU(WeakCrypt__uget_abCrypt(this), jr_aget(WeakCrypt__sget_keys(), l_key));
-        if ((jexc != 0)) {
+        while (true) {
+            jm_init_1__hU(WeakCrypt__uget_abCrypt(this), jr_aget(WeakCrypt__sget_keys(), l_key));
+            if (jexc != 0) {
+    break;
+    }
             break;
         }
-        break;
+        if (jexc != 0 && (jr_catch(jcid_Exception))) {
+            var l_e: i64 = jexc;
+            jexc = 0;
+            var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+            if (jexc != 0) {
+    return 0;
     }
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
-        var l_e: i64 = jexc;
-        jexc = 0;
-        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
-        if ((jexc != 0)) {
-            return 0;
-        }
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jr_literal(&jls_c051770c7f29, ("SuperCrypt(key)" as ptr<u8>), 15), l_e);
-        if ((jexc != 0)) {
-            return 0;
-        }
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jr_literal(&jls_c051770c7f29, ("SuperCrypt(key)" as ptr<u8>), 15), l_e);
+            if (jexc != 0) {
+    return 0;
     }
-    if ((jexc != 0)) {
-        return 0;
+        }
+        if (jexc != 0) {
+    return 0;
     }
     return 0;
     return 0;
@@ -100,7 +99,7 @@ fun WeakCrypt__new_1(p_key: i64) -> i64 {
     WeakCrypt__clinit();
     var this: i64 = jnew(jcid_WeakCrypt, jsize_WeakCrypt);
     WeakCrypt__init_1(this, p_key);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return this;
@@ -108,50 +107,50 @@ fun WeakCrypt__new_1(p_key: i64) -> i64 {
 }
 fun WeakCrypt__m_encrypt_1__pS(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
-    while (true) {
-        var l_crypted: i64 = jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value));
-        if ((jexc != 0)) {
+        while (true) {
+            var l_crypted: i64 = jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value));
+            if (jexc != 0) {
+    break;
+    }
+            return DatabaseEncoder__s_encode_1__hA(l_crypted);
             break;
         }
-        return DatabaseEncoder__s_encode_1__hA(l_crypted);
-        break;
+        if (jexc != 0 && (jr_catch(jcid_Exception))) {
+            var l_e: i64 = jexc;
+            jexc = 0;
+            PreLogUtil__s_putOE_4__hSOSU(jr_literal(&jls_ac244f50093c, ("Encrypt Failed" as ptr<u8>), 14), this, jr_literal(&jls_6160ee36b977, ("encrypt" as ptr<u8>), 7), l_e);
+            if (jexc != 0) {
+    return 0;
     }
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
-        var l_e: i64 = jexc;
-        jexc = 0;
-        PreLogUtil__s_putOE_4__hSOSU(jr_literal(&jls_ac244f50093c, ("Encrypt Failed" as ptr<u8>), 14), this, jr_literal(&jls_6160ee36b977, ("encrypt" as ptr<u8>), 7), l_e);
-        if ((jexc != 0)) {
-            return 0;
+            return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         }
-        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
-    }
-    if ((jexc != 0)) {
-        return 0;
+        if (jexc != 0) {
+    return 0;
     }
     return 0;
     return 0;
 }
 fun WeakCrypt__m_decrypt_1__pS(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
-    while (true) {
-        var l_decrypted: i64 = jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value));
-        if ((jexc != 0)) {
+        while (true) {
+            var l_decrypted: i64 = jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value));
+            if (jexc != 0) {
+    break;
+    }
+            return jr_newString1(l_decrypted);
             break;
         }
-        return jr_newString1(l_decrypted);
-        break;
+        if (jexc != 0 && (jr_catch(jcid_Exception))) {
+            var l_e: i64 = jexc;
+            jexc = 0;
+            PreLogUtil__s_putOE_4__hSOSU(jr_literal(&jls_def03e8083ca, ("decrypt Failed" as ptr<u8>), 14), this, jr_literal(&jls_5094a8cf4ae7, ("decrypt" as ptr<u8>), 7), l_e);
+            if (jexc != 0) {
+    return 0;
     }
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
-        var l_e: i64 = jexc;
-        jexc = 0;
-        PreLogUtil__s_putOE_4__hSOSU(jr_literal(&jls_def03e8083ca, ("decrypt Failed" as ptr<u8>), 14), this, jr_literal(&jls_5094a8cf4ae7, ("decrypt" as ptr<u8>), 7), l_e);
-        if ((jexc != 0)) {
-            return 0;
+            return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         }
-        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
-    }
-    if ((jexc != 0)) {
-        return 0;
+        if (jexc != 0) {
+    return 0;
     }
     return 0;
     return 0;
