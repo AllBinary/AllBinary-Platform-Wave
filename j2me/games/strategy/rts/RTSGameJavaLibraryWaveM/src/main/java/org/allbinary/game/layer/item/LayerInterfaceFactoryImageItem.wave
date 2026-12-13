@@ -1,24 +1,23 @@
-//
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2003 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
 // 
+// AllBinary Open License Version 1 
+// Copyright (c) 2003 AllBinary 
+//  
+// By agreeing to this license you and any business entity you represent are 
+// legally bound to the AllBinary Open License Version 1 legal agreement. 
+//  
+// You may obtain the AllBinary Open License Version 1 legal agreement from 
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+//  
+// Created By: Travis Berthelot 
+//   
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.item
+
 // jclass LayerInterfaceFactoryImageItem extends ABCustomImageItem
 // jfield LayerInterfaceFactoryImageItem animationArray layerInterfaceFactoryInterface
 static LayerInterfaceFactoryImageItem__sinit: i64 = 0;
 fun LayerInterfaceFactoryImageItem__clinit() -> i64 {
-    if ((LayerInterfaceFactoryImageItem__sinit != 0)) {
+    if (LayerInterfaceFactoryImageItem__sinit != 0) {
         return 0;
     }
     LayerInterfaceFactoryImageItem__sinit = 1;
@@ -38,13 +37,13 @@ fun LayerInterfaceFactoryImageItem__init_7(this: i64, p_label: i64, p_img: i64, 
     var l_basicColor: i64 = p_basicColor;
     var l_animationArray: i64 = p_animationArray;
     var l_layerInterfaceFactoryInterface: i64 = p_layerInterfaceFactoryInterface;
-    ABCustomImageItem__init_6(this, l_label, l_img, l_layout, l_altText, l_basicColor, 0);
-    if ((jexc != 0)) {
-        return 0;
+        ABCustomImageItem__init_6(this, l_label, l_img, l_layout, l_altText, l_basicColor, 0);
+        if (jexc != 0) {
+    return 0;
     }
-    LayerInterfaceFactoryImageItem__initFields(this);
-    LayerInterfaceFactoryImageItem__uset_animationArray(this, l_animationArray);
-    LayerInterfaceFactoryImageItem__uset_layerInterfaceFactoryInterface(this, l_layerInterfaceFactoryInterface);
+        LayerInterfaceFactoryImageItem__initFields(this);
+        LayerInterfaceFactoryImageItem__uset_animationArray(this, l_animationArray);
+        LayerInterfaceFactoryImageItem__uset_layerInterfaceFactoryInterface(this, l_layerInterfaceFactoryInterface);
     return 0;
     return 0;
 }
@@ -52,14 +51,14 @@ fun LayerInterfaceFactoryImageItem__new_7(p_label: i64, p_img: i64, p_layout: i6
     LayerInterfaceFactoryImageItem__clinit();
     var this: i64 = jnew(jcid_LayerInterfaceFactoryImageItem, jsize_LayerInterfaceFactoryImageItem);
     LayerInterfaceFactoryImageItem__init_7(this, p_label, p_img, p_layout, p_altText, p_basicColor, p_animationArray, p_layerInterfaceFactoryInterface);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return this;
     return 0;
 }
 fun LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0(this: i64) -> i64 {
-    return LayerInterfaceFactoryImageItem__uget_layerInterfaceFactoryInterface(this);
+        return LayerInterfaceFactoryImageItem__uget_layerInterfaceFactoryInterface(this);
     return 0;
     return 0;
 }
@@ -67,26 +66,26 @@ fun LayerInterfaceFactoryImageItem__m_paintXY_3__pOII(this: i64, p_graphics: i64
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-    ABCustomImageItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y);
-    if ((jexc != 0)) {
-        return 0;
+        ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
+        if (jexc != 0) {
+    return 0;
     }
-    if (true) {
-        var l_index: i64 = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this));
-        var jfirst_N75991: bool = true;
-        while (true) {
-            jfirst_N75991 = false;
-            if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
-                break;
-            }
-            jm_paintXY_3__hOII(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y);
-            if ((jexc != 0)) {
-                break;
+        if (true) {
+            var l_index: i64 = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this));
+            var jfirst_N76026: bool = true;
+            while (true) {
+                jfirst_N76026 = false;
+                if (!jt(jb(jr_predec(&l_index) >= 0))) {
+                    break;
+                }
+            jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y);
+            if (jexc != 0) {
+    break;
+    }
             }
         }
-    }
-    if ((jexc != 0)) {
-        return 0;
+        if (jexc != 0) {
+    return 0;
     }
     return 0;
     return 0;

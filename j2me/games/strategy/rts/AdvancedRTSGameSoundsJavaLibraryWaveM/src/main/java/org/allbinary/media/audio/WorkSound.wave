@@ -1,18 +1,17 @@
-//
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2002 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot  
 // 
+// AllBinary Open License Version 1 
+// Copyright (c) 2002 AllBinary 
+//  
+// By agreeing to this license you and any business entity you represent are 
+// legally bound to the AllBinary Open License Version 1 legal agreement. 
+//  
+// You may obtain the AllBinary Open License Version 1 legal agreement from 
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+//  
+// Created By: Travis Berthelot  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.audio
+
 // jclass WorkSound extends CompositeSound
 static WorkSound__sinit: i64 = 0;
 static WorkSound__sv_soundInterface: i64 = 0;
@@ -28,7 +27,7 @@ fun WorkSound__sset_soundInterface(v: i64) -> i64 {
     return 0;
 }
 fun WorkSound__clinit() -> i64 {
-    if ((WorkSound__sinit != 0)) {
+    if (WorkSound__sinit != 0) {
         return 0;
     }
     WorkSound__sinit = 1;
@@ -42,11 +41,11 @@ fun WorkSound__initFields(this: i64) -> i64 {
     return 0;
 }
 fun WorkSound__init_0(this: i64) -> i64 {
-    CompositeSound__init_1(this, jr_literal(&jls_5e88e1dbc201, ("resource:/wav/work.wav" as ptr<u8>), 22));
-    if ((jexc != 0)) {
-        return 0;
+        CompositeSound__init_1(this, jr_literal(&jls_5e88e1dbc201, ("resource:/wav/work.wav" as ptr<u8>), 22));
+        if (jexc != 0) {
+    return 0;
     }
-    WorkSound__initFields(this);
+        WorkSound__initFields(this);
     return 0;
     return 0;
 }
@@ -54,7 +53,7 @@ fun WorkSound__new_0() -> i64 {
     WorkSound__clinit();
     var this: i64 = jnew(jcid_WorkSound, jsize_WorkSound);
     WorkSound__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         return 0;
     }
     return this;
@@ -62,7 +61,7 @@ fun WorkSound__new_0() -> i64 {
 }
 fun WorkSound__s_getInstance_0() -> i64 {
     WorkSound__clinit();
-    return WorkSound__sget_soundInterface();
+        return WorkSound__sget_soundInterface();
     return 0;
     return 0;
 }
