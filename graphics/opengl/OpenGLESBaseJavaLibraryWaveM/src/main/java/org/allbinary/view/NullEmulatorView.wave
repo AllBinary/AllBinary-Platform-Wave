@@ -59,17 +59,17 @@ fun NullEmulatorView__new_0() -> i64 {
     return this;
     return 0;
 }
-fun NullEmulatorView__m_setMidlet_1__pO(this: i64, p_midlet: i64) -> i64 {
+fun NullEmulatorView__m_setMidlet_1__pO__xMIDlet(this: i64, p_midlet: i64) -> i64 {
     var l_midlet: i64 = p_midlet;
     return 0;
     return 0;
 }
-fun NullEmulatorView__m_onEmulatorInitComplete_1__pO(this: i64, p_midletActivity: i64) -> i64 {
+fun NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny(this: i64, p_midletActivity: i64) -> i64 {
     var l_midletActivity: i64 = p_midletActivity;
     return 0;
     return 0;
 }
-fun NullEmulatorView__m_onSetDisplayable_1__pO(this: i64, p_displayable: i64) -> i64 {
+fun NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable(this: i64, p_displayable: i64) -> i64 {
     var l_displayable: i64 = p_displayable;
     return 0;
     return 0;

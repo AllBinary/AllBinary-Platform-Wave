@@ -111,7 +111,7 @@ fun IndexedAnimation__m_isLastFrame_0(this: i64) -> i64 {
     return 0;
     return 0;
 }
-fun IndexedAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) -> i64 {
+fun IndexedAnimation__m_setSequence_1__pA__xintA(this: i64, p_sequence: i64) -> i64 {
     var l_sequence: i64 = p_sequence;
     return 0;
     return 0;
@@ -121,7 +121,7 @@ fun IndexedAnimation__m_getSequence_0(this: i64) -> i64 {
     return 0;
     return 0;
 }
-fun IndexedAnimation__m_setState_1__pO(this: i64, p_indexedAnimation: i64) -> i64 {
+fun IndexedAnimation__m_setState_1__pO__xIndexedAnimation(this: i64, p_indexedAnimation: i64) -> i64 {
     var l_indexedAnimation: i64 = p_indexedAnimation;
         jm_setFrame_1__hI(this, jm_getFrame_0(l_indexedAnimation));
         if (jexc != 0) {

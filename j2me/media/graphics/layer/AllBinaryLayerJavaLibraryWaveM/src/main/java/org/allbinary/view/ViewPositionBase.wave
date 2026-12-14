@@ -78,7 +78,7 @@ fun ViewPositionBase__m_getZ2_0(this: i64) -> i64 {
     return 0;
     return 0;
 }
-fun ViewPositionBase__m_setAllbinaryLayer_1__pO(this: i64, p_allbinaryLayer: i64) -> i64 {
+fun ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny(this: i64, p_allbinaryLayer: i64) -> i64 {
     var l_allbinaryLayer: i64 = p_allbinaryLayer;
     return 0;
     return 0;

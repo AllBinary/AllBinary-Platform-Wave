@@ -118,12 +118,12 @@ fun ThreadPool__m_init_0(this: i64) -> i64 {
             var l_pooledThread: i64 = 0;
             if (true) {
                 var l_i: i64 = 0;
-                var jfirst_N70721: bool = true;
+                var jfirst_N68003: bool = true;
                 while (true) {
-                    if (!jfirst_N70721) {
+                    if (!jfirst_N68003) {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N70721 = false;
+                    jfirst_N68003 = false;
                     if (!jt(jb(l_i < ThreadPool__uget_numThreads(this)))) {
                         break;
                     }
@@ -156,7 +156,7 @@ fun ThreadPool__m_runAPriorityTask_0(this: i64) -> i64 {
     return 0;
     return 0;
 }
-fun ThreadPool__m_runTaskWithPriority_1__pO(this: i64, p_task: i64) -> i64 {
+fun ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this: i64, p_task: i64) -> i64 {
     var l_task: i64 = p_task;
         if (true) {
             if (jt(jnot(ThreadPool__uget_isAlive(this)))) {
@@ -174,12 +174,12 @@ fun ThreadPool__m_runTaskWithPriority_1__pO(this: i64, p_task: i64) -> i64 {
                 var l_lowerPriorityRunnable: i64 = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this));
                 if (true) {
                     var l_index: i64 = 0;
-                    var jfirst_N71167: bool = true;
+                    var jfirst_N68449: bool = true;
                     while (true) {
-                        if (!jfirst_N71167) {
+                        if (!jfirst_N68449) {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N71167 = false;
+                        jfirst_N68449 = false;
                         if (!jt(jb(l_index < l_size))) {
                             break;
                         }
@@ -220,7 +220,7 @@ fun ThreadPool__m_runTaskWithPriority_1__pO(this: i64, p_task: i64) -> i64 {
     return 0;
     return 0;
 }
-fun ThreadPool__m_runTask_1__pO(this: i64, p_task: i64) -> i64 {
+fun ThreadPool__m_runTask_1__pO__xRunnable(this: i64, p_task: i64) -> i64 {
     var l_task: i64 = p_task;
         if (true) {
             if (jt(jnot(ThreadPool__uget_isAlive(this)))) {
@@ -335,12 +335,12 @@ fun ThreadPool__m_threadStopped_0(this: i64) -> i64 {
     return 0;
     return 0;
 }
-fun ThreadPool__m_startTask_1__pO(this: i64, p_task: i64) -> i64 {
+fun ThreadPool__m_startTask_1__pO__xRunnable(this: i64, p_task: i64) -> i64 {
     var l_task: i64 = p_task;
     return 0;
     return 0;
 }
-fun ThreadPool__m_completedTask_1__pO(this: i64, p_task: i64) -> i64 {
+fun ThreadPool__m_completedTask_1__pO__xRunnable(this: i64, p_task: i64) -> i64 {
     var l_task: i64 = p_task;
     return 0;
     return 0;

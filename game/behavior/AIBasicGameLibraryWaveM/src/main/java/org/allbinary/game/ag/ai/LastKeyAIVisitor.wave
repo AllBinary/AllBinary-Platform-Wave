@@ -56,7 +56,7 @@ fun LastKeyAIVisitor__new_0() -> i64 {
     return this;
     return 0;
 }
-fun LastKeyAIVisitor__m_visit_1__pO(this: i64, p_anyType: i64) -> i64 {
+fun LastKeyAIVisitor__m_visit_1__pO__xAny(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
         while (true) {
             var l_basicAI: i64 = l_anyType;

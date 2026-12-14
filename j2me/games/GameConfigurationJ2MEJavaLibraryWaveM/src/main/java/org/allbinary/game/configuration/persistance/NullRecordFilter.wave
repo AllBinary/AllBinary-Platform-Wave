@@ -59,7 +59,7 @@ fun NullRecordFilter__new_0() -> i64 {
     return this;
     return 0;
 }
-fun NullRecordFilter__m_matches_1__pA(this: i64, p_candidate: i64) -> i64 {
+fun NullRecordFilter__m_matches_1__pA__xbyteA(this: i64, p_candidate: i64) -> i64 {
     var l_candidate: i64 = p_candidate;
         return 1;
     return 0;

@@ -43,7 +43,7 @@ fun OpenGLProcessor__new_0() -> i64 {
     return this;
     return 0;
 }
-fun OpenGLProcessor__m_process_1__pO(this: i64, p_gl: i64) -> i64 {
+fun OpenGLProcessor__m_process_1__pO__xGL10(this: i64, p_gl: i64) -> i64 {
     var l_gl: i64 = p_gl;
     return 0;
     return 0;

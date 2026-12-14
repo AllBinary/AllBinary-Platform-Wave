@@ -75,7 +75,7 @@ fun ImageRotationUtil__new_0() -> i64 {
     return this;
     return 0;
 }
-fun ImageRotationUtil__m_rotateImage_3__pOOI(this: i64, p_originalImage: i64, p_image: i64, p_totalAngle: i64) -> i64 {
+fun ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(this: i64, p_originalImage: i64, p_image: i64, p_totalAngle: i64) -> i64 {
     var l_originalImage: i64 = p_originalImage;
     var l_image: i64 = p_image;
     var l_totalAngle: i64 = p_totalAngle;
@@ -111,7 +111,7 @@ fun ImageRotationUtil__m_rotateImage_3__pOOI(this: i64, p_originalImage: i64, p_
             if (jexc != 0) {
     return 0;
     }
-            jm_rotateImage_4__hOOOI__xImage_Image_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle);
+            jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle);
             if (jexc != 0) {
     return 0;
     }
@@ -124,7 +124,7 @@ fun ImageRotationUtil__m_rotateImage_3__pOOI(this: i64, p_originalImage: i64, p_
     return 0;
     return 0;
 }
-fun ImageRotationUtil__m_createRotatedImage_2__pOI(this: i64, p_originalImage: i64, p_rotationInDegrees: i64) -> i64 {
+fun ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this: i64, p_originalImage: i64, p_rotationInDegrees: i64) -> i64 {
     var l_originalImage: i64 = p_originalImage;
     var l_rotationInDegrees: i64 = p_rotationInDegrees;
         return l_originalImage;

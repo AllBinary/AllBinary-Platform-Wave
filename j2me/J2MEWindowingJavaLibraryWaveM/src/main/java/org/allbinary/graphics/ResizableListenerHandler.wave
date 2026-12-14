@@ -65,7 +65,7 @@ fun ResizableListenerHandler__s_getInstance_0() -> i64 {
     return 0;
     return 0;
 }
-fun ResizableListenerHandler__m_setListener_1__pO(this: i64, p_resizableListenerInterface: i64) -> i64 {
+fun ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface(this: i64, p_resizableListenerInterface: i64) -> i64 {
     var l_resizableListenerInterface: i64 = p_resizableListenerInterface;
     return 0;
     return 0;

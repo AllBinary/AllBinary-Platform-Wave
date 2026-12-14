@@ -55,12 +55,12 @@ fun PrimitiveArrayToString__s_toString_1__pA(p_floats: i64) -> i64 {
     }
         if (true) {
             var l_index: i64 = 0;
-            var jfirst_N66068: bool = true;
+            var jfirst_N65787: bool = true;
             while (true) {
-                if (!jfirst_N66068) {
+                if (!jfirst_N65787) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66068 = false;
+                jfirst_N65787 = false;
                 if (!jt(jb(l_index < jr_alen(l_floats)))) {
                     break;
                 }

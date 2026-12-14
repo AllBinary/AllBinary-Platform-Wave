@@ -68,7 +68,7 @@ fun ColorCompositeSpriteIndexedAnimationFactory__m_getInstance_1__pI(this: i64, 
     return 0;
     return 0;
 }
-fun ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this: i64, p_animationInterface: i64) -> i64 {
+fun ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this: i64, p_animationInterface: i64) -> i64 {
     var l_animationInterface: i64 = p_animationInterface;
         return jm_getInstance_1__hI(this, 0);
     return 0;

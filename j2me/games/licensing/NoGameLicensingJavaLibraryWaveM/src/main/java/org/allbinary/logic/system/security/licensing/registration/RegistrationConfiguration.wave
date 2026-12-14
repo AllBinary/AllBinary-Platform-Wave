@@ -84,7 +84,7 @@ fun RegistrationConfiguration__m_write_0(this: i64) -> i64 {
     return 0;
 }
 fun RegistrationConfiguration__m_toString_0(this: i64) -> i64 {
-        return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_aea1309da426, ("Registration Code: " as ptr<u8>), 19)), jr_strOf(jm_getRegistrationCode_0(this))));
+        return jm_toString_0(jm_append_1__hO(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_aea1309da426, ("Registration Code: " as ptr<u8>), 19)), jm_getRegistrationCode_0(this)));
     return 0;
     return 0;
 }

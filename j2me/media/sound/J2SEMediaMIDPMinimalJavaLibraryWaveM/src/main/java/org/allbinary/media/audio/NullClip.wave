@@ -59,7 +59,7 @@ fun NullClip__new_0() -> i64 {
     return this;
     return 0;
 }
-fun NullClip__m_open_4__pOAII(this: i64, p_format: i64, p_data: i64, p_offset: i64, p_bufferSize: i64) -> i64 {
+fun NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(this: i64, p_format: i64, p_data: i64, p_offset: i64, p_bufferSize: i64) -> i64 {
     var l_format: i64 = p_format;
     var l_data: i64 = p_data;
     var l_offset: i64 = p_offset;
@@ -67,7 +67,7 @@ fun NullClip__m_open_4__pOAII(this: i64, p_format: i64, p_data: i64, p_offset: i
     return 0;
     return 0;
 }
-fun NullClip__m_open_1__pO(this: i64, p_stream: i64) -> i64 {
+fun NullClip__m_open_1__pO__xAudioInputStream(this: i64, p_stream: i64) -> i64 {
     var l_stream: i64 = p_stream;
     return 0;
     return 0;
@@ -165,7 +165,7 @@ fun NullClip__m_getLevel_0(this: i64) -> i64 {
     return 0;
 }
 fun NullClip__m_getLineInfo_0(this: i64) -> i64 {
-        return Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT());
+        return Info__new_2(jr_classObject(jclass(this)), NullAudioFormat__sget_NULL_AUDIO_FORMAT());
     return 0;
     return 0;
 }
@@ -187,24 +187,24 @@ fun NullClip__m_getControls_0(this: i64) -> i64 {
     return 0;
     return 0;
 }
-fun NullClip__m_isControlSupported_1__pO(this: i64, p_control: i64) -> i64 {
+fun NullClip__m_isControlSupported_1__pO__xType(this: i64, p_control: i64) -> i64 {
     var l_control: i64 = p_control;
         return 0;
     return 0;
     return 0;
 }
-fun NullClip__m_getControl_1__pO(this: i64, p_control: i64) -> i64 {
+fun NullClip__m_getControl_1__pO__xType(this: i64, p_control: i64) -> i64 {
     var l_control: i64 = p_control;
         return NullClip__sget_NULL_CONTROL();
     return 0;
     return 0;
 }
-fun NullClip__m_addLineListener_1__pO(this: i64, p_listener: i64) -> i64 {
+fun NullClip__m_addLineListener_1__pO__xLineListener(this: i64, p_listener: i64) -> i64 {
     var l_listener: i64 = p_listener;
     return 0;
     return 0;
 }
-fun NullClip__m_removeLineListener_1__pO(this: i64, p_listener: i64) -> i64 {
+fun NullClip__m_removeLineListener_1__pO__xLineListener(this: i64, p_listener: i64) -> i64 {
     var l_listener: i64 = p_listener;
     return 0;
     return 0;

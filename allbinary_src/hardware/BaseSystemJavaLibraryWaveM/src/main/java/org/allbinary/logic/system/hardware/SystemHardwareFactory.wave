@@ -79,7 +79,7 @@ fun SystemHardwareFactory__new_0() -> i64 {
     return this;
     return 0;
 }
-fun SystemHardwareFactory__m_getInstance_1__pO(this: i64, p_operatingSystemInterface: i64) -> i64 {
+fun SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem(this: i64, p_operatingSystemInterface: i64) -> i64 {
     var l_operatingSystemInterface: i64 = p_operatingSystemInterface;
         while (true) {
             if (jt(jb(SystemHardwareFactory__uget_hardwareInterface(this) == NoHardware__s_getInstance_0()))) {

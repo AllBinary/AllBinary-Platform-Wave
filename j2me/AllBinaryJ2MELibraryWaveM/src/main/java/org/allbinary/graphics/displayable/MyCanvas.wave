@@ -130,13 +130,13 @@ fun MyCanvas__m_getCommandStack_0(this: i64) -> i64 {
     return 0;
     return 0;
 }
-fun MyCanvas__m_isCommand_1__pO(this: i64, p_command: i64) -> i64 {
+fun MyCanvas__m_isCommand_1__pO__xCommand(this: i64, p_command: i64) -> i64 {
     var l_command: i64 = p_command;
         return jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command);
     return 0;
     return 0;
 }
-fun MyCanvas__m_addCommand_1__pO(this: i64, p_command: i64) -> i64 {
+fun MyCanvas__m_addCommand_1__pO__xCommand(this: i64, p_command: i64) -> i64 {
     var l_command: i64 = p_command;
         if (jt(jnot(jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)))) {
             jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command);
@@ -151,7 +151,7 @@ fun MyCanvas__m_addCommand_1__pO(this: i64, p_command: i64) -> i64 {
     return 0;
     return 0;
 }
-fun MyCanvas__m_removeCommand_1__pO(this: i64, p_command: i64) -> i64 {
+fun MyCanvas__m_removeCommand_1__pO__xCommand(this: i64, p_command: i64) -> i64 {
     var l_command: i64 = p_command;
         jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command);
         if (jexc != 0) {
@@ -171,12 +171,12 @@ fun MyCanvas__m_removeAllCommands_0(this: i64) -> i64 {
     }
         if (true) {
             var l_index: i64 = 0;
-            var jfirst_N80708: bool = true;
+            var jfirst_N84213: bool = true;
             while (true) {
-                if (!jfirst_N80708) {
+                if (!jfirst_N84213) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N80708 = false;
+                jfirst_N84213 = false;
                 if (!jt(jb(l_index < l_size))) {
                     break;
                 }
@@ -192,7 +192,7 @@ fun MyCanvas__m_removeAllCommands_0(this: i64) -> i64 {
     return 0;
     return 0;
 }
-fun MyCanvas__m_setCommandListener_1__pO(this: i64, p_l: i64) -> i64 {
+fun MyCanvas__m_setCommandListener_1__pO__xCommandListener(this: i64, p_l: i64) -> i64 {
     var l_l: i64 = p_l;
         Canvas__m_setCommandListener_1__hO__xCommandListener(this, l_l);
         if (jexc != 0) {
@@ -268,17 +268,17 @@ fun MyCanvas__m_process_0(this: i64) -> i64 {
     return 0;
     return 0;
 }
-fun MyCanvas__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+fun MyCanvas__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
     return 0;
 }
-fun MyCanvas__m_draw_1__pO(this: i64, p_graphics: i64) -> i64 {
+fun MyCanvas__m_draw_1__pO__xGraphics(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
     return 0;
 }
-fun MyCanvas__m_hasChild_1__pO(this: i64, p_displayable: i64) -> i64 {
+fun MyCanvas__m_hasChild_1__pO__xMyCanvas(this: i64, p_displayable: i64) -> i64 {
     var l_displayable: i64 = p_displayable;
         return jm_contains_1__hS(MyCanvas__uget_childNameList(this), jgetf_name(l_displayable));
     return 0;
@@ -346,7 +346,7 @@ fun MyCanvas__m_pointerReleased_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
     return 0;
     return 0;
 }
-fun MyCanvas__m_nextSong_3__pOII(this: i64, p_nextSongSound: i64, p_leftVolume: i64, p_rightVolume: i64) -> i64 {
+fun MyCanvas__m_nextSong_3__pOII__xSound_int_int(this: i64, p_nextSongSound: i64, p_leftVolume: i64, p_rightVolume: i64) -> i64 {
     var l_nextSongSound: i64 = p_nextSongSound;
     var l_leftVolume: i64 = p_leftVolume;
     var l_rightVolume: i64 = p_rightVolume;

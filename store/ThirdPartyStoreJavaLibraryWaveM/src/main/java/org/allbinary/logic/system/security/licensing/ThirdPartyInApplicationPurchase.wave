@@ -46,13 +46,13 @@ fun ThirdPartyInApplicationPurchase__new_0() -> i64 {
     return this;
     return 0;
 }
-fun ThirdPartyInApplicationPurchase__m_isPurchased_1__pO(this: i64, p_lockableFeature: i64) -> i64 {
+fun ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature(this: i64, p_lockableFeature: i64) -> i64 {
     var l_lockableFeature: i64 = p_lockableFeature;
         return 0;
     return 0;
     return 0;
 }
-fun ThirdPartyInApplicationPurchase__m_onCreate_2__pOO(this: i64, p_anyType: i64, p_stateObject: i64) -> i64 {
+fun ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any(this: i64, p_anyType: i64, p_stateObject: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
     var l_stateObject: i64 = p_stateObject;
     return 0;
@@ -66,14 +66,14 @@ fun ThirdPartyInApplicationPurchase__m_onStart_0(this: i64) -> i64 {
     return 0;
     return 0;
 }
-fun ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO(this: i64, p_requestCode: i64, p_resultCode: i64, p_dataObject: i64) -> i64 {
+fun ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any(this: i64, p_requestCode: i64, p_resultCode: i64, p_dataObject: i64) -> i64 {
     var l_requestCode: i64 = p_requestCode;
     var l_resultCode: i64 = p_resultCode;
     var l_dataObject: i64 = p_dataObject;
     return 0;
     return 0;
 }
-fun ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO(this: i64, p_anyType: i64) -> i64 {
+fun ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
     return 0;
     return 0;
@@ -82,7 +82,7 @@ fun ThirdPartyInApplicationPurchase__m_onStop_0(this: i64) -> i64 {
     return 0;
     return 0;
 }
-fun ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO(this: i64, p_lockableFeature: i64) -> i64 {
+fun ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature(this: i64, p_lockableFeature: i64) -> i64 {
     var l_lockableFeature: i64 = p_lockableFeature;
     return 0;
     return 0;
@@ -91,7 +91,7 @@ fun ThirdPartyInApplicationPurchase__m_requestReceipts_0(this: i64) -> i64 {
     return 0;
     return 0;
 }
-fun ThirdPartyInApplicationPurchase__m_add_1__pO(this: i64, p_lockableFeature: i64) -> i64 {
+fun ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature(this: i64, p_lockableFeature: i64) -> i64 {
     var l_lockableFeature: i64 = p_lockableFeature;
     return 0;
     return 0;

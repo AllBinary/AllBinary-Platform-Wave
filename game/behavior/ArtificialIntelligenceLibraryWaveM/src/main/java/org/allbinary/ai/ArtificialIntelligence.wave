@@ -79,7 +79,7 @@ fun ArtificialIntelligence__new_0() -> i64 {
     return this;
     return 0;
 }
-fun ArtificialIntelligence__m_processAI_1__pO(this: i64, p_layerManager: i64) -> i64 {
+fun ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager(this: i64, p_layerManager: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     return 0;
     return 0;

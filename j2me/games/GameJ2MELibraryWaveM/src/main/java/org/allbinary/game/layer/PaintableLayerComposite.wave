@@ -50,13 +50,13 @@ fun PaintableLayerComposite__new_1(p_paintableArray: i64) -> i64 {
     return this;
     return 0;
 }
-fun PaintableLayerComposite__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+fun PaintableLayerComposite__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         if (true) {
             var l_index: i64 = jr_alen(PaintableLayerComposite__uget_paintableArray(this));
-            var jfirst_N67620: bool = true;
+            var jfirst_N66746: bool = true;
             while (true) {
-                jfirst_N67620 = false;
+                jfirst_N66746 = false;
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break;
                 }
@@ -72,14 +72,14 @@ fun PaintableLayerComposite__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     return 0;
     return 0;
 }
-fun PaintableLayerComposite__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> i64 {
+fun PaintableLayerComposite__m_paintThreed_1__pO__xGraphics(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         var l_paintableInterface: i64 = 0;
         if (true) {
             var l_index: i64 = jr_alen(PaintableLayerComposite__uget_paintableArray(this));
-            var jfirst_N67830: bool = true;
+            var jfirst_N66956: bool = true;
             while (true) {
-                jfirst_N67830 = false;
+                jfirst_N66956 = false;
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break;
                 }

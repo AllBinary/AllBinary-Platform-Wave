@@ -63,7 +63,7 @@ fun AboutPaintableFactory__init_0(this: i64) -> i64 {
     return 0;
     }
         var l_DEVELOPERS: i64 = jr_aput(jr_aput(jr_newArray(2), 0, jr_literal(&jls_e198ac0e4c45, ("Developed By:" as ptr<u8>), 13)), 1, jr_literal(&jls_58b83318cb58, ("Travis Berthelot" as ptr<u8>), 16));
-        AboutPaintableFactory__uset_paintableArray(this, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA(l_INFO, l_DEVELOPERS)));
+        AboutPaintableFactory__uset_paintableArray(this, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA__xStringA_StringA(l_INFO, l_DEVELOPERS)));
         if (jexc != 0) {
     return 0;
     }

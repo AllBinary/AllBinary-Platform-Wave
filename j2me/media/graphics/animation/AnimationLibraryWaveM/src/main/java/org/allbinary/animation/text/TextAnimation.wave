@@ -82,7 +82,7 @@ fun TextAnimation__new_2(p_text: i64, p_animationBehavior: i64) -> i64 {
     return this;
     return 0;
 }
-fun TextAnimation__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+fun TextAnimation__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if (jexc != 0) {
@@ -93,13 +93,13 @@ fun TextAnimation__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 
     return 0;
     }
         var l_adjustedFontHeight: i64 = jr_d2i(jd(0.0 - jf((jd(jf(jl2d(TextAnimation__uget_fontHeight(this))) * jf(jd(2.00)))))));
-        var jif_N76857: i64 = 0;
+        var jif_N69475: i64 = 0;
     if (jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()))) {
-    jif_N76857 = l_adjustedFontHeight;
+    jif_N69475 = l_adjustedFontHeight;
     } else {
-    jif_N76857 = 0;
+    jif_N69475 = 0;
     }
-    TextAnimation__uset_offsetY(this, jif_N76857);
+    TextAnimation__uset_offsetY(this, jif_N69475);
         if (jexc != 0) {
     return 0;
     }
@@ -122,7 +122,7 @@ fun TextAnimation__m_nextFrame_0(this: i64) -> i64 {
     return 0;
     return 0;
 }
-fun TextAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+fun TextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -137,7 +137,7 @@ fun TextAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: 
     return 0;
     return 0;
 }
-fun TextAnimation__m_paintXYNoUpdate_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+fun TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -148,12 +148,12 @@ fun TextAnimation__m_paintXYNoUpdate_3__pOII(this: i64, p_graphics: i64, p_x: i6
         var l_size: i64 = jr_alen(TextAnimation__uget_textArrayP(this));
         if (true) {
             var l_index: i64 = 0;
-            var jfirst_N77363: bool = true;
+            var jfirst_N69981: bool = true;
             while (true) {
-                if (!jfirst_N77363) {
+                if (!jfirst_N69981) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N77363 = false;
+                jfirst_N69981 = false;
                 if (!jt(jb(l_index < l_size))) {
                     break;
                 }
@@ -169,7 +169,7 @@ fun TextAnimation__m_paintXYNoUpdate_3__pOII(this: i64, p_graphics: i64, p_x: i6
     return 0;
     return 0;
 }
-fun TextAnimation__m_setTextWithOnMeasure_2__pSO(this: i64, p_text: i64, p_textChangeListener: i64) -> i64 {
+fun TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this: i64, p_text: i64, p_textChangeListener: i64) -> i64 {
     var l_text: i64 = p_text;
     var l_textChangeListener: i64 = p_textChangeListener;
         jm_setText_1__hS(this, l_text);
@@ -227,12 +227,12 @@ fun TextAnimation__m_setText_1__pS(this: i64, p_text: i64) -> i64 {
     }
             if (true) {
                 var l_index: i64 = 0;
-                var jfirst_N78436: bool = true;
+                var jfirst_N71054: bool = true;
                 while (true) {
-                    if (!jfirst_N78436) {
+                    if (!jfirst_N71054) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N78436 = false;
+                    jfirst_N71054 = false;
                     if (!jt(jb(l_index < l_size))) {
                         break;
                     }

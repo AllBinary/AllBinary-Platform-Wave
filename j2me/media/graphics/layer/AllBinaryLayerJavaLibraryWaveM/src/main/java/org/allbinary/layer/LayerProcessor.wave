@@ -54,7 +54,7 @@ fun LayerProcessor__new_1(p_layerManager: i64) -> i64 {
     return this;
     return 0;
 }
-fun LayerProcessor__m_processAt_3__pOOI(this: i64, p_allBinaryLayerManager: i64, p_layerInterface: i64, p_index: i64) -> i64 {
+fun LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this: i64, p_allBinaryLayerManager: i64, p_layerInterface: i64, p_index: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     var l_layerInterface: i64 = p_layerInterface;
     var l_index: i64 = p_index;
@@ -65,7 +65,7 @@ fun LayerProcessor__m_processAt_3__pOOI(this: i64, p_allBinaryLayerManager: i64,
     return 0;
     return 0;
 }
-fun LayerProcessor__m_isProcessorLayer_1__pO(this: i64, p_layerInterface: i64) -> i64 {
+fun LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(this: i64, p_layerInterface: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(LayerProcessor__uget_commonStrings(this))));
         if (jexc != 0) {
@@ -79,7 +79,7 @@ fun LayerProcessor__m_getLayerManager_0(this: i64) -> i64 {
     return 0;
     return 0;
 }
-fun LayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+fun LayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         var l_layerManager: i64 = jm_getLayerManager_0(this);
         if (jexc != 0) {
@@ -91,12 +91,12 @@ fun LayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) -> 
     }
         if (true) {
             var l_index: i64 = 0;
-            var jfirst_N69940: bool = true;
+            var jfirst_N71867: bool = true;
             while (true) {
-                if (!jfirst_N69940) {
+                if (!jfirst_N71867) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69940 = false;
+                jfirst_N71867 = false;
                 if (!jt(jb(l_index < l_size))) {
                     break;
                 }

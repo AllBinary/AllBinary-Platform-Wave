@@ -74,7 +74,7 @@ fun ShaderUpdater__s_getInstance_0() -> i64 {
     return 0;
     return 0;
 }
-fun ShaderUpdater__m_onSurfaceCreated_2__pOO(this: i64, p_gl: i64, p_eglConfig: i64) -> i64 {
+fun ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(this: i64, p_gl: i64, p_eglConfig: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_eglConfig: i64 = p_eglConfig;
     return 0;

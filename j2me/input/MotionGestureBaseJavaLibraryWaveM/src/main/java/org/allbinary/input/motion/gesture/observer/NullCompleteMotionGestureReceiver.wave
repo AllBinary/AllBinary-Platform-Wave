@@ -60,7 +60,7 @@ fun NullCompleteMotionGestureReceiver__new_0() -> i64 {
     return this;
     return 0;
 }
-fun NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO(this: i64, p_list: i64) -> i64 {
+fun NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList(this: i64, p_list: i64) -> i64 {
     var l_list: i64 = p_list;
     return 0;
     return 0;

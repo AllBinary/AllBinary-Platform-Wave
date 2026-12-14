@@ -81,7 +81,7 @@ fun PickupBehavior__new_2(p_ownerLayerInterface: i64, p_countedIndex: i64) -> i6
     return this;
     return 0;
 }
-fun PickupBehavior__m_doPickup_1__pO(this: i64, p_pickupProcessorInterface: i64) -> i64 {
+fun PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface(this: i64, p_pickupProcessorInterface: i64) -> i64 {
     var l_pickupProcessorInterface: i64 = p_pickupProcessorInterface;
         while (true) {
             var l_healthInterfaceCompositeInterface: i64 = PickupBehavior__uget_ownerLayerInterface(this);
@@ -111,7 +111,7 @@ fun PickupBehavior__m_doPickup_1__pO(this: i64, p_pickupProcessorInterface: i64)
     return 0;
     return 0;
 }
-fun PickupBehavior__m_doPickupLayer_1__pO(this: i64, p_pickupLayerInterface: i64) -> i64 {
+fun PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface(this: i64, p_pickupLayerInterface: i64) -> i64 {
     var l_pickupLayerInterface: i64 = p_pickupLayerInterface;
         while (true) {
             var l_pickedUpLayerInterfaceFactoryInterface: i64 = jm_getPickedUpLayerInterfaceFactoryInterface_0(l_pickupLayerInterface);
@@ -169,7 +169,7 @@ fun PickupBehavior__m_doPickupLayer_1__pO(this: i64, p_pickupLayerInterface: i64
     return 0;
     return 0;
 }
-fun PickupBehavior__m_add_1__pO(this: i64, p_countedPickedUpLayerInterfaceFactoryInterface: i64) -> i64 {
+fun PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface(this: i64, p_countedPickedUpLayerInterfaceFactoryInterface: i64) -> i64 {
     var l_countedPickedUpLayerInterfaceFactoryInterface: i64 = p_countedPickedUpLayerInterfaceFactoryInterface;
         var l_partIndex: i64 = ji(jm_getId_0(l_countedPickedUpLayerInterfaceFactoryInterface) + PickupBehavior__uget_countedIndex(this));
         if (jexc != 0) {
@@ -182,7 +182,7 @@ fun PickupBehavior__m_add_1__pO(this: i64, p_countedPickedUpLayerInterfaceFactor
     return 0;
     return 0;
 }
-fun PickupBehavior__m_addAt_2__pOI(this: i64, p_countedPickedUpLayerInterfaceFactoryInterface: i64, p_partIndex: i64) -> i64 {
+fun PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(this: i64, p_countedPickedUpLayerInterfaceFactoryInterface: i64, p_partIndex: i64) -> i64 {
     var l_countedPickedUpLayerInterfaceFactoryInterface: i64 = p_countedPickedUpLayerInterfaceFactoryInterface;
     var l_partIndex: i64 = p_partIndex;
         var l_collidableDestroyableDamageableLayer: i64 = PickupBehavior__uget_ownerLayerInterface(this);
@@ -197,7 +197,7 @@ fun PickupBehavior__m_addAt_2__pOI(this: i64, p_countedPickedUpLayerInterfaceFac
     return 0;
     return 0;
 }
-fun PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this: i64, p_pickedUpLayerTypeArray: i64) -> i64 {
+fun PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA(this: i64, p_pickedUpLayerTypeArray: i64) -> i64 {
     var l_pickedUpLayerTypeArray: i64 = p_pickedUpLayerTypeArray;
         var l_collidableDestroyableDamageableLayer: i64 = PickupBehavior__uget_ownerLayerInterface(this);
         var l_partInterfaceArray: i64 = jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer);
@@ -209,12 +209,12 @@ fun PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this: 
         var l_countedPickedUpLayerInterfaceFactory: i64 = 0;
         if (true) {
             var l_index: i64 = PickupBehavior__uget_countedIndex(this);
-            var jfirst_N74692: bool = true;
+            var jfirst_N75908: bool = true;
             while (true) {
-                if (!jfirst_N74692) {
+                if (!jfirst_N75908) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74692 = false;
+                jfirst_N75908 = false;
                 if (!jt(jb(l_index < l_size))) {
                     break;
                 }
@@ -228,9 +228,9 @@ fun PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this: 
     }
             if (true) {
                 var l_index2: i64 = jr_alen(l_pickedUpLayerTypeArray);
-                var jfirst_N74790: bool = true;
+                var jfirst_N76006: bool = true;
                 while (true) {
-                    jfirst_N74790 = false;
+                    jfirst_N76006 = false;
                     if (!jt(jb(jr_predec(&l_index2) >= 0))) {
                         break;
                     }
@@ -265,12 +265,12 @@ fun PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(this: i64, p_
         var l_nextCountedLayerInterfaceFactory: i64 = 0;
         if (true) {
             var l_index: i64 = PickupBehavior__uget_countedIndex(this);
-            var jfirst_N75325: bool = true;
+            var jfirst_N76541: bool = true;
             while (true) {
-                if (!jfirst_N75325) {
+                if (!jfirst_N76541) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N75325 = false;
+                jfirst_N76541 = false;
                 if (!jt(jb(l_index < l_size))) {
                     break;
                 }

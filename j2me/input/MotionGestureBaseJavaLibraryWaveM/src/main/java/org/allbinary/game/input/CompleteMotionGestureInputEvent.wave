@@ -99,7 +99,7 @@ fun CompleteMotionGestureInputEvent__m_getName_0(this: i64) -> i64 {
     return 0;
     return 0;
 }
-fun CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO(this: i64, p_motionGestureInput: i64) -> i64 {
+fun CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput(this: i64, p_motionGestureInput: i64) -> i64 {
     var l_motionGestureInput: i64 = p_motionGestureInput;
         CompleteMotionGestureInputEvent__uset_motionGestureInput(this, l_motionGestureInput);
     return 0;

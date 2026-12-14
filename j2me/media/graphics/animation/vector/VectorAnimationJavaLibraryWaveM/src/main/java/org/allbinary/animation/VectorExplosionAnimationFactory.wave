@@ -63,7 +63,7 @@ fun VectorExplosionAnimationFactory__new_2(p_basicColor: i64, p_animationBehavio
     return this;
     return 0;
 }
-fun VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this: i64, p_animationInterface: i64) -> i64 {
+fun VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this: i64, p_animationInterface: i64) -> i64 {
     var l_animationInterface: i64 = p_animationInterface;
         var l_vectorRotationAnimationInterface: i64 = l_animationInterface;
         var l_frame: i64 = jm_getFrame_0(l_vectorRotationAnimationInterface);
@@ -82,7 +82,7 @@ fun VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this: i64, p_a
     return 0;
     return 0;
 }
-fun VectorExplosionAnimationFactory__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
+fun VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) -> i64 {
     var l_basicColor: i64 = p_basicColor;
         VectorExplosionAnimationFactory__uset_basicColor(this, l_basicColor);
     return 0;

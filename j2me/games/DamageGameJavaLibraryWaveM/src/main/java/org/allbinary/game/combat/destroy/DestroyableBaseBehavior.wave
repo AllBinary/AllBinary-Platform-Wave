@@ -66,7 +66,7 @@ fun DestroyableBaseBehavior__s_getInstance_0() -> i64 {
     return 0;
 }
 fun DestroyableBaseBehavior__m_getName_0(this: i64) -> i64 {
-        return jr_classNameOf(this);
+        return jm_getName_0(jr_classObject(jclass(this)));
     return 0;
     return 0;
 }
