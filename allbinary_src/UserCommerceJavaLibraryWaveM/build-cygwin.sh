@@ -191,7 +191,9 @@ if [ "$errors" = "0" ]; then
     # name in the temporary tree) and a run: it sets up the runtime and runs the static initializers
     exe="allbinary_wave_${artifact}_clinits"
     # (Wave integration s1: the compiler's own exit status, not the one of a pipe stage; ANSI colors and CR dropped)
-    timeout 3600 "$compiler" "${compiler_flags[@]}" build jprogram_min.wave -o "$exe.exe" < /dev/null > wavec_output.txt 2>&1
+    # (Wave Tier 2 filterfix 12-18, Mojo MOJO_COMPILE_TIMEOUT / Elle ELLE_COMPILE_TIMEOUT precedent: WAVE_BUILD_TIMEOUT
+    # seconds, default 3600 as before; a timeout still fails the project (exit 124))
+    timeout "${WAVE_BUILD_TIMEOUT:-3600}" "$compiler" "${compiler_flags[@]}" build jprogram_min.wave -o "$exe.exe" < /dev/null > wavec_output.txt 2>&1
     status=$?
     output="$(perl -pe 's/\x1b\[[0-9;]*m//g; s/\r//g' wavec_output.txt)"
     # An error names a jprogram_min.wave line: the same line of jprogram.wave is shown with it
