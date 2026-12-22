@@ -1,0 +1,143 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.opengles
+
+// jclass RenderQualityStrings extends Object
+// jfield RenderQualityStrings JOGL DETAIL CAMERA_BACK CAR_GLOW SAMPLER LIGHT_POSITION LIGHT_COLOR CAMERA_POSITION DIMENSION_SEPARATOR BEGIN_METHOD LINKED_PROGRAM SHADER_LABEL CREATE_METHOD LINK_FAILURE ES3_REQUIRED LEGACY_CACHED AUTOMATIC_METHOD
+static RenderQualityStrings__sinit: i64 = 0;
+static RenderQualityStrings__sv_INSTANCE: i64 = 0;
+fun RenderQualityStrings__sget_INSTANCE() -> i64 {
+    RenderQualityStrings__clinit();
+    return RenderQualityStrings__sv_INSTANCE;
+    return 0;
+}
+fun RenderQualityStrings__sset_INSTANCE(v: i64) -> i64 {
+    RenderQualityStrings__clinit();
+    RenderQualityStrings__sv_INSTANCE = v;
+    return v;
+    return 0;
+}
+fun RenderQualityStrings__clinit() -> i64 {
+    if (RenderQualityStrings__sinit != 0) {
+        return 0;
+    }
+    RenderQualityStrings__sinit = 1;
+    Object__clinit();
+    RenderQualityStrings__sv_INSTANCE = RenderQualityStrings__new_0();
+    return 0;
+    return 0;
+}
+fun RenderQualityStrings__initFields(this: i64) -> i64 {
+    RenderQualityStrings__uset_JOGL(this, jr_literal(&jls_b42988170117, ("JOGL" as ptr<u8>), 4));
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__uset_DETAIL(this, jr_literal(&jls_d23b5b5433e1, ("detail" as ptr<u8>), 6));
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__uset_CAMERA_BACK(this, jr_literal(&jls_4cf3069e5970, ("cameraBack" as ptr<u8>), 10));
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__uset_CAR_GLOW(this, jr_literal(&jls_19a1d45cbf89, ("carGlow" as ptr<u8>), 7));
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__uset_SAMPLER(this, jr_literal(&jls_6cdda619b927, ("myTexture" as ptr<u8>), 9));
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__uset_LIGHT_POSITION(this, jr_literal(&jls_a604008e6491, ("lightPos" as ptr<u8>), 8));
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__uset_LIGHT_COLOR(this, jr_literal(&jls_cd9f52d7c3fe, ("lightColor" as ptr<u8>), 10));
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__uset_CAMERA_POSITION(this, jr_literal(&jls_4040f72c3397, ("cameraPos" as ptr<u8>), 9));
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__uset_DIMENSION_SEPARATOR(this, jr_literal(&jls_75e2f00529e0, ("x" as ptr<u8>), 1));
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__uset_BEGIN_METHOD(this, jr_literal(&jls_8f8c331369df, ("begin" as ptr<u8>), 5));
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__uset_LINKED_PROGRAM(this, jr_literal(&jls_d8c1a8bd7b3f, (" linked=true program=" as ptr<u8>), 21));
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__uset_SHADER_LABEL(this, jr_literal(&jls_a9e04cd4609e, (" shader=" as ptr<u8>), 8));
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__uset_CREATE_METHOD(this, jr_literal(&jls_6105ba689ffe, ("create" as ptr<u8>), 6));
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__uset_LINK_FAILURE(this, jr_literal(&jls_17ba5ad9a4d3, ("Failed to link " as ptr<u8>), 15));
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__uset_ES3_REQUIRED(this, jr_literal(&jls_4cb3b4e6efa2, ("Expected an ES 3 context, got major version " as ptr<u8>), 44));
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__uset_LEGACY_CACHED(this, jr_literal(&jls_eb91d675f6fb, (" quality=Legacy cached=true" as ptr<u8>), 27));
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__uset_AUTOMATIC_METHOD(this, jr_literal(&jls_7e68b131854b, ("automatic" as ptr<u8>), 9));
+    if (jexc != 0) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+fun RenderQualityStrings__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if (jexc != 0) {
+        return 0;
+    }
+    RenderQualityStrings__initFields(this);
+    return 0;
+    return 0;
+}
+fun RenderQualityStrings__new_0() -> i64 {
+    RenderQualityStrings__clinit();
+    var this: i64 = jnew(jcid_RenderQualityStrings, jsize_RenderQualityStrings);
+    RenderQualityStrings__init_0(this);
+    if (jexc != 0) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+fun RenderQualityStrings__s_getInstance_0() -> i64 {
+    RenderQualityStrings__clinit();
+        return RenderQualityStrings__sget_INSTANCE();
+    return 0;
+    return 0;
+}
+static jls_b42988170117: i64 = 0;
+static jls_d23b5b5433e1: i64 = 0;
+static jls_4cf3069e5970: i64 = 0;
+static jls_19a1d45cbf89: i64 = 0;
+static jls_6cdda619b927: i64 = 0;
+static jls_a604008e6491: i64 = 0;
+static jls_cd9f52d7c3fe: i64 = 0;
+static jls_4040f72c3397: i64 = 0;
+static jls_75e2f00529e0: i64 = 0;
+static jls_8f8c331369df: i64 = 0;
+static jls_d8c1a8bd7b3f: i64 = 0;
+static jls_a9e04cd4609e: i64 = 0;
+static jls_6105ba689ffe: i64 = 0;
+static jls_17ba5ad9a4d3: i64 = 0;
+static jls_4cb3b4e6efa2: i64 = 0;
+static jls_eb91d675f6fb: i64 = 0;
+static jls_7e68b131854b: i64 = 0;
+

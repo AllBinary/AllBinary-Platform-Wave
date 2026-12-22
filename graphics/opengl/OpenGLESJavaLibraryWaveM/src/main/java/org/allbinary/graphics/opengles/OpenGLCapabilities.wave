@@ -172,7 +172,7 @@ fun OpenGLCapabilities__m_requireInitialization_0(this: i64) -> i64 {
     return 0;
     return 0;
 }
-fun OpenGLCapabilities__m_initCapabilities_1__pO(this: i64, p_gl: i64) -> i64 {
+fun OpenGLCapabilities__m_initCapabilities_1__pO__xGL10(this: i64, p_gl: i64) -> i64 {
     var l_gl: i64 = p_gl;
         var l_METHOD_NAME: i64 = jr_literal(&jls_f1a638b6485e, ("initGLCapabilities" as ptr<u8>), 18);
         while (true) {
@@ -197,7 +197,17 @@ fun OpenGLCapabilities__m_initCapabilities_1__pO(this: i64, p_gl: i64) -> i64 {
     break;
     }
             var l_GL_SHADING_LANGUAGE_VERSION: i64 = 35724;
-            OpenGLCapabilities__uset_glShaderVersionString(this, jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION));
+            var l_fixedES: i64 = jb(jt(jb(OpenGLCapabilities__uget_glVersionString(this) != 0)) && jt((jb(jt(jb(jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_literal(&jls_0698d809a0b9, ("OpenGL ES-CM 1." as ptr<u8>), 15))) || jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_literal(&jls_2f5b83161e6f, ("OpenGL ES-CL 1." as ptr<u8>), 15))))) || jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_literal(&jls_e24a3d5e3fa8, ("OpenGL ES 1." as ptr<u8>), 12)))))));
+            if (jexc != 0) {
+    break;
+    }
+            var jif_N72932: i64 = 0;
+    if (jt(l_fixedES)) {
+    jif_N72932 = 0;
+    } else {
+    jif_N72932 = jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION);
+    }
+    OpenGLCapabilities__uset_glShaderVersionString(this, jif_N72932);
             if (jexc != 0) {
     break;
     }
@@ -278,6 +288,14 @@ fun OpenGLCapabilities__m_initCapabilities_1__pO(this: i64, p_gl: i64) -> i64 {
                 OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_0(this));
             } else if (jt(jb(jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_literal(&jls_c9628db89530, (" 1.1" as ptr<u8>), 4)) >= 0))) {
                 OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_1(this));
+            } else if (jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_literal(&jls_0477ede0647c, ("OpenGL ES 2.0" as ptr<u8>), 13)))) {
+                OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_2_0(this));
+            } else if (jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_literal(&jls_8ee51a2f33c9, ("OpenGL ES 3.0" as ptr<u8>), 13)))) {
+                OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_0(this));
+            } else if (jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_literal(&jls_edbac16c4a19, ("OpenGL ES 3.1" as ptr<u8>), 13)))) {
+                OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_1(this));
+            } else if (jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_literal(&jls_c418a3f500ba, ("OpenGL ES 3.2" as ptr<u8>), 13)))) {
+                OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_2(this));
             } else {
                 OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_UNK(this));
             }
@@ -365,7 +383,7 @@ fun OpenGLCapabilities__m_initCapabilities_1__pO(this: i64, p_gl: i64) -> i64 {
             if (jexc != 0) {
     break;
     }
-            jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0);
+            jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0);
             if (jexc != 0) {
     break;
     }
@@ -394,7 +412,7 @@ fun OpenGLCapabilities__m_initCapabilities_1__pO(this: i64, p_gl: i64) -> i64 {
     return 0;
     return 0;
 }
-fun OpenGLCapabilities__m_isExtension_1__pO(this: i64, p_gameFeature: i64) -> i64 {
+fun OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature(this: i64, p_gameFeature: i64) -> i64 {
     var l_gameFeature: i64 = p_gameFeature;
         var l_index: i64 = jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), jm_getName_0(l_gameFeature));
         if (jexc != 0) {
@@ -598,12 +616,12 @@ fun OpenGLCapabilities__m_toString_0(this: i64) -> i64 {
     }
             if (true) {
                 var l_index: i64 = 0;
-                var jfirst_N80327: bool = true;
+                var jfirst_N77966: bool = true;
                 while (true) {
-                    if (!jfirst_N80327) {
+                    if (!jfirst_N77966) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N80327 = false;
+                    jfirst_N77966 = false;
                     if (!jt(jb(l_index < l_size))) {
                         break;
                     }
@@ -652,11 +670,18 @@ static jls_fea1b9f9f9e7: i64 = 0;
 static jls_6023ff80aa74: i64 = 0;
 static jls_1b5eb9bb9e43: i64 = 0;
 static jls_f1a638b6485e: i64 = 0;
+static jls_0698d809a0b9: i64 = 0;
+static jls_2f5b83161e6f: i64 = 0;
+static jls_e24a3d5e3fa8: i64 = 0;
 static jls_a209888b6893: i64 = 0;
 static jls_439dc999c634: i64 = 0;
 static jls_7839d5b8b4bc: i64 = 0;
 static jls_04505605b9b0: i64 = 0;
 static jls_c9628db89530: i64 = 0;
+static jls_0477ede0647c: i64 = 0;
+static jls_8ee51a2f33c9: i64 = 0;
+static jls_edbac16c4a19: i64 = 0;
+static jls_c418a3f500ba: i64 = 0;
 static jls_d2e12fd73aac: i64 = 0;
 static jls_1f469ee08b27: i64 = 0;
 static jls_75e677f5d311: i64 = 0;

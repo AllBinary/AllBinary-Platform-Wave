@@ -1,0 +1,16 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.opengles
+
+// jinterface RenderQualitySource
+// jabstract RenderQualitySource scene_0
+// jabstract RenderQualitySource targetMs_0
+static RenderQualitySource__sinit: i64 = 0;
+fun RenderQualitySource__clinit() -> i64 {
+    if (RenderQualitySource__sinit != 0) {
+        return 0;
+    }
+    RenderQualitySource__sinit = 1;
+    return 0;
+    return 0;
+}
+
